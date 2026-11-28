@@ -2920,6 +2920,22 @@ Point your website's form at Rondyr and every message is saved in your own Cloud
 
 [Full Rondyr by Basaltbytes (self-hosted form backend on Cloudflare that screens messages for spam and sales pitches with Jev) guide](rondyr.md) · [Source](https://github.com/basaltbytes/rondyr)
 
+### Rusuban by Blockchain Oracle (personal agent on its own Fly.io Sprite; Jev sorts what needs you and checks every action against your own words)
+
+`Open source` · `Free` · `BYOK`
+
+Hacksgiving 2026 personal agent (留守番, "house-sitter") that reads Gmail, Calendar, Drive, Slack and Box through Sprites connectors, so no provider key sits on its machine. Jev decides whether each item needs you, how urgent it is, whether money is owed and whether a watched page matches; models only draft. Every outward action (reply, claim, phone call, pull request) becomes an approval card, and Jev also judges whether your own words asked for the action before a rule may skip a card. Web, iPhone, Android and Mac clients.
+
+**Jev's role:** Jev makes every judgement call in triage, watchers and the trust check behind approval rules; LLMs draft and code enforces the approval flow.
+
+**Platform:** Web app plus iPhone, Android and Mac clients; the agent runs on a Fly.io Sprite.
+
+**Product:** [rusuban.xyz](https://rusuban.xyz)
+
+**Pricing / access:** Rusuban Cloud gives a free 24-hour agent with no sign-up (per rusuban.xyz); self-hosting is free source (MIT) on your own Fly.io Sprite with your connector accounts (TypeSafe, Google, Slack, Box, Pinecone, model providers, optional Twilio). Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Rusuban by Blockchain Oracle (personal agent on its own Fly.io Sprite; Jev sorts what needs you and checks every action against your own words) guide](rusuban.md) · [Source](https://github.com/Blockchain-Oracle/rusuban)
+
 ### Saanjh Clothing support demo by Swastik Methi (store support bot where Jev checks every drafted reply before it is sent)
 
 `Source available` · `Free source build` · `BYOK`
