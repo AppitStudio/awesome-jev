@@ -844,6 +844,22 @@ Local Python web app that samples frames from an uploaded clip or public video U
 
 [Full FrameFind guide](framefind.md) · [Source](https://github.com/Lyadalachanchu/framefind)
 
+### Gatanás The Michi by Ariel GonzAgüer (Hacksgiving stray-cat agent on a Fly.io Sprite; Jev decides which "gift" each server finding deserves)
+
+`Open source` · `Free` · `BYOK`
+
+Hacksgiving 2026 personal agent written as a Costa Rican street cat living in a Fly.io Sprite. Every 15 minutes it patrols its own machine (zombie processes, disk, services, logs); deterministic rules decide first, and when they are unsure one Jev call asks a Choice (GPU, fermented tofu or tree leaf), a Noul (worth a gift?) and a Score (how dangerous); only then does an LLM write the cat's prose. Results land on a public lair page; the agent publishes its own repo through the GitHub connector.
+
+**Jev's role:** Jev is the middle layer between rules and the LLM: it classifies findings the rules can't settle, and odd answers fall back to the rules.
+
+**Platform:** Public web page served by the agent on a Fly.io Sprite (TypeScript, zero runtime dependencies).
+
+**Product:** [gatanas-the-michi-b6zf5.sprites.app/](https://gatanas-the-michi-b6zf5.sprites.app/)
+
+**Pricing / access:** Free to view the public lair page; self-hosting needs a Fly.io Sprite with TypeSafe and OpenRouter connectors (your accounts). Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Gatanás The Michi by Ariel GonzAgüer (Hacksgiving stray-cat agent on a Fly.io Sprite; Jev decides which "gift" each server finding deserves) guide](gatanas-the-michi.md) · [Source](https://github.com/Ariel-GonzAguer/gatanas-the-michi)
+
 ### Goatside
 
 `Open source` · `Free source build` · `BYOK`
