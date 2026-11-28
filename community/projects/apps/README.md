@@ -3342,6 +3342,22 @@ Free search over The Pragmatic Engineer newsletter archive, built on turbopuffer
 
 [Full The Pragmatic Engineer newsletter search guide](pragmatic-engineer-newsletter-search.md) · [Source](https://www.pragmaticengineer.com/search)
 
+### The Supreme Court of Thanks-Justice by mconatser (Hacksgiving family court: an LLM lawyer agent argues a kid's cases before a court where Jev decides every branch)
+
+`Source available` · `Free source build` · `BYOK`
+
+Built by a dad and his 11-year-old for Hacksgiving 2026 on two Fly.io Sprites. The lawyer is an Ollama tool-calling agent that interviews the child, reads the family code he wrote, searches precedent, rehearses in mock trials and files cases. The courthouse is deliberately not an agent: a deterministic pipeline where Jev scores contempt, classifies the case, checks sufficiency and precedent relevance, and polls a three-justice panel; an LLM writes the opinion only after the outcome is decided.
+
+**Jev's role:** Every courthouse branch is a calibrated Jev probability with fixed thresholds; answers are stored so a resumed hearing doesn't re-ask and change the verdict.
+
+**Platform:** Web app on two Fly.io Sprites (lawyer and court pages), TypeScript.
+
+**Product:** [github.com/mconatser/supreme-court-of-thanks-justice](https://github.com/mconatser/supreme-court-of-thanks-justice)
+
+**Pricing / access:** Free source build; self-hosting needs two Fly.io Sprites with TypeSafe, Ollama, Box and AgentMail connectors. A stub mode runs without accounts. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full The Supreme Court of Thanks-Justice by mconatser (Hacksgiving family court: an LLM lawyer agent argues a kid's cases before a court where Jev decides every branch) guide](supreme-court-of-thanks-justice.md) · [Source](https://github.com/mconatser/supreme-court-of-thanks-justice)
+
 ### THE SWARM
 
 `Open source` · `Free source build` · `BYOK`
