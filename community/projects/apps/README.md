@@ -2936,6 +2936,22 @@ A support bot for a fictional fashion store: customers can track an order, check
 
 [Full Saanjh Clothing support demo by Swastik Methi (store support bot where Jev checks every drafted reply before it is sent) guide](saanjh-support-demo.md) · [Source](https://github.com/SwastikMethi/JEV-LLM)
 
+### Samantha AI by Ricky Macharm (voice-first language-learning companion; Jev triages uploaded material before Gemini builds lessons)
+
+`Source available` · `Free source build` · `BYOK`
+
+Her-inspired language tutor built on the Gemini Live API with a Three.js interface. Upload a textbook PDF, YouTube video, transcript or article; Jev (optional) triages the source type, drops sponsor segments and noise, ranks segments for your CEFR level and weak spots, and fast-paths clean passages, after which Gemini Flash builds concepts and oral drills. Teaching, shadowing, grammar drills and Anki-style flashcards run in one split workspace.
+
+**Jev's role:** Optional System-1 layer: Jev scores and selects material segments in about 190 ms before the Gemini System-2 step; without a key the app skips it.
+
+**Platform:** Local web app (FastAPI + SQLite backend, React 19 frontend).
+
+**Product:** [www.sisengai.com/samantha_ai/](https://www.sisengai.com/samantha_ai/)
+
+**Pricing / access:** Free source build (local FastAPI + React); you supply a Gemini key, and optionally a TypeSafe or OpenRouter key for Jev. The homepage is an interactive UI guide, not a hosted app. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Samantha AI by Ricky Macharm (voice-first language-learning companion; Jev triages uploaded material before Gemini builds lessons) guide](samantha-ai.md) · [Source](https://github.com/theAfricanQuant/samantha_ai)
+
 ### say-hi
 
 `Open source` · `Free source build` · `BYOK`
