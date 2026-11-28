@@ -486,6 +486,22 @@ Transparent AI-driven paper-trading and backtest platform for crypto with a cali
 
 [Full CryptoCadence guide](crypto-cadence.md) · [Source](https://github.com/KarelTestSpecial/crypto-trading-lab)
 
+### Ctrl+F for Meaning by royharden (vectorless long-document search: Jev points to the exact lines that answer a question)
+
+`Source available` · `Free source build` · `BYOK`
+
+Load a long document (terms of service, lease, handbook, PDF) and ask a question. Lines are tagged with IDs; Jev picks the line that answers it with a Choice and says whether the document answers it at all with a Noul, using a two-pass section-then-line flow for long documents. An LLM writes a short answer with line citations, and a toggle runs an OpenAI embeddings baseline side by side.
+
+**Jev's role:** Jev finds the lines and the "not in this document" signal; code ranks; the LLM only writes the cited answer.
+
+**Platform:** Web app on Supabase (edge functions).
+
+**Product:** [github.com/royharden/ctrl-f-for-meaning](https://github.com/royharden/ctrl-f-for-meaning)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys (OpenAI key for the optional embeddings baseline). Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Ctrl+F for Meaning by royharden (vectorless long-document search: Jev points to the exact lines that answer a question) guide](ctrl-f-for-meaning.md) · [Source](https://github.com/royharden/ctrl-f-for-meaning)
+
 ### Curalink (medical research assistant where Jev routes each question to live PubMed and trial search or to saved conversation evidence and picks the 8B or 70B answer model)
 
 `Open source` · `Free source build` · `BYOK`
