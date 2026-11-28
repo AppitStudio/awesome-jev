@@ -844,6 +844,22 @@ Local Python web app that samples frames from an uploaded clip or public video U
 
 [Full FrameFind guide](framefind.md) · [Source](https://github.com/Lyadalachanchu/framefind)
 
+### Gala by Frilly (logo-design agent: Gemini draws, Jev makes every pick and check, code owns the steps)
+
+`Source available` · `Free`
+
+Hacksgiving 2026 web app that takes a person from a brief to a finished logo kit in five sign-off steps (discovery, type and form, concepts and stress test, color, kit), always offering three options. Gemini writes the words and draws the marks; Jev answers every question with a known set of answers: what a message asks for, which type classes fit, whether a draft passes its checks, how a mark holds up at 16 px or inverted, and whether a reply leaks the persona prompt. The kit has SVG, EPS and PNG lockups.
+
+**Jev's role:** Jev makes every choice and check from a known set, including a prompt-leak guard; code fixes the order of steps so no model can skip one.
+
+**Platform:** Hosted web app on a Fly.io Sprite.
+
+**Product:** [gala.frillyconcierge.com](https://gala.frillyconcierge.com)
+
+**Pricing / access:** Free web app per its llms.txt; sign-in with a Frilly account (Google or email). Source is readable for Hacksgiving judging only; no other licence is granted. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Gala by Frilly (logo-design agent: Gemini draws, Jev makes every pick and check, code owns the steps) guide](gala-logo-agent.md) · [Source](https://github.com/jfreyna/gala-logo-agent)
+
 ### Gatanás The Michi by Ariel GonzAgüer (Hacksgiving stray-cat agent on a Fly.io Sprite; Jev decides which "gift" each server finding deserves)
 
 `Open source` · `Free` · `BYOK`
