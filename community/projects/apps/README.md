@@ -398,6 +398,22 @@ Self-hosted pull-request reviewer for GitHub, Bitbucket, Azure DevOps, Forgejo a
 
 [Full CodeOtter by Dharmesh Gurnani (self-hosted AI code review where a System One model such as Jev answers the scores and yes/no merge gates) guide](codeotter.md) · [Source](https://github.com/dharmeshgurnani/CodeOtter)
 
+### ComForce MKE Community Hub by Blaze (MAIC Hacksgiving community-aid app; Jev is a second-opinion forum moderator and matches donated items)
+
+`Source available` · `Free source build` · `BYOK`
+
+Community response hub built at the 4th MAIC Hacksgiving hackathon (Milwaukee School of Engineering) with Community Task Force MKE: residents find aid, connect with volunteers and report needs, and coordinators organize the response. Jev is an optional second opinion: a Choice question over abuse categories for forum posts that passed local PII and keyword checks, and catalog matching for inventory items. It never gates a post by itself.
+
+**Jev's role:** Optional second-opinion moderator and inventory matcher; no key, mock mode or a failed call means no verdict and the local outcome stands.
+
+**Platform:** Web plus Android/iOS shells (Capacitor); FastAPI backend.
+
+**Product:** [github.com/BlazeXYZ/2026-MAIC-Hacksgiving](https://github.com/BlazeXYZ/2026-MAIC-Hacksgiving)
+
+**Pricing / access:** Free source build; Gemini/OpenAI and TypeSafe keys are optional and yours. No public hosted version verified. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full ComForce MKE Community Hub by Blaze (MAIC Hacksgiving community-aid app; Jev is a second-opinion forum moderator and matches donated items) guide](comforce-mke.md) · [Source](https://github.com/BlazeXYZ/2026-MAIC-Hacksgiving)
+
 ### CrawlHive
 
 `Open source` · `Pricing unverified`
