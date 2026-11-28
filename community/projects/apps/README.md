@@ -7698,6 +7698,22 @@ Early macOS command-line housekeeper: it identifies files locally first, masks r
 
 ## Discord bots
 
+### home-bot by Varshneya Bhushan (control Home Assistant from a Discord channel; Jev picks the command, code decides whether to run, ask or ignore)
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted Discord bot for Home Assistant. Each message goes to Jev with the list of possible device commands; Jev says which command is meant and whether it is a command at all, and plain code runs it, offers buttons when the target or value is unclear, asks for confirmation when Jev is unsure, or does nothing. No language model writes text or chooses actions. Supports lights, climate, media players and switches; listens to one user in one channel.
+
+**Jev's role:** Jev classifies each message against the available commands and devices; deterministic code acts on the probabilities and never lets a model call Home Assistant directly.
+
+**Platform:** Discord bot, self-hosted with Docker next to Home Assistant.
+
+**Product:** [github.com/Varshneyabhushan/home-bot](https://github.com/Varshneyabhushan/home-bot)
+
+**Pricing / access:** Free source build (Docker); you supply a Home Assistant instance, a Discord bot and an OpenRouter key, whose Jev usage is billed by OpenRouter. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full home-bot by Varshneya Bhushan (control Home Assistant from a Discord channel; Jev picks the command, code decides whether to run, ask or ignore) guide](home-bot-discord-ha.md) · [Source](https://github.com/Varshneyabhushan/home-bot)
+
 ### Jarvis (Discord voice assistant for game nights, with Jev deciding whether a follow-up was meant for the bot)
 
 `Open source` · `Free source build` · `BYOK`
