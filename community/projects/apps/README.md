@@ -102,6 +102,22 @@ Local design-mock lab where TypeSafe Jev chooses information architecture and co
 
 [Full Apparite (jev2ui) guide](jev2ui.md) · [Source](https://github.com/dglazkov/jev2ui)
 
+### Ask Your Data by royharden (plain-English questions to SQL; Jev decides if the question is answerable and picks the tables and columns first)
+
+`Source available` · `Free source build` · `BYOK`
+
+Two-system natural-language-to-SQL app. Jev checks whether a question can be answered from the schema at all, picks the main table and selects relevant columns; a TypeScript policy with Strict/Balanced/Loose presets refuses, asks for clarification or proceeds; an LLM then writes SQL using only that schema slice and explains the result with a chart. SQL is validated as a single SELECT and runs under a read-only Postgres role with a timeout and row limit.
+
+**Jev's role:** Jev is the router before the LLM: answerability, table and column selection; thresholds live in code.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/ask-your-data-nl-sql](https://github.com/royharden/ask-your-data-nl-sql)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Ask Your Data by royharden (plain-English questions to SQL; Jev decides if the question is answerable and picks the tables and columns first) guide](ask-your-data-nl-sql.md) · [Source](https://github.com/royharden/ask-your-data-nl-sql)
+
 ### AskJev (openconstruct)
 
 `Open source` · `Free` · `BYOK`
