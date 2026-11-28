@@ -1942,6 +1942,22 @@ Small Go web app: type a line of group-chat banter and the server scores all 200
 
 [Full jevmoji (web app that suggests emoji reactions for a chat message by scoring 200 emojis with Jev) guide](jevmoji.md) · [Source](https://github.com/amscotti/jevmoji)
 
+### Jevon by Murad Abdulkadyrov (message-classification dashboard: Jev labels spreadsheet messages, with optional side-by-side comparison against a Dify app)
+
+`Source available` · `Free source build` · `BYOK`
+
+React dashboard built with the AI SDK. Upload an Excel workbook of messages and labels, pick a sample size, and Jev classifies each message into one of the spreadsheet's categories, streaming results with confidence, latency and estimated input-token cost; charts show category distributions and confidence. Compare mode runs the same messages through a Dify chat app for agreement and cost side by side.
+
+**Jev's role:** Jev (`jev-1.13.0`, via the AI SDK TypeSafe provider) picks one category per message and reports confidence; the dashboard aggregates the results.
+
+**Platform:** Local web app (Vite dev/preview server with a server API); no production deployment configured.
+
+**Product:** [github.com/murabcd/jevon](https://github.com/murabcd/jevon)
+
+**Pricing / access:** Free source build; you supply a TypeSafe key (and optional Dify credentials). No hosted version. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Jevon by Murad Abdulkadyrov (message-classification dashboard: Jev labels spreadsheet messages, with optional side-by-side comparison against a Dify app) guide](jevon.md) · [Source](https://github.com/murabcd/jevon)
+
 ### JevPDF
 
 `Open source` · `Free` · `BYOK`
