@@ -872,6 +872,22 @@ Event finance workspace for hackathon directors that keeps source evidence, budg
 
 [Full Finney (finance agent for hackathon directors, with Jev reviewing agent traces) guide](finney.md) · [Source](https://github.com/pauravhp/finney)
 
+### FinSight by Meesam Raza (financial research and investment-learning platform where LLM agents reason, Jev checks claims and code computes)
+
+`Source available` · `Free source build` · `BYOK`
+
+Self-hosted research and investment-education platform: LangGraph agents gather and synthesise research, Jev answers predefined typed questions that validate claims, flag cognitive biases, score confidence and enforce regulatory boundaries, and deterministic code does the portfolio maths and simulations, all in a Next.js interface with live updates. It has no broker connection, holds no assets and says it is not investment advice.
+
+**Jev's role:** Jev evaluates research claims and guardrails with calibrated probabilities; LLMs write, code computes.
+
+**Platform:** Self-hosted web app (Next.js + FastAPI + Celery, Docker Compose).
+
+**Product:** [github.com/RavonHart/FinSight](https://github.com/RavonHart/FinSight)
+
+**Pricing / access:** Free source build with Docker Compose; you supply OpenAI and TypeSafe keys. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full FinSight by Meesam Raza (financial research and investment-learning platform where LLM agents reason, Jev checks claims and code computes) guide](finsight-research-platform.md) · [Source](https://github.com/RavonHart/FinSight)
+
 ### FirstScreen by royharden (landing-page review of what is visible above the fold; Jev scores a persona panel, code does the math)
 
 `Source available` · `Free source build` · `BYOK`
