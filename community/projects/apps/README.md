@@ -3212,6 +3212,22 @@ Paste a suspicious message and get a scam verdict and risk score: one TypeSafe J
 
 [Full ScamCheck guide](scamcheck.md) · [Source](https://github.com/AkashNaickar/scamcheck)
 
+### Scapegoat by Dflame (Hacksgiving email agent that answers the emails you avoid, each on its own sealed Sprite; Jev reads the replies)
+
+`Source available` · `Free`
+
+Hacksgiving 2026 email agent: forward an email you dread and Scapegoat drafts and sends the reply from a Fly.io Sprite created for that one email, whose network is locked to a single gate; nothing goes out until you reply AMEN. Jev reads what kind of email it is and each reply from the other side, deciding whether to push back, ask or absolve, with open models as a labelled fallback. The README documents a full live run including a refused hijack attempt and disk rollback.
+
+**Jev's role:** Jev classifies the email and reads each reply to choose the next step; your AMEN approves sending.
+
+**Platform:** Web app and email (AgentMail) on Fly.io Sprites.
+
+**Product:** [sin-confessor-b6wbw.sprites.app](https://sin-confessor-b6wbw.sprites.app)
+
+**Pricing / access:** Free to try by forwarding an email (per the README); self-hosting needs your own Fly.io Sprites and connectors. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Scapegoat by Dflame (Hacksgiving email agent that answers the emails you avoid, each on its own sealed Sprite; Jev reads the replies) guide](scapegoat-email-agent.md) · [Source](https://github.com/iamdflame/scapegoat)
+
 ### Scrapbook/01 by Franco Roura and Alexis Augoustis (share reels and links to yourself; Jev files them into your categories)
 
 `Open source` · `Free source build` · `BYOK`
