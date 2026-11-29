@@ -940,6 +940,22 @@ Hacksgiving 2026 personal agent written as a Costa Rican street cat living in a 
 
 [Full Gatanás The Michi by Ariel GonzAgüer (Hacksgiving stray-cat agent on a Fly.io Sprite; Jev decides which "gift" each server finding deserves) guide](gatanas-the-michi.md) · [Source](https://github.com/Ariel-GonzAguer/gatanas-the-michi)
 
+### GhostMe by Brendan Boyle (Hacksgiving privacy agent that finds unwanted subscriptions and accounts and works on exiting them; Jev makes the calls)
+
+`Source available` · `Free source build` · `BYOK`
+
+Hacksgiving 2026 personal privacy agent on a Fly.io Sprite: it discovers unwanted subscriptions and forgotten accounts, researches how to leave each one, sends authorised opt-out or deletion requests over AgentMail and follows up, while protecting important mail and bringing consequential decisions to the owner. Jev handles mailbox triage, which links on a company's site matter and which deletion procedure the evidence supports, and how to read replies; code applies the authorisation rules.
+
+**Jev's role:** Jev makes the triage, research and reply-reading decisions; deterministic code authorises every action.
+
+**Platform:** Web dashboard on a Fly.io Sprite; AgentMail for email.
+
+**Product:** [github.com/brendanboyle87/ghostme](https://github.com/brendanboyle87/ghostme)
+
+**Pricing / access:** Free source build; runs on a Fly.io Sprite with TypeSafe and AgentMail connectors (your accounts). Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full GhostMe by Brendan Boyle (Hacksgiving privacy agent that finds unwanted subscriptions and accounts and works on exiting them; Jev makes the calls) guide](ghostme-privacy-agent.md) · [Source](https://github.com/brendanboyle87/ghostme)
+
 ### Goatside
 
 `Open source` · `Free source build` · `BYOK`
