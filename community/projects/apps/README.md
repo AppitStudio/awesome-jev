@@ -856,6 +856,22 @@ Event finance workspace for hackathon directors that keeps source evidence, budg
 
 [Full Finney (finance agent for hackathon directors, with Jev reviewing agent traces) guide](finney.md) · [Source](https://github.com/pauravhp/finney)
 
+### FirstScreen by royharden (landing-page review of what is visible above the fold; Jev scores a persona panel, code does the math)
+
+`Source available` · `Free source build` · `BYOK`
+
+Paste a URL and a panel of personas (investor, first-time user, designer) grades only the first screen at desktop and mobile sizes on clarity, trust and call to action. Jev answers every persona × rubric score, gap and continue question in one 33-question request; code weights the answers, estimates bounce risk, ranks fixes and draws two heatmaps; an LLM writes only the summary and rewrite ideas from the parsed first screen and Jev's numbers.
+
+**Jev's role:** Jev scores each persona and rubric; code aggregates; the LLM writes the summary.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/firstscreen](https://github.com/royharden/firstscreen)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full FirstScreen by royharden (landing-page review of what is visible above the fold; Jev scores a persona panel, code does the math) guide](firstscreen-landing-page.md) · [Source](https://github.com/royharden/firstscreen)
+
 ### Fly x Jev
 
 `Open source` · `Free source build` · `BYOK`
