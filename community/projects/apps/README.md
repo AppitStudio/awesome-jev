@@ -3772,6 +3772,22 @@ A text box that reads how your draft sounds before you send: TypeSafe Jev scores
 
 [Full undertone guide](undertone.md) · [Source](https://github.com/Nuu-maan/undertone) · [Try app](https://undertone-app.vercel.app)
 
+### Upscore by Mallank Gogri (Hacksgiving personal agent that coaches your credit score; Jev picks each purchase's spending category)
+
+`Source available` · `Free source build` · `BYOK`
+
+Hacksgiving 2026 personal agent on a Fly.io Sprite: forward card alerts and receipts to it or text your spending, and it tracks utilisation, due dates and subscriptions, then gives a dated plan with reminders so you don't pay late or report a high balance. Every number is computed in code; the LLM only reads and writes through tools. Jev assigns each purchase a spending category from a fixed list, which drives the rewards logic.
+
+**Jev's role:** Jev picks a transaction's spending category; code computes utilisation, payoff amounts and dates.
+
+**Platform:** Web dashboard, Slack/Telegram chat and email, on a Fly.io Sprite.
+
+**Product:** [github.com/MallankG/upscore](https://github.com/MallankG/upscore)
+
+**Pricing / access:** Free source build on a Fly.io Sprite; you supply Meta model, AgentMail, Slack and (optional) TypeSafe connectors. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Upscore by Mallank Gogri (Hacksgiving personal agent that coaches your credit score; Jev picks each purchase's spending category) guide](upscore-credit-coach.md) · [Source](https://github.com/MallankG/upscore)
+
 ### UtilityPot
 
 `Open source` · `Free`
