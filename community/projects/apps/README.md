@@ -3032,6 +3032,22 @@ Resume screening: LLM writes questions; TypeSafe Jev System One classifies answe
 
 [Full Resurface guide](resurface.md) · [Source](https://github.com/dolevhayut/resurface)
 
+### Retro RPG Character Creator by royharden (describe a hero; Jev picks class, alignment and stats from fixed lists, the LLM writes the lore)
+
+`Source available` · `Free source build` · `BYOK`
+
+8-bit style app: describe a hero in free text or pick a vibe card and get a full character sheet (class, alignment, six stats, HP, a procedurally drawn pixel sprite, lore and name ideas). Jev picks class, alignment and stat levels from fixed lists in one batched request; code turns the probabilities into the sheet (expected values, point-buy normalisation, optional dice flavour); an LLM only writes the backstory, names and portrait description.
+
+**Jev's role:** Jev makes every choice on the sheet; code does the math; the LLM writes flavour text.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/retro-rpg-character-creator](https://github.com/royharden/retro-rpg-character-creator)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Retro RPG Character Creator by royharden (describe a hero; Jev picks class, alignment and stats from fixed lists, the LLM writes the lore) guide](retro-rpg-character-creator.md) · [Source](https://github.com/royharden/retro-rpg-character-creator)
+
 ### RFQ Desk by 1Beyond1 (self-hosted B2B quoting workbench where Jev triages the inquiry inbox before human-approved quotes)
 
 `Open source` · `Free source build` · `BYOK`
