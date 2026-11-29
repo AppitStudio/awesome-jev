@@ -1274,6 +1274,22 @@ Race UI that labels 1,000 withheld-star app reviews: TypeSafe Jev typed question
 
 [Try Jev Column Race](https://jev-column-race.vercel.app) · [Full Jev Column Race guide](jev-column-race.md) · [Source](https://github.com/goodrahstar/jev-column-race)
 
+### Jev Decision Game by royharden ("Should the agent do this?" quiz comparing your call with Jev's probabilities and the crowd)
+
+`Source available` · `Free source build` · `BYOK`
+
+Quiz about AI-agent judgment: each card describes an agent about to act (for example a refund after a delivered package), you pick Allow, Ask a human or Block and set your confidence, and the reveal compares your answer with Jev's probabilities and the crowd's votes. Jev judges each card once with all questions batched (verdict, harm, reversibility, scope, enough information, option-order check) and the result is cached; scoring is plain TypeScript (Brier); an LLM only writes cards and commentary.
+
+**Jev's role:** Jev is the reference judge for every card; code scores players; the LLM writes cards and commentary.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/jev-decision-game](https://github.com/royharden/jev-decision-game)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Jev Decision Game by royharden ("Should the agent do this?" quiz comparing your call with Jev's probabilities and the crowd) guide](jev-decision-game.md) · [Source](https://github.com/royharden/jev-decision-game)
+
 ### Jev Decision Lab
 
 `Open source` · `Free`
