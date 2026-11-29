@@ -3792,6 +3792,22 @@ Independent hosted Jev playground and field guide: build Choice, Score, or Noul 
 
 [Full VerdictKit guide](verdictkit.md) · [Product homepage](https://verdictkit.com)
 
+### Vibe-Code Auditor by royharden (security and quality score card for a deployed URL or public repo; Jev triages the findings)
+
+`Source available` · `Free source build` · `BYOK`
+
+Paste a deployed URL or public GitHub repo and get a security and quality score card. Deterministic auditors (secrets, headers, auth and Supabase RLS hints, accessibility, SEO, performance) produce findings with passive, read-only GET requests; Jev triages each by severity, exploitability and false-positive likelihood and picks which get an LLM-written fix; code scores and the result becomes a shareable report.
+
+**Jev's role:** Rules find issues, Jev triages them, code scores, the LLM writes fixes.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/vibe-code-auditor](https://github.com/royharden/vibe-code-auditor)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Vibe-Code Auditor by royharden (security and quality score card for a deployed URL or public repo; Jev triages the findings) guide](vibe-code-auditor.md) · [Source](https://github.com/royharden/vibe-code-auditor)
+
 ### Vicaura
 
 `Closed source` · `Pricing unverified`
