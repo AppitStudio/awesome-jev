@@ -2972,6 +2972,22 @@ One text box that turns what you type into the right UI card (event, reminder, i
 
 [Full Plasis guide](plasis.md) · [Source](https://github.com/shreyaspangal/plasis)
 
+### Plus One by Maheswar Sahoo (Hacksgiving scheduling agent you Cc on emails; Jev reads the reply, code books the slot)
+
+`Source available` · `Free source build` · `BYOK`
+
+Fly.io Hacksgiving 2026 project: Cc Plus One on a "when are you free?" email and it replies in the thread with three times, then books the one the other person picks as a Google Calendar invite with a Meet link. The part that reads strangers' emails runs on its own Sprite that can call only a free/busy tool through Fly's gateway, and is reset to a clean checkpoint after every email. Jev answers narrow intent and slot questions with probabilities; code thresholds decide what may be booked, and anything outside your rules goes to your phone.
+
+**Jev's role:** Jev labels each email's intent and picked slot; code rules decide what is booked; an Ollama model is the fallback without a Jev connector.
+
+**Platform:** Web board + email agent on Fly.io Sprites.
+
+**Product:** [plusone-desk-b63c6.sprites.app](https://plusone-desk-b63c6.sprites.app)
+
+**Pricing / access:** Free public live board; self-hosting is a free source build on your own Fly.io Sprites with Composio, Google Calendar and (optionally) a TypeSafe connector. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Plus One by Maheswar Sahoo (Hacksgiving scheduling agent you Cc on emails; Jev reads the reply, code books the slot) guide](plus-one-scheduling-agent.md) · [Source](https://github.com/Maheswar-Sah00/plus-one)
+
 ### Portuñol Sin Vergüenza (Tucumán Spanish ⇄ Brazilian Portuguese chat translator whose web app has Jev check each candidate translation and slang sense)
 
 `Source available` · `Free source build` · `BYOK`
