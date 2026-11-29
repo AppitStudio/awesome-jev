@@ -7688,6 +7688,22 @@ Chrome and Safari extension that detects in-video spoken sponsorships on Russian
 
 ## Command-line apps
 
+### actual-jev by Alessandro Cifani (CLI that categorises uncategorised Actual Budget transactions with Jev)
+
+`Open source` · `Free source build` · `BYOK`
+
+Command-line tool for Actual Budget users: it finds uncategorised transactions and split items, asks Jev to pick a category from your own category list (using a few already-categorised examples per category), and lets you review each suggestion, preview with `--dry-run`, or apply only suggestions at or above a confidence threshold with `--auto`. Transfers are skipped and conflicting payee history is left for manual review.
+
+**Jev's role:** Jev picks a category from your list with a confidence; you or the threshold decide what is applied.
+
+**Platform:** Node.js 24 CLI (npm `actual-jev`).
+
+**Product:** [github.com/acifani/actual-jev](https://github.com/acifani/actual-jev)
+
+**Pricing / access:** Free MIT CLI on npm; you supply an Actual Budget server and a TypeSafe API key. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full actual-jev by Alessandro Cifani (CLI that categorises uncategorised Actual Budget transactions with Jev) guide](actual-jev.md) · [Source](https://github.com/acifani/actual-jev)
+
 ### Agent AFK (local coding agent you can walk away from, with optional Jev as the what-if verification judge)
 
 `Open source` · `Free source build` · `BYOK`
