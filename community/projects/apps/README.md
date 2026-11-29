@@ -1862,6 +1862,22 @@ Runnable demo (Chinese docs) in an open-source Minecraft-compatible world: each 
 
 [Full jev-minecraft guide](jev-minecraft.md) · [Source](https://github.com/BHD110/jev-minecraft)
 
+### Jev-Street by Aum Ghag (swarm of 12 analyst agents answering typed questions with Jev to forecast a stock one quarter ahead)
+
+`Open source` · `Free source build` · `BYOK`
+
+Research web app that forecasts where a stock's price will be one quarter ahead and shows its work: 12 analyst agents each read a different slice of a point-in-time company dossier and answer typed, checkable questions with Jev (for example "will EPS beat by more than 5%?"); code pools the answers and runs a valuation Monte Carlo into a price distribution, and every forecast goes into a hashed ledger that is scored against reality. Demo mode uses 12 synthetic companies and an offline simulator. It does not trade and its report avoids buy or sell advice; not financial advice.
+
+**Jev's role:** Jev answers each agent's typed questions; code pools them into a price distribution.
+
+**Platform:** Local web app (FastAPI backend + Vite frontend).
+
+**Product:** [github.com/agcodester/JEV-Street](https://github.com/agcodester/JEV-Street)
+
+**Pricing / access:** Free MIT source build; demo mode runs offline with no keys, live mode needs a TypeSafe key. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Jev-Street by Aum Ghag (swarm of 12 analyst agents answering typed questions with Jev to forecast a stock one quarter ahead) guide](jev-street.md) · [Source](https://github.com/agcodester/JEV-Street)
+
 ### jev-tldraw-voice (voice-controlled tldraw canvas; Jev reads intent, code edits the canvas)
 
 `Open source` · `Free source build` · `BYOK`
