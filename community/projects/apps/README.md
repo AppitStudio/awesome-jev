@@ -720,6 +720,22 @@ Job-search agent that runs on your computer: it searches company job boards and 
 
 [Full Eregion (local job-search agent that scores resume fit, with optional Jev fit scoring for speed) guide](eregion-job-finding-agent.md) · [Source](https://github.com/ethany14/Eregion-Job-Finding-Agent)
 
+### Evidence Review Agent by zser99 (Korean HR tool checking tuition and medical-expense receipts; Jev rules on each policy condition)
+
+`Source available` · `Free source build` · `BYOK`
+
+Korean web app for employee tuition and medical-expense support: it extracts fields from uploaded receipts and certificates, compares them with the application, and has Jev decide each policy condition one by one, sorting cases into approve, reject or check-by-staff. Every decision keeps the policy clause, the evidence value and a confidence for audits and appeals; admins can upload policies and run regression tests before they take effect. Vue frontend, Spring Boot backend, FastAPI AI server; UI and docs in Korean.
+
+**Jev's role:** Jev decides each policy condition with a confidence; code sorts the case; staff confirm uncertain ones.
+
+**Platform:** Self-hosted web app (Docker Compose; Helm and AWS scripts included).
+
+**Product:** [github.com/zser99/evidence-review-agent](https://github.com/zser99/evidence-review-agent)
+
+**Pricing / access:** Free source build (Docker); demo runs without keys using a stand-in model, Jev needs a TypeSafe or AIML API key. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Evidence Review Agent by zser99 (Korean HR tool checking tuition and medical-expense receipts; Jev rules on each policy condition) guide](evidence-review-agent.md) · [Source](https://github.com/zser99/evidence-review-agent)
+
 ### Eyedot · 点睛
 
 `Open source` · `Freemium` · `Commercial` · `BYOK`
