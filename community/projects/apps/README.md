@@ -8306,6 +8306,22 @@ Self-hosted Telegram bot that sends Jev the sender's display name, username, vis
 
 [Full BanHammerBot (Telegram group moderation bot where Jev scores each message, avatar and recent history for ads and spam before any ban) guide](banhammerbot.md) · [Source](https://github.com/crzidea/BanHammerBot)
 
+### Dealbot by Hem Bahadur Pun (Hacksgiving Telegram sales agent for one-off sellers; Jev decides, the writer talks, code enforces)
+
+`Open source` · `Free source build` · `BYOK`
+
+Fly.io Hacksgiving 2026 project: a personal sales agent that answers buyer DMs on Telegram from your live stock (built for second-hand phones). Jev decides buyer type, intent, next step and follow-up; a writer model only words the replies; code enforces the rules, so it bargains above your floor without ever sending the floor price to the language model, holds items for ready buyers, says "sorry, it's sold" kindly and messages waitlisted buyers first when a similar item arrives. A seller dashboard shows every decision with Jev's probabilities.
+
+**Jev's role:** Jev makes each decision about a buyer message; code enforces prices and holds; an LLM writes the wording.
+
+**Platform:** Telegram bot on one Fly.io Sprite (Rust server + web dashboard).
+
+**Product:** [github.com/hempun10/dealbot](https://github.com/hempun10/dealbot)
+
+**Pricing / access:** Free MIT source build; you run it on your own Fly.io Sprite with a Telegram bot, a TypeSafe key and an LLM key. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Dealbot by Hem Bahadur Pun (Hacksgiving Telegram sales agent for one-off sellers; Jev decides, the writer talks, code enforces) guide](dealbot-sales-agent.md) · [Source](https://github.com/hempun10/dealbot)
+
 ### Jev Anti-Spam Bot
 
 `Open source` · `Free source build` · `BYOK`
