@@ -1086,6 +1086,22 @@ French civic quiz comparing your answers on real National Assembly votes with ea
 
 [Full Hémicycle guide](hemicycle.md) · [Source](https://github.com/lduf/hemicycle)
 
+### Ibid by RaYYeR (Hacksgiving voice agent that keeps every story elders tell, footnoted against the public record; Jev decides merges and verdicts)
+
+`Open source` · `Free source build` · `BYOK`
+
+Fly.io Hacksgiving 2026 project: a family records calls with its elders, and Ibid keeps every telling of every story, footnoted against public records (for example ERA5 weather for a remembered snowstorm) without ever correcting anyone; when two relatives disagree, both versions stay. Ollama Cloud runs the voice; Jev decides whether a new story is a retelling, which research route to take and a verdict on each piece of evidence, acting only above set confidence. The demo family is fictional; the README says the live deployment had not been verified yet.
+
+**Jev's role:** Jev decides retelling vs new story, research routes and evidence verdicts; code acts on confidence thresholds.
+
+**Platform:** Web app and voice calls on one Fly.io Sprite.
+
+**Product:** [github.com/RaYYeR220/ibid](https://github.com/RaYYeR220/ibid)
+
+**Pricing / access:** Free MIT source build; you run it on your own Fly.io Sprite with Sprites connectors (Ollama Cloud, TypeSafe, Pinecone, Box and others). Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Ibid by RaYYeR (Hacksgiving voice agent that keeps every story elders tell, footnoted against the public record; Jev decides merges and verdicts) guide](ibid-family-stories.md) · [Source](https://github.com/RaYYeR220/ibid)
+
 ### Inbox Warden
 
 `Open source` · `Free source build` · `BYOK`
