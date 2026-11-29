@@ -2970,6 +2970,22 @@ Browser/PWA drawing game where Mirci the cat keeps guessing what you draw; judgm
 
 [Full Rajzolj Mircinek (drawing game judged by TypeSafe Jev on Cloudflare Workers AI) guide](rajzolj-mircinek.md) · [Source](https://github.com/Slityak/rajzolj-mircinek)
 
+### Recruiter Search by royharden (retrieve-then-rerank candidate search; Jev judges each shortlisted candidate, you set the weights)
+
+`Source available` · `Free source build` · `BYOK`
+
+Full-stack demo of candidate search over 40 fictional profiles: a retriever (BM25, pgvector or hybrid) builds a shortlist, then Jev reranks it with explainable sub-scores for skills, seniority, location and domain (one yes/no question per skill). Code combines the sub-scores with weights you move as sliders, re-sorting with no new API calls; an LLM only parses the query and writes short explanations.
+
+**Jev's role:** Jev judges each candidate against the role; code combines the sub-scores.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/recruiter-jev-reranker](https://github.com/royharden/recruiter-jev-reranker)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Recruiter Search by royharden (retrieve-then-rerank candidate search; Jev judges each shortlisted candidate, you set the weights) guide](recruiter-jev-reranker.md) · [Source](https://github.com/royharden/recruiter-jev-reranker)
+
 ### RefGarden
 
 `Open source` · `Free source build` · `BYOK`
