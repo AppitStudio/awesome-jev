@@ -2834,6 +2834,22 @@ Self-hosted receipt review for Grocy: upload a grocery receipt PDF, OpenAI extra
 
 [Full Penny (grocery receipt review for Grocy, with Jev suggesting storage and groups) guide](penny-grocy.md) · [Source](https://github.com/YuryFilipovich/Penny)
 
+### Phoebe Ball by Skanda (tiny Hacksgiving game: an LLM asks weird questions, Jev rates your answer 0–10)
+
+`Source available` · `Free source build`
+
+Small Hacksgiving 2026 game server: a MiMo model asks one whimsical question at a time and Jev rates the player's answer from 0 to 10 "in Phoebe's taste" through the Sprites TypeSafe connector. One FastAPI file plus a static page; the repository has no README text.
+
+**Jev's role:** Jev scores each answer; the LLM only writes the questions.
+
+**Platform:** Web page served by a FastAPI app on a Fly.io Sprite.
+
+**Product:** [github.com/saiskandadotin/phoebe_ball_hacksgiving](https://github.com/saiskandadotin/phoebe_ball_hacksgiving)
+
+**Pricing / access:** Free source build on a Fly.io Sprite with Xiaomi MiMo and TypeSafe connectors. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Phoebe Ball by Skanda (tiny Hacksgiving game: an LLM asks weird questions, Jev rates your answer 0–10) guide](phoebe-ball.md) · [Source](https://github.com/saiskandadotin/phoebe_ball_hacksgiving)
+
 ### Phone menu (voice IVR where Jev picks the stored reply line)
 
 `Source available` · `Free source build` · `BYOK`
