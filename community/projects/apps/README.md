@@ -2538,6 +2538,22 @@ Daily research digest built from markdown "skills" (topic, sources, what counts 
 
 [Full Morning Brief by royharden (daily research agent driven by markdown skills; Jev scores every fetched item before the LLM summarises) guide](morning-brief-research-agent.md) · [Source](https://github.com/royharden/daily-research-agent)
 
+### Morning Numbers by itashiki124 (Hacksgiving numbers-only market brief with no LLM; Jev only decides when to stay silent)
+
+`Source available` · `Free`
+
+Hacksgiving 2026 agent on a Fly.io Sprite that writes a numbers-only morning brief (VIX, BTC, S&P 500, US 10Y with day-over-day changes) and commits it to its own repository through the GitHub connector. There is no LLM in the code: you can ask it questions and it answers with stored numbers, declining "why", "will" and "should" on the record. A word list decides first; Jev, as a second judge, decides whether a question asks for an opinion and the agent should stay silent.
+
+**Jev's role:** Optional second judge: Jev decides whether a question asks for an opinion so the agent declines; the brief itself never uses it.
+
+**Platform:** Web page served from a Fly.io Sprite.
+
+**Product:** [morning-numbers-b6tmd.sprites.app](https://morning-numbers-b6tmd.sprites.app)
+
+**Pricing / access:** Free public page; self-hosting needs your own Fly.io Sprite and connectors. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Morning Numbers by itashiki124 (Hacksgiving numbers-only market brief with no LLM; Jev only decides when to stay silent) guide](morning-numbers.md) · [Source](https://github.com/itashiki124/morning-numbers)
+
 ### Multi-Agent Support Desk by royharden (Jev triages each ticket, code routes it to a specialist LLM agent or a human queue)
 
 `Source available` · `Free source build` · `BYOK`
