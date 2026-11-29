@@ -2538,6 +2538,22 @@ Daily research digest built from markdown "skills" (topic, sources, what counts 
 
 [Full Morning Brief by royharden (daily research agent driven by markdown skills; Jev scores every fetched item before the LLM summarises) guide](morning-brief-research-agent.md) · [Source](https://github.com/royharden/daily-research-agent)
 
+### Multi-Agent Support Desk by royharden (Jev triages each ticket, code routes it to a specialist LLM agent or a human queue)
+
+`Source available` · `Free source build` · `BYOK`
+
+Customer-support demo where Jev triages every incoming message first, in one request: department, frustration, urgency and whether a human is needed. Routing code then sends the ticket to one of three specialist LLM agents (billing, technical, account) that draft cited replies from a small knowledge base, or to a human escalation queue; replies that fail a confidence and citation check also go to a human. Customers are simulated and nothing is sent.
+
+**Jev's role:** Jev is the triage step; thresholds in code route the ticket; LLM agents only draft replies.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/multi-agent-support-desk](https://github.com/royharden/multi-agent-support-desk)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Multi-Agent Support Desk by royharden (Jev triages each ticket, code routes it to a specialist LLM agent or a human queue) guide](multi-agent-support-desk.md) · [Source](https://github.com/royharden/multi-agent-support-desk)
+
 ### nameworthy (World of Warcraft: Forever name auditor that grades a name with one Jev call)
 
 `Open source` · `Free source build` · `BYOK`
