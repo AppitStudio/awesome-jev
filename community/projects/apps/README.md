@@ -7658,6 +7658,22 @@ Review draft X posts, replies, and quote posts with a scorecard inside the compo
 
 [Full Vibe Check guide](vibecheck.md) · [Source](https://github.com/RafalWilinski/vibecheck)
 
+### VocabBoost by Ömer Faruk Kavlak (Chrome extension that explains a subtitle word in its line without leaving the video; Jev picks the sense)
+
+`Open source` · `Free source build` · `BYOK`
+
+Chrome extension for learning words from films and videos: press a shortcut, the video pauses, the subtitle words become clickable, and clicking one shows the meaning it has in that line with an example. A small built-in model picks the WordNet sense offline; with your own key, Jev picks the sense instead (82.4% on the author's 51 held-out lines, versus 64.7% offline), or Claude or OpenAI write an explanation and translation. Looked-up words go into a local, searchable log linked back to the moment in the video.
+
+**Jev's role:** Jev picks the WordNet sense a word has in its subtitle line; it writes no explanation.
+
+**Platform:** Chrome extension (load unpacked from source).
+
+**Product:** [github.com/farukkavlak/vocabboost](https://github.com/farukkavlak/vocabboost)
+
+**Pricing / access:** Free MIT source build (load unpacked in Chrome); the built-in model is offline and free, the Jev, Claude and OpenAI modes need your own key. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full VocabBoost by Ömer Faruk Kavlak (Chrome extension that explains a subtitle word in its line without leaving the video; Jev picks the sense) guide](vocabboost.md) · [Source](https://github.com/farukkavlak/vocabboost)
+
 ### X Semantic Filter (Chrome extension that folds low-value X posts by your plain-language rules, with Jev)
 
 `Open source` · `Free source build` · `BYOK`
