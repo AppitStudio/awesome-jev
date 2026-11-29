@@ -3468,6 +3468,22 @@ A self-service IT triage agent built with Google ADK 2.0: Jev runs the fast chec
 
 [Full Switchboard by Gaurav Lahoti (IT service desk agent where Jev screens each ticket and Gemini reasons only when needed) guide](gauravlahoti-switchboard.md) · [Source](https://github.com/gauravlahoti/Switchboard)
 
+### Talk-to-Your-Money by royharden (chat-first expense tracker; Jev categorises transactions and routes questions, code does all the maths)
+
+`Source available` · `Free source build` · `BYOK`
+
+Personal finance agent where you log expenses by text, voice or receipt photo and import CSV or PDF statements. Jev categorises transactions ten at a time with calibrated confidence, low-confidence ones go to a review queue with Jev's top three options, and questions like "where did my money go in September?" are routed by Jev to fixed code-computed queries, so every total and budget number comes from SQL/TypeScript rather than a model.
+
+**Jev's role:** Jev categorises and routes questions; code computes every number; the LLM only talks.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/talk-to-your-money](https://github.com/royharden/talk-to-your-money)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Talk-to-Your-Money by royharden (chat-first expense tracker; Jev categorises transactions and routes questions, code does all the maths) guide](talk-to-your-money.md) · [Source](https://github.com/royharden/talk-to-your-money)
+
 ### talktojev (Jev Prime)
 
 `Open source` · `Free` · `BYOK`
