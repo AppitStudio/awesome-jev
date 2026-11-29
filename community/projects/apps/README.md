@@ -3624,6 +3624,22 @@ Email alerts when a company's data practices change: Open Terms Archive history,
 
 [Full ToS Watch guide](tos-watch.md) · [Source](https://github.com/watthem/tos-watch) · [Product homepage](https://tos.watch)
 
+### Trace Forensics by royharden (upload an AI-agent run trace; Jev screens every step for risk, code builds the incident timeline)
+
+`Source available` · `Free source build` · `BYOK`
+
+Forensic timeline for AI-agent run traces (native JSON, OpenAI chat messages or generic JSONL). Jev screens every tool call and agent message in batches of eight for risky, out-of-scope, destructive, track-covering, self-modifying or injected-instruction behaviour; code turns the answers into severity levels, incidents and a run risk score with Paranoid/Balanced/Relaxed presets; an LLM writes the incident report only on demand.
+
+**Jev's role:** Jev screens each trace step; code assigns severity; the LLM writes the report on request.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/trace-forensics](https://github.com/royharden/trace-forensics)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Trace Forensics by royharden (upload an AI-agent run trace; Jev screens every step for risk, code builds the incident timeline) guide](trace-forensics.md) · [Source](https://github.com/royharden/trace-forensics)
+
 ### Transcript Lens
 
 `Open source` · `Free source build` · `BYOK`
