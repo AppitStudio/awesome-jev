@@ -2474,6 +2474,22 @@ Small self-hosted mood tracker (Next.js, PostgreSQL, Drizzle, Better Auth with G
 
 [Full Mood Pixels by mahshid (mood tracker where Jev reads a few words about your day and suggests a mood, energy and self-care nudge) guide](mood-pixels.md) · [Source](https://github.com/mahshid/mood-pixels)
 
+### Morning Brief by royharden (daily research agent driven by markdown skills; Jev scores every fetched item before the LLM summarises)
+
+`Source available` · `Free source build` · `BYOK`
+
+Daily research digest built from markdown "skills" (topic, sources, what counts as relevant, output format). A scheduled Supabase job fetches fresh items for each skill, dedupes them, has Jev score relevance, novelty and quality in batches of ten, ranks them in plain TypeScript, and lets an LLM summarise only the keepers into a published digest page. Ships three example skills and an offline replay of one recorded run per skill.
+
+**Jev's role:** Jev scores each fetched item; code picks the keepers; the LLM only writes the digest.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/daily-research-agent](https://github.com/royharden/daily-research-agent)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Morning Brief by royharden (daily research agent driven by markdown skills; Jev scores every fetched item before the LLM summarises) guide](morning-brief-research-agent.md) · [Source](https://github.com/royharden/daily-research-agent)
+
 ### nameworthy (World of Warcraft: Forever name auditor that grades a name with one Jev call)
 
 `Open source` · `Free source build` · `BYOK`
