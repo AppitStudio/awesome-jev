@@ -2982,6 +2982,22 @@ Full-stack assistant that collects press releases sent by email and lets journal
 
 [Full Press O'Clock (agentic RAG assistant for journalists that screens incoming press-release emails with Jev) guide](press-oclock.md) · [Source](https://github.com/alvillalta/press-oclock)
 
+### Probate by Harsh Bhanushali (Hacksgiving email agents that die every night; a court with a Jev judge decides what the next generation inherits)
+
+`Open source` · `Free source build` · `BYOK`
+
+Hacksgiving 2026 project: a family of email agents on Fly.io Sprites where each generation works an AgentMail inbox, writes a will and is deleted with its Sprite; a two-layer court then tries every memory in the will (plain code checks, then a typed yes/no judge) and convicted tricks become "instincts" the next generation is born with. Jev is the designed layer-2 judge, but the author states the published runs used a labelled Claude Haiku fallback because Jev credits were not available, so nothing in the results measures Jev.
+
+**Jev's role:** Jev is the layer-2 judge when connected (fail-closed); the published runs used a labelled LLM fallback instead.
+
+**Platform:** Web courthouse and docs site; agents run on Fly.io Sprites.
+
+**Product:** [probate-courthouse-bonez.sprites.app](https://probate-courthouse-bonez.sprites.app)
+
+**Pricing / access:** Free read-only public demo; self-hosting is free source (MIT) on your own Fly.io Sprites with AgentMail and TypeSafe connectors. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Probate by Harsh Bhanushali (Hacksgiving email agents that die every night; a court with a Jev judge decides what the next generation inherits) guide](probate-email-agents.md) · [Source](https://github.com/harshbhx/probate)
+
 ### QuantDinger
 
 `Open source` · `Free source build` · `BYOK`
