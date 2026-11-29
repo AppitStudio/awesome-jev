@@ -4764,6 +4764,22 @@ Live checklist for interviews and discovery calls: whisper.cpp transcribes both 
 
 [Full Call Coach by Darlison (live interview checklist on macOS, ticked by Jev) guide](byrondarlison-call-coach.md) · [Source](https://github.com/ByronDarlison/call-coach)
 
+### Calypso by Carlos Antelo (voice assistant that waits until you have really finished speaking; Jev judges completion and picks the command)
+
+`Open source` · `Free source build` · `BYOK`
+
+Voice-controlled assistant built on Moonshine Voice: speech recognition and her voice run on your machine, and Jev judges whether what you've said so far is a finished request (so pauses to think don't trigger half-sentence actions) and which command description fits it. Ships commands for web search, Spotify, screenshots, Reminders and other built-in macOS tools, configured in `calypso.toml`.
+
+**Jev's role:** Jev judges end of request and matches it to a command; local speech models do recognition and voice.
+
+**Platform:** macOS (command-line launch); local speech models.
+
+**Product:** [github.com/anteloc/calypso-ai](https://github.com/anteloc/calypso-ai)
+
+**Pricing / access:** Free source (AGPL-3.0; docs CC BY-SA 4.0); you supply a TypeSafe key. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Calypso by Carlos Antelo (voice assistant that waits until you have really finished speaking; Jev judges completion and picks the command) guide](calypso-voice-assistant.md) · [Source](https://github.com/anteloc/calypso-ai)
+
 ### Capture (sgaabdu4)
 
 `Open source` · `Free source build` · `BYOK`
