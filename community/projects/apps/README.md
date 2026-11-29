@@ -2474,6 +2474,22 @@ Web app where three decision models — OpenAI Decisions, TypeSafe Jev and Cloud
 
 [Full Model vs Market guide](model-vs-market.md) · [Source](https://github.com/yorkeccak/model-vs-market)
 
+### ModSquad by royharden (live-chat moderation copilot demo; Jev answers six questions per message, your policy in code acts)
+
+`Source available` · `Free source build` · `BYOK`
+
+Moderation copilot for streamers, built as a self-contained simulation: it plays a simulated Twitch/YouTube-style chat or a pasted log, and Jev checks each message in one request (toxicity score, spoiler, real question, spam, topic, bot-instruction attempt). Plain code applies your mod policy (hide, blur as spoiler, highlight, flag, suggest a timeout); an LLM only writes the end-of-stream recap and suggested answers. It never connects to real chat accounts or issues real bans.
+
+**Jev's role:** Jev labels every message; code applies the moderation policy; the LLM writes the recap.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/modsquad-chat-mod-bot](https://github.com/royharden/modsquad-chat-mod-bot)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full ModSquad by royharden (live-chat moderation copilot demo; Jev answers six questions per message, your policy in code acts) guide](modsquad-chat-mod.md) · [Source](https://github.com/royharden/modsquad-chat-mod-bot)
+
 ### Monid Social API for agents (pay-per-call social media data for agents, with Jev-powered viral UGC discovery)
 
 `Closed source` · `Paid` · `Commercial`
