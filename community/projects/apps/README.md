@@ -3196,6 +3196,22 @@ Save reels, TikToks, videos and links from any app's share sheet with one line a
 
 [Full Scrapbook/01 by Franco Roura and Alexis Augoustis (share reels and links to yourself; Jev files them into your categories) guide](scrapbook-01.md) · [Source](https://github.com/franco-roura/scrapbook-01)
 
+### Seagulled: Todd on Sprites by FLUJO (Hacksgiving manager agent that hires fresh Fly.io Sprites as workers; Jev rules on their work)
+
+`Open source` · `Free source build` · `BYOK`
+
+Hacksgiving 2026 personal agent with a blunt manager's personality: give Todd a goal and he asks an HR Sprite for workers, each a brand-new Linux Sprite that actually writes and runs the files. Todd reads what they did, Jev gives a typed verdict on the work, the result is filed in Box, Todd remembers it in Pinecone, and every worker Sprite is deleted at the end. All services go through Fly connectors so no API key lives on any Sprite.
+
+**Jev's role:** Jev gives the typed verdict on each worker's output; Gemini or Ollama does the planning.
+
+**Platform:** Web UI on a private Fly.io Sprite; optional Slack.
+
+**Product:** [github.com/flujo-app/seagulled-sprites](https://github.com/flujo-app/seagulled-sprites)
+
+**Pricing / access:** Free source (MIT); runs on your own Fly.io Sprites (Free plan works) with Gemini or Ollama, TypeSafe, Pinecone and Box connectors. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Seagulled: Todd on Sprites by FLUJO (Hacksgiving manager agent that hires fresh Fly.io Sprites as workers; Jev rules on their work) guide](seagulled-todd.md) · [Source](https://github.com/flujo-app/seagulled-sprites)
+
 ### SeeFood (food recognizer with EmbeddingGemma and Jev)
 
 `Source available` · `Free`
