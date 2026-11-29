@@ -3818,6 +3818,22 @@ Hosted product-to-markdown tool: turn a product URL or description into a markdo
 
 [Full Vicaura guide](vicaura.md) · [Source](https://vicaura.com) · [Product homepage](https://vicaura.com)
 
+### Voice Interview Coach by royharden (mock job interviews; Jev detects when you finished speaking and scores answers on STAR)
+
+`Source available` · `Free source build` · `BYOK`
+
+Browser voice app for mock interviews: it speaks a question, listens, and uses Jev on the live transcript as a semantic end-of-turn detector so it does not cut you off during a pause. After each answer Jev scores it on a STAR rubric, plain code decides whether a follow-up is needed, and an LLM writes the follow-up question and the final feedback.
+
+**Jev's role:** Jev listens for end of turn and scores answers; code decides; the LLM talks.
+
+**Platform:** Web app on Supabase (edge functions + Postgres).
+
+**Product:** [github.com/royharden/voice-interview-coach](https://github.com/royharden/voice-interview-coach)
+
+**Pricing / access:** Free source build on Supabase; you supply TypeSafe and LLM keys and a Supabase project. Checked 2026-11-29. Source inspected; live app not run on the review host.
+
+[Full Voice Interview Coach by royharden (mock job interviews; Jev detects when you finished speaking and scores answers on STAR) guide](voice-interview-coach.md) · [Source](https://github.com/royharden/voice-interview-coach)
+
 ### Vonage Video API x Jev support demo
 
 `Open source` · `Free source build` · `BYOK`
