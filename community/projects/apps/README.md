@@ -8476,6 +8476,22 @@ Cloudflare Worker behind the Telegram bot @judge_jev_bot: mention it in any chat
 
 [Full judge-jev by Mikhail Levchenko (Telegram Guest Mode bot that answers yes/no and pick-one questions about a message with Jev probabilities) guide](judge-jev-telegram.md) · [Source](https://github.com/Mishkun/judge-jev)
 
+### Julius Money for Hacksgiving by Spenser Hale (budget check-ins on Telegram from a Fly.io Sprite; Jev picks the category for uncategorized purchases)
+
+`Source available` · `Free` · `BYOK`
+
+Hacksgiving edition of Julius Money: a Sprite reads a spending register from Box, asks on Telegram whether an upcoming subscription is still worth it, checks in on recent and uncategorized purchases, and flags spending that needs a budget change; you press a button, give a reason or ask a question. Jev picks the category for uncategorized purchases, with TypeSafe's companion-Noul thresholds deciding when a person chooses instead, and Ollama writes the sentence Julius says. Without Telegram the same check-ins live in a private web inbox; a static walkthrough runs on fictional data.
+
+**Jev's role:** Jev categorizes uncategorized purchases; below the confidence thresholds the owner decides.
+
+**Platform:** Telegram bot and web inbox on a Fly.io Sprite; static demo site.
+
+**Product:** [hacksgiving.julius.money/](https://hacksgiving.julius.money/)
+
+**Pricing / access:** Hacksgiving demo; the source and bundled Julius Money SDK are proprietary and shown for inspection and local evaluation only. Bring your own TypeSafe, Telegram and Ollama setup. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full Julius Money for Hacksgiving by Spenser Hale (budget check-ins on Telegram from a Fly.io Sprite; Jev picks the category for uncategorized purchases) guide](julius-money-hacksgiving.md) · [Source](https://github.com/spenserhale/JuliusMoneyHacksgiving)
+
 ### mail-agent (always-on Gmail agent that uses Jev to sort mail into alerts, digests and todos in Telegram or Lark)
 
 `Open source` · `Free source build`
