@@ -3634,6 +3634,22 @@ Live-stream overlay for old-school programming channels built with React95: eigh
 
 [Full stream95 (Windows 95-style live-stream overlay whose chat is moderated by rules and Jev before it shows) guide](stream95.md) · [Source](https://github.com/frederico-kluser/stream95)
 
+### Supper Call by N DIVIJ (evening phone call for an older adult living alone; label rules and Jev decide when to phone the family)
+
+`Open source` · `Free source build` · `BYOK`
+
+One Fly.io Sprite that phones an older adult every evening, asks what she ate and took, checks her answers word for word against the food warnings on her own medicine labels, and phones her family only when it matters. Code applies the label rules and Jev answers typed questions about the transcript (ordinary day, worry, label warning, emergency); Pinecone keeps a week of diet checkpoints and Ollama reads each call. The author's 36 scored evenings (in EVAL.md) include one missed emergency, which is written up. Not a medical device. Built for Fly.io Hacksgiving.
+
+**Jev's role:** Jev classifies each call's transcript against the label findings; code decides who is phoned.
+
+**Platform:** Web app and phone agent on a Fly.io Sprite; any phone, no app needed.
+
+**Product:** [supper-call-app-b62uc.sprites.app/demo](https://supper-call-app-b62uc.sprites.app/demo)
+
+**Pricing / access:** Free MIT source and a no-login web demo; running it needs your own Fly.io Sprite and provider connectors (TypeSafe, Pinecone, Apify, Ollama, ElevenLabs, Pushover) and phone calling. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full Supper Call by N DIVIJ (evening phone call for an older adult living alone; label rules and Jev decide when to phone the family) guide](supper-call.md) · [Source](https://github.com/N-45div/SupperCall)
+
 ### Surge Desk
 
 `Source available` · `Free` · `BYOK`
