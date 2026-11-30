@@ -5296,6 +5296,22 @@ Control macOS apps and perform Chrome tasks through an experimental voice assist
 
 [Full macbrow guide](macbrow.md) · [Source](https://github.com/timpratim/macbrow)
 
+### MacSweep by Mohd Faizan Othman (native macOS Gmail cleaner that finds promo senders, unsubscribes and archives with undo; Jev classifies each sender)
+
+`Open source` · `Free source build` · `BYOK`
+
+Native Rust macOS app with a Liquid Glass interface that cleans a Gmail inbox like CCleaner: a read-only IMAP scan lists every sender with real stats, works out whether and how each can be unsubscribed (RFC 8058 one-click, mailto or a page link), and Clean unsubscribes and archives old mail with a logged Undo; nothing is deleted. Jev answers typed questions for each sender (category, still useful to you, how sales-heavy) and a cheap chat model is asked only when Jev is unsure. Safety rules (DKIM/SPF and HTTPS before clicking, never-touch locks for people, receipts, OTPs and banks) are code, not AI.
+
+**Jev's role:** Jev classifies each sender (category, still useful, sales intensity); deterministic code makes every safety decision.
+
+**Platform:** macOS 13+ app (Apple-silicon release DMG, or build from source); also a CLI.
+
+**Product:** [github.com/skyjuice/MacSweep/releases/latest](https://github.com/skyjuice/MacSweep/releases/latest)
+
+**Pricing / access:** Free MIT app (signed release DMG for Apple silicon, or build from source); Jev runs through your own OpenRouter key, about $0.0001 per sender by the README's estimate. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full MacSweep by Mohd Faizan Othman (native macOS Gmail cleaner that finds promo senders, unsubscribes and archives with undo; Jev classifies each sender) guide](macsweep.md) · [Source](https://github.com/skyjuice/MacSweep)
+
 ### Meeting copilot by Dzmitry Harupa (Russian-language Google Meet helper where Jev spots questions aimed at you and picks an answer card or hands off to Claude Code)
 
 `Source available` · `Free source build` · `BYOK`
