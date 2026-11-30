@@ -3832,6 +3832,22 @@ Forensic timeline for AI-agent run traces (native JSON, OpenAI chat messages or 
 
 [Full Trace Forensics by royharden (upload an AI-agent run trace; Jev screens every step for risk, code builds the incident timeline) guide](trace-forensics.md) · [Source](https://github.com/royharden/trace-forensics)
 
+### trading-jev by mario (momentum screen for Indonesian IDX small caps where Jev decides ENTER or SKIP and a journal scores whether it was right; places no orders)
+
+`Source available` · `Free source build` · `BYOK`
+
+Standard-library Python screen for the IDX "gorengan" price band: Python fetches IDX and Yahoo Finance data and computes 23 categories, Jev scores the shortlist and decides ENTER or SKIP, and every decision is journalled in SQLite so you can check later whether the model earned its place. A local web UI shows the scan, the journal and calibration. No orders are placed; a human presses buy. Not financial advice; the design record (`MASTER_PLAN.md`) lists the author's measurements.
+
+**Jev's role:** Jev makes the ENTER/SKIP call on each shortlisted stock; code computes the indicators and keeps the journal.
+
+**Platform:** Local Python app with a browser UI on 127.0.0.1.
+
+**Product:** [github.com/mariobgsp/trading-jev](https://github.com/mariobgsp/trading-jev)
+
+**Pricing / access:** Free source build run on your own machine; you supply the decision-model key (the author used `jev-1.13-free`). Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full trading-jev by mario (momentum screen for Indonesian IDX small caps where Jev decides ENTER or SKIP and a journal scores whether it was right; places no orders) guide](trading-jev-idx.md) · [Source](https://github.com/mariobgsp/trading-jev)
+
 ### Transcript Lens
 
 `Open source` · `Free source build` · `BYOK`
