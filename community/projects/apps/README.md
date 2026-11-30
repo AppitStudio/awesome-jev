@@ -50,6 +50,22 @@ Ranked daily AI-news site and digest whose importance scoring can use Jev throug
 
 [Full AI;DR guide](aidr.md) · [Source](https://github.com/duyet/aidr)
 
+### Allowance by Sele / Nuntio (personal agent with an allowance on a Fly.io Sprite: the model proposes, your rules decide, Jev checks it is what you asked for)
+
+`Open source` · `Free source build` · `BYOK`
+
+Personal agent that lives on a Fly.io Sprite. You ask in plain words, an Ollama model proposes an action, a rulebook the model cannot see decides it (caps, merchants, a $500 hard limit no approval can lift), and Jev scores whether the proposed action is what you actually asked for, so a same-price swap (a notebook for headphones) waits for you. Anything outside the rules waits for approval and every action leaves a receipt. No API keys on the Sprite; services go through Sprites connectors. Built for Fly.io Hacksgiving 2026; demo purchases are in test mode.
+
+**Jev's role:** Jev checks the proposed action matches your request; deterministic rules decide everything else.
+
+**Platform:** Web app and agent on a Fly.io Sprite.
+
+**Product:** [nuntio.finance](https://nuntio.finance)
+
+**Pricing / access:** Free MIT source; you run it on your own Fly.io Sprite with your own Ollama Cloud and TypeSafe connectors (purchases in the demo use test mode). Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full Allowance by Sele / Nuntio (personal agent with an allowance on a Fly.io Sprite: the model proposes, your rules decide, Jev checks it is what you asked for) guide](nuntio-allowance.md) · [Source](https://github.com/SeventhOdyssey71/nuntio-allowance)
+
 ### Anyhour (open-source AI for your website that answers visitors, catches leads and pings you on WhatsApp, with Jev cleaning crawled page text)
 
 `Open source` · `Free source build` · `BYOK`
