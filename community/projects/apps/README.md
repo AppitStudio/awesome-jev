@@ -1338,6 +1338,22 @@ Race UI that labels 1,000 withheld-star app reviews: TypeSafe Jev typed question
 
 [Try Jev Column Race](https://jev-column-race.vercel.app) · [Full Jev Column Race guide](jev-column-race.md) · [Source](https://github.com/goodrahstar/jev-column-race)
 
+### Jev Dashboards by Sukriti Sehgal (turns a messy CSV or Google Sheet into a live dashboard; Jev decides what each column means, code does the maths)
+
+`Source available` · `Free source build` · `BYOK`
+
+Self-hosted web app: connect a CSV, JSON export or Google Sheet and get a live dashboard in seconds. Jev answers typed questions once per column (type, role, cents or not, filter) and once per table for units, a question is shown to the user when a unit decision is unsure (0.2 to 0.8), and tested code parses dates, money formats and booleans and does every aggregation. A Decision Inspector shows each decision with its probability. Includes an evaluation harness comparing rules, gradient boosting, LLMs and decision models, with the author's single-run results on a mostly synthetic set presented as learning notes, not a benchmark.
+
+**Jev's role:** Jev types each column and its units; code parses and computes everything.
+
+**Platform:** Self-hosted web app (FastAPI backend + Next.js 15 frontend), run locally.
+
+**Product:** [github.com/sukritisehgal-28/jev-dashboards](https://github.com/sukritisehgal-28/jev-dashboards)
+
+**Pricing / access:** Free source build (self-hosted FastAPI + Next.js); live mode needs your TypeSafe key with a default $1.00 spend cap, and `JEV_MOCK=1` runs offline for free. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full Jev Dashboards by Sukriti Sehgal (turns a messy CSV or Google Sheet into a live dashboard; Jev decides what each column means, code does the maths) guide](jev-dashboards.md) · [Source](https://github.com/sukritisehgal-28/jev-dashboards)
+
 ### Jev Decision Game by royharden ("Should the agent do this?" quiz comparing your call with Jev's probabilities and the crowd)
 
 `Source available` · `Free source build` · `BYOK`
