@@ -266,6 +266,22 @@ Public paper-trading experiment: Ferdi (TypeSafe Jev) and Bodi (OpenAI Decisions
 
 [Full Bot Derby (Jev and OpenAI Decisions compete in a paper-trading experiment) guide](bot-derby.md) · [Source](https://github.com/Day-in-the-Country-LLC/bot-derby)
 
+### Break Glass by OoJae (family emergency agent on Fly.io Sprites: the only computer allowed to open the medical binder exists only during an incident; Jev decides what it may do without asking)
+
+`Source available` · `Free source build` · `BYOK`
+
+Emergency agent for one family. Scanning the card on the fridge and entering the family PIN pages everyone on call and creates a computer just for that incident; the Box connector is granted only to Sprites with that name prefix, so only it can open the family's medical binder, and it is deleted when the emergency is resolved. A second Sprite, the desk, plans the response: Jev decides what it may do without asking and Pinecone remembers what the family learned before. Only typed records cross between the two. Built for Fly.io Hacksgiving 2026; the live drill uses a made-up family.
+
+**Jev's role:** Jev decides which actions the desk may take without asking a family member.
+
+**Platform:** Web app and agents on Fly.io Sprites.
+
+**Product:** [bg-door-b642d.sprites.app/drill](https://bg-door-b642d.sprites.app/drill)
+
+**Pricing / access:** Free source build and a live drill with a demo family; real use needs your own Fly.io Sprites, Box, TypeSafe, Pinecone and Pushover. Checked 2026-11-30. Source inspected; live app not run on the review host.
+
+[Full Break Glass by OoJae (family emergency agent on Fly.io Sprites: the only computer allowed to open the medical binder exists only during an incident; Jev decides what it may do without asking) guide](break-glass-family-emergency.md) · [Source](https://github.com/OoJae/break-glass)
+
 ### Broccoli (open-source employee operations system that uses Jev decisions to read imported HR files and set up time-off rules)
 
 `Open source` · `Free source build` · `BYOK`
