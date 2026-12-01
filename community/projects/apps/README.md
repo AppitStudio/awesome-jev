@@ -3384,6 +3384,22 @@ A support bot for a fictional fashion store: customers can track an order, check
 
 [Full Saanjh Clothing support demo by Swastik Methi (store support bot where Jev checks every drafted reply before it is sent) guide](saanjh-support-demo.md) · [Source](https://github.com/SwastikMethi/JEV-LLM)
 
+### SafeSweep by jevplay.games (two-board minesweeper race against Jev from the same opening square, where every reveal is a bet that the square is safe)
+
+`Open source` · `Free` · `BYOK`
+
+Server-authoritative minesweeper race: you and Jev open the same coordinate on independently generated boards, and the first to reveal every safe cell wins. Jev only chooses among candidate cells the solver supplies from the public view, never hidden state, and its answer is validated against them. Beginner, intermediate and expert boards; difficulty changes deduction budgets rather than adding random mistakes. Every match produces a deterministic, hash-linked replay and verified leaderboard entries. Without a key the opponent is a labelled local heuristic.
+
+**Jev's role:** Picks the next cell to reveal from the solver's candidates; code owns the boards, rules and scoring.
+
+**Platform:** Hosted web game (pre-rename address minesweeper.jevplay.games; safesweep.jevplay.games not live yet when checked); also self-hosted on Node or Cloudflare Workers + D1.
+
+**Product:** [minesweeper.jevplay.games](https://minesweeper.jevplay.games)
+
+**Pricing / access:** Free hosted game at the pre-rename address minesweeper.jevplay.games (resolved on 2026-12-02); self-hosting live Jev needs your own TypeSafe key. Source inspected; live app not run on the review host.
+
+[Full SafeSweep by jevplay.games (two-board minesweeper race against Jev from the same opening square, where every reveal is a bet that the square is safe) guide](safesweep.md) · [Source](https://github.com/jevplay-games/jev-minesweeper)
+
 ### Samantha AI by Ricky Macharm (voice-first language-learning companion; Jev triages uploaded material before Gemini builds lessons)
 
 `Source available` · `Free source build` · `BYOK`
