@@ -988,6 +988,22 @@ Hacksgiving 2026 web app that takes a person from a brief to a finished logo kit
 
 [Full Gala by Frilly (logo-design agent: Gemini draws, Jev makes every pick and check, code owns the steps) guide](gala-logo-agent.md) · [Source](https://github.com/jfreyna/gala-logo-agent)
 
+### Garage Interrupt by Greg Jones (showcase site where Jev decides which NHTSA recalls, investigations and complaints matter to one specific vehicle)
+
+`Open source` · `Free`
+
+Public showcase for Jev as an attention filter. NHTSA publishes a constant stream of manufacturer communications, recalls, investigations and owner complaints; for each of sixteen fictional vehicle profiles, Jev gets the vehicle state, one notice and five typed questions, and code maps the probabilities to Ignored, Worth knowing or Interrupt. Decisions are cached per vehicle-notice-contract hash, so the static site serves without any Jev calls, and a release gate refuses to build if a pair has no decision or a notice's text changed. It does not diagnose vehicles or write explanations.
+
+**Jev's role:** Answers five typed attention questions for every vehicle and NHTSA notice pair; code turns them into the verdict.
+
+**Platform:** Hosted static site; also builds locally with Node.js.
+
+**Product:** [garageinterrupt.gregjones.io](https://garageinterrupt.gregjones.io)
+
+**Pricing / access:** Free hosted site; rebuilding decisions needs your own TypeSafe key. Checked 2026-12-02. Source inspected; live app not run on the review host.
+
+[Full Garage Interrupt by Greg Jones (showcase site where Jev decides which NHTSA recalls, investigations and complaints matter to one specific vehicle) guide](garage-interrupt.md) · [Source](https://github.com/gregjonesio/garage-interrupt)
+
 ### Gatanás The Michi by Ariel GonzAgüer (Hacksgiving stray-cat agent on a Fly.io Sprite; Jev decides which "gift" each server finding deserves)
 
 `Open source` · `Free` · `BYOK`
