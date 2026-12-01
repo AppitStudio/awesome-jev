@@ -7132,6 +7132,22 @@ Chrome extension that autofills web forms from unstructured personal notes with 
 
 [Full Jevfill guide](jevfill.md) · [Source](https://github.com/imohitmayank/jevfill)
 
+### JevLens by Albert Hsieh (Chrome extension that badges X, Threads and article content with Jev signals for spam, engagement bait, AI content farms, bot-like accounts, political framing and adult promotion)
+
+`Open source` · `Free source build` · `BYOK`
+
+Manifest V3 Chrome extension that annotates articles and X/Twitter and Threads posts with typed Jev decisions, then shows badges and can mark, dim or collapse posts. Since v0.5 it also extracts up to three post images and analyses them locally (Chrome's built-in Prompt API, OCR and QR detection where available), so Jev sees structured image evidence instead of the raw image. There is no proxy: the extension calls TypeSafe directly with your key. The interface is in Traditional Chinese. Distinct from the listed k4its1t/jevlens evaluation tool.
+
+**Jev's role:** Classifies each post or article into typed signals; the extension decides how to badge, dim or collapse.
+
+**Platform:** Chrome (Manifest V3), loaded unpacked from the repository; not in the Chrome Web Store.
+
+**Product:** [github.com/knowlet/jevlens](https://github.com/knowlet/jevlens)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full JevLens by Albert Hsieh (Chrome extension that badges X, Threads and article content with Jev signals for spam, engagement bait, AI content farms, bot-like accounts, political framing and adult promotion) guide](knowlet-jevlens.md) · [Source](https://github.com/knowlet/jevlens)
+
 ### jevx
 
 `Open source` · `Free source build` · `BYOK`
