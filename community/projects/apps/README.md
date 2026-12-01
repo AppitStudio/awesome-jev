@@ -3954,6 +3954,22 @@ Hosted tool registry from Superdesign: agents use one base URL and token to call
 
 [Full Treg ("OpenRouter for agent tools": pay-per-call tool catalog whose tool search is judged by Jev) guide](treg.md) · [Source](https://github.com/superdesigndev/treg)
 
+### Typecheckers by jevplay.games (American checkers against Jev, where every Jev move is a typed choice you can inspect, replay and verify)
+
+`Open source` · `Free source build` · `BYOK`
+
+Single-page American checkers game. The server generates the legal moves and Jev picks one as a typed choice, so its moves can be inspected, replayed and checked; leaderboards are verified and match analytics can be exported. The default opponent is a local search engine that is labelled as practice and never enters an official leaderboard.
+
+**Jev's role:** Picks Jev's move from the server's list of legal moves; code enforces the rules and multi-jump captures.
+
+**Platform:** Self-hosted web app: local Node dev server on 127.0.0.1:8787 or a Cloudflare Worker deployment; the README's hosted address did not resolve when checked on 2026-12-01.
+
+**Product:** [github.com/jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Typecheckers by jevplay.games (American checkers against Jev, where every Jev move is a typed choice you can inspect, replay and verify) guide](typecheckers.md) · [Source](https://github.com/jevplay-games/jev-checkers-analytics)
+
 ### Typecrack by jevplay.games (two-leg Mastermind-style code-breaking duel against Jev, with a server-authoritative backend and replay verification)
 
 `Open source` · `Free source build` · `BYOK`
