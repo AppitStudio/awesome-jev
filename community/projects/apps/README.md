@@ -4828,6 +4828,22 @@ Open-source AI agent that operates the Unreal Editor (levels, blueprints, materi
 
 [Full UE Box (Unreal Editor agent with a Jev judge role) guide](uebox-jev-judge.md) · [Source](https://github.com/ueboxai/uebox)
 
+### Vibeless by Vibeless LLC (desktop project manager for Claude Code, Codex, Cursor and OpenCode; paid plans add Jev checks that flag scope drift on each finished ticket)
+
+`Closed source` · `Freemium` · `Commercial`
+
+Desktop app that keeps specs, decisions, constraints, phases and tickets outside the agent's memory and serves them to coding agents through a local MCP server and hooks, so every session starts with the project record and agents cannot rewrite the rules. Recorder hooks log the files, commands and prompts of each ticket into a receipt, and a free deterministic drift check flags work that leaves the ticket. On paid plans Jev then reads each new ticket receipt and flags scope drift or a ticket whose text is out of date.
+
+**Jev's role:** Reads each finished ticket receipt (only files written for that ticket) and flags scope drift or an outdated ticket; the deterministic drift check runs first and stays free.
+
+**Platform:** Windows 10+ (64-bit) and macOS 13.3+ on Apple silicon; works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot (Antigravity and Gemini CLI experimental).
+
+**Product:** [vibeless.pro](https://www.vibeless.pro/)
+
+**Pricing / access:** Free plan (one project, no AI features); Basic $9.99/mo, Pro $29.99/mo, Developer $59.99/mo with monthly AI credits and a 7-day trial; team plans $29.99 and $79.99 per seat per month. Jev checks are on every paid plan and use credits. See the [pricing page](https://www.vibeless.pro/pricing). Checked 2026-12-01. Closed source — implementation not inspected; Jev evidence is the vendor's pricing page, docs and [X post](https://x.com/VibelessLLC/status/2127587124245570032). Not an endorsement.
+
+[Full Vibeless by Vibeless LLC (desktop project manager for Claude Code, Codex, Cursor and OpenCode; paid plans add Jev checks that flag scope drift on each finished ticket) guide](vibeless.md) · [Source](https://www.vibeless.pro/) · [Product homepage](https://www.vibeless.pro/)
+
 ### Viva Recall (flashcards you answer in your own words, marked by Jev, with an appeal agent you can argue with)
 
 `Source available` · `Free source build` · `BYOK`
