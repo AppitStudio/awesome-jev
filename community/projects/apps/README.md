@@ -266,6 +266,22 @@ Public paper-trading experiment: Ferdi (TypeSafe Jev) and Bodi (OpenAI Decisions
 
 [Full Bot Derby (Jev and OpenAI Decisions compete in a paper-trading experiment) guide](bot-derby.md) · [Source](https://github.com/Day-in-the-Country-LLC/bot-derby)
 
+### Box Score by jevplay.games (Dots and Boxes against a server-side Jev opponent, with deterministic replays and a stat sheet for every move)
+
+`Open source` · `Free source build` · `BYOK`
+
+Classic Dots and Boxes on a 4×4 board in one page against Jev. On Jev's turns the server lists the admissible edges and Jev picks one with a Choice question; each match keeps a deterministic replay, hash-linked evidence for every decision and exports of the box score. Without a key the game runs in clearly labelled local-practice mode, and Discord sign-in needs your own Discord application.
+
+**Jev's role:** Chooses Jev's edge from the server's admissible list; code enforces captures, extra moves and scoring.
+
+**Platform:** Self-hosted web app (local Node dev server or a Cloudflare Worker + D1 deployment); the README's hosted subdomain did not resolve when checked on 2026-12-02.
+
+**Product:** [github.com/jevplay-games/jev-dots-and-boxes](https://github.com/jevplay-games/jev-dots-and-boxes)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Box Score by jevplay.games (Dots and Boxes against a server-side Jev opponent, with deterministic replays and a stat sheet for every move) guide](box-score.md) · [Source](https://github.com/jevplay-games/jev-dots-and-boxes)
+
 ### Break Glass by OoJae (family emergency agent on Fly.io Sprites: the only computer allowed to open the medical binder exists only during an incident; Jev decides what it may do without asking)
 
 `Source available` · `Free source build` · `BYOK`
