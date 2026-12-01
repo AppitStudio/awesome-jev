@@ -2820,6 +2820,22 @@ Next.js web app where you paste text, pick a rule set you wrote, and Jev judges 
 
 [Full OnBrief (check text against your own nested rules with Jev) guide](onbrief-rule-checker.md) · [Source](https://github.com/samaksh-bajaj/on-brief)
 
+### One search bar, 210 agents by Gabriel Rojas (demo bank where Jev routes each search to one of 210 banking agents in a single call, with a measured eval)
+
+`Open source` · `Free`
+
+Next.js demo of a fictional bank, San Sebastian, with one search bar in front of 210 banking agents. As you type, Jev picks an agent and returns a probability for each option; below a 60% cutoff the page offers the top choices instead of guessing. Agent cards and their sample replies are examples, and all payments and account changes are fake. The README reports 97.3% routing accuracy on 300 test queries written without seeing the agent descriptions (1,500 live calls), a median of 204 ms, and a side-by-side against Claude Haiku 5.5 with all options as tools, including the bars it missed.
+
+**Jev's role:** Chooses the agent for each query from 210 options and supplies the confidence used for the clarify-or-route cutoff.
+
+**Platform:** Hosted web demo on Vercel; also runs locally with Node.js.
+
+**Product:** [banking-intent-router.vercel.app/](https://banking-intent-router.vercel.app/)
+
+**Pricing / access:** Free hosted demo with sample data; self-hosting live routing needs a Vercel AI Gateway credential with credit. Checked 2026-12-01. Source inspected; live app not run on the review host.
+
+[Full One search bar, 210 agents by Gabriel Rojas (demo bank where Jev routes each search to one of 210 banking agents in a single call, with a measured eval) guide](banking-intent-router.md) · [Source](https://github.com/gabrielrojasnyc/banking-intent-router)
+
 ### open-annie
 
 `Open source` · `Free source build` · `BYOK`
