@@ -4066,6 +4066,22 @@ Browser game: four positions, six symbols, ten guesses. You break a code the ser
 
 [Full Typecrack by jevplay.games (two-leg Mastermind-style code-breaking duel against Jev, with a server-authoritative backend and replay verification) guide](typecrack.md) · [Source](https://github.com/jevplay-games/jev-mastermind)
 
+### Typedoku by jevplay.games (Sudoku race against Jev on separate boards, where every digit Jev places is a typed choice with validated evidence)
+
+`Open source` · `Free source build` · `BYOK`
+
+You and Jev get the same Sudoku on separate boards under a server-owned clock, and the first correct completion wins. On each move the server lists candidate actions with their deduction technique and features, and Jev picks one with a Choice question; every placed digit comes with the evidence that justified it, and an analytics workbench lets you inspect the race. Without a TypeSafe key the opponent is prominently labelled Local heuristic and every game is practice.
+
+**Jev's role:** Chooses the next placement or deduction from the server's certified candidates; code checks every move.
+
+**Platform:** Self-hosted web app (local Node dev server or a Cloudflare Worker + D1 deployment); the README's hosted subdomain did not resolve when checked on 2026-12-02.
+
+**Product:** [github.com/jevplay-games/jev-sudoku-analytics](https://github.com/jevplay-games/jev-sudoku-analytics)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Typedoku by jevplay.games (Sudoku race against Jev on separate boards, where every digit Jev places is a typed choice with validated evidence) guide](typedoku.md) · [Source](https://github.com/jevplay-games/jev-sudoku-analytics)
+
 ### TypeSafe Classifier Dashboard by lecharles (local Next.js app that classifies support e-mails, video titles or any text with Jev and charts the answers)
 
 `Source available` · `Free source build` · `BYOK`
