@@ -3574,6 +3574,22 @@ Local inbox dashboard for enterprise translation intake: it reads unread Gmail o
 
 [Full Slator Localization Request Readiness Inbox guide](slator-localization-inbox.md) · [Source](https://github.com/alexslator/Localization-Email-Analysis)
 
+### Slide Score by jevplay.games (two-board 2048 duel against Jev with the same hidden spawns and every decision on the record)
+
+`Open source` · `Free source build` · `BYOK`
+
+Browser duel on 2048 rules: you and Jev each play your own 4×4 board and both get the same hidden tile spawns. The server owns the rules and randomness, asks Jev typed Score questions about each candidate slide, and records every decision with the candidates and probabilities for replay and analytics. Without a TypeSafe key the opponent is a clearly labelled local heuristic for practice. Discord sign-in and leaderboards need your own deployment.
+
+**Jev's role:** Scores each legal slide on the server; code applies the best-scored move and the rules.
+
+**Platform:** Self-hosted web app (local Node dev server or a Cloudflare Worker + D1 deployment); the README's hosted subdomain did not resolve when checked on 2026-12-02.
+
+**Product:** [github.com/jevplay-games/jev-2048-arcade](https://github.com/jevplay-games/jev-2048-arcade)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Slide Score by jevplay.games (two-board 2048 duel against Jev with the same hidden spawns and every decision on the record) guide](slide-score.md) · [Source](https://github.com/jevplay-games/jev-2048-arcade)
+
 ### SmartDoc Vision (self-hosted archive and drawing review platform with Jev classifiers)
 
 `Open source` · `Free source build` · `BYOK`
