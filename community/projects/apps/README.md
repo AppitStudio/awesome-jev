@@ -3918,6 +3918,22 @@ WebGL swarm of 1,000 light particles whose strategy (flee, attack, protect, spli
 
 [Full THE SWARM guide](the-swarm.md) · [Source](https://github.com/machine1986/the-swarm)
 
+### Tic-Tac-Typed by jevplay.games (tic-tac-toe against Jev, where every Jev move answers a typed question and every move is on the record)
+
+`Open source` · `Free source build` · `BYOK`
+
+Classic three-in-a-row in one page against Jev, built around a real TypeSafe adapter, an authoritative backend, Discord sign-in and verified leaderboards. Every Jev move comes from typed Choice questions about the legal squares, including what outcome each candidate leads to under best play, and is recorded with its probabilities. Without credentials the game plays a clearly labelled perfect-play fallback. The bundled exhaustive audit measures the rules space; the README says it is not a live Jev strength benchmark.
+
+**Jev's role:** Chooses Jev's square from the legal moves; code owns the board, legality and results.
+
+**Platform:** Self-hosted web app (local Node dev server or a Cloudflare Worker + D1 deployment); the README's hosted subdomain did not resolve when checked on 2026-12-02.
+
+**Product:** [github.com/jevplay-games/jev-tic-tac-toe](https://github.com/jevplay-games/jev-tic-tac-toe)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Tic-Tac-Typed by jevplay.games (tic-tac-toe against Jev, where every Jev move answers a typed question and every move is on the record) guide](tic-tac-typed.md) · [Source](https://github.com/jevplay-games/jev-tic-tac-toe)
+
 ### Todoist Comms by Doist (team chat built into Todoist, with a Jev-powered inbox)
 
 `Closed source` · `Pricing unverified` · `Commercial`
