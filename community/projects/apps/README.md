@@ -3954,6 +3954,22 @@ Hosted tool registry from Superdesign: agents use one base URL and token to call
 
 [Full Treg ("OpenRouter for agent tools": pay-per-call tool catalog whose tool search is judged by Jev) guide](treg.md) · [Source](https://github.com/superdesigndev/treg)
 
+### Typecrack by jevplay.games (two-leg Mastermind-style code-breaking duel against Jev, with a server-authoritative backend and replay verification)
+
+`Open source` · `Free source build` · `BYOK`
+
+Browser game: four positions, six symbols, ten guesses. You break a code the server generated, then Jev breaks yours, and the lower codebreaking cost wins. On Jev's turns code first minimax-filters the candidate guesses and Jev picks one from that shortlist. The server holds secrets and feedback, commits to codes with salted hashes and can replay matches to verify them. Without a TypeSafe key the opponent is a local solver that is always labelled "not Jev" and never ranked.
+
+**Jev's role:** Chooses each guess while breaking your code; code computes feedback, legality and scoring.
+
+**Platform:** Self-hosted web app: local Node dev server on 127.0.0.1:8787 or a Cloudflare Worker deployment; the README's hosted address did not resolve when checked on 2026-12-01.
+
+**Product:** [github.com/jevplay-games/jev-mastermind](https://github.com/jevplay-games/jev-mastermind)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Typecrack by jevplay.games (two-leg Mastermind-style code-breaking duel against Jev, with a server-authoritative backend and replay verification) guide](typecrack.md) · [Source](https://github.com/jevplay-games/jev-mastermind)
+
 ### TypeSafe Classifier Dashboard by lecharles (local Next.js app that classifies support e-mails, video titles or any text with Jev and charts the answers)
 
 `Source available` · `Free source build` · `BYOK`
