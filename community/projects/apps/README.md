@@ -3010,6 +3010,22 @@ Self-hosted photo gallery where Jev's image questions rate every photo on dozens
 
 [Full Photo Ferret guide](photo-ferret.md) · [Source](https://github.com/JonesSteven/photo-ferret)
 
+### Pic Lyric by Veda Javalagi (upload a photo and get songs from your own Spotify playlists whose lyrics mention what is in it)
+
+`Source available` · `Free source build` · `BYOK`
+
+Small local web app: it syncs the songs in the Spotify playlists you created, fetches their lyrics from LRCLIB, then asks Jev, in one image request, whether each thing your lyrics mention appears in the photo. Code shortlists songs that mention a detected thing (probability above 0.7), and a second Jev pass per song checks whether the lyrics refer to something in the photo; the top 3 win.
+
+**Jev's role:** Detects which lyric objects appear in the photo, then re-ranks shortlisted songs; code does the matching and thresholds.
+
+**Platform:** Local FastAPI web app in the browser (runs on your machine at 127.0.0.1:8000); no hosted demo.
+
+**Product:** [github.com/vjavalagi/piclyric](https://github.com/vjavalagi/piclyric)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Pic Lyric by Veda Javalagi (upload a photo and get songs from your own Spotify playlists whose lyrics mention what is in it) guide](piclyric.md) · [Source](https://github.com/vjavalagi/piclyric)
+
 ### Pipette by ferced (free daily edition of new research papers, labelled and ranked by Jev with the authors' own words first)
 
 `Open source` · `Free`
