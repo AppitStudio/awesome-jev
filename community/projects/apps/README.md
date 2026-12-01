@@ -6930,6 +6930,22 @@ Chrome Manifest V3 extension that scans page text for fraud, advertising, AI slo
 
 [Full Jev Content Guard guide](jev-content-guard.md) · [Source](https://github.com/serejkaaa512/jev-content-guard-ext)
 
+### Jev Feed Filter by Sam (Chrome extension that asks Jev which posts to show in X's For You feed and collapses the rest)
+
+`Source available` · `Free source build` · `BYOK`
+
+Chrome extension plus a tiny local Node server that filters X's For You feed. Each post's text goes to Jev as one Choice question with two labels, show or hide; hidden posts collapse into a pink row with a Show post button. The included criteria favour AI, software engineering and thoughtful literature and hide clickbait, engagement bait and emotional manipulation; you rewrite the question in `server.mjs` for your own feed. Decisions are cached in Chrome, and a sample feed lets you try it without X.
+
+**Jev's role:** Decides show or hide for every post in the For You feed.
+
+**Platform:** Desktop Chrome (load unpacked) with a local Node server on 127.0.0.1.
+
+**Product:** [github.com/gadri-07/jev-feed](https://github.com/gadri-07/jev-feed)
+
+**Pricing / access:** Free source build; Jev calls are billed to your own OpenRouter account. Checked 2026-12-02. Source inspected; live app not run on the review host.
+
+[Full Jev Feed Filter by Sam (Chrome extension that asks Jev which posts to show in X's For You feed and collapses the rest) guide](jev-feed-filter.md) · [Source](https://github.com/gadri-07/jev-feed)
+
 ### Jev Fit Scorer
 
 `Open source` · `Free source build` · `BYOK`
