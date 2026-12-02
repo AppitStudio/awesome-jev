@@ -4480,6 +4480,22 @@ Open-source Electron desktop app that turns podcasts, interviews and streams int
 
 [Full AlgorithVideo (open-source desktop video clipper with optional Jev clip review) guide](algorithvideo.md) · [Source](https://github.com/algorithco/algorith-video)
 
+### Author Tools by Pawel Debik (Sublime Text plugin for fiction writers: Jev rates senses, show vs tell, mood and tension per paragraph)
+
+`Open source` · `Free source build` · `BYOK`
+
+Experimental Sublime Text plugin for novelists writing in Markdown. Jev rates each paragraph for the senses it uses, showing versus telling, "thisness" and tension (0–4), and picks a mood from a list you can replace; the results appear in the status bar and as colour marks drawn over the text, never written into the file. Selecting text sends nothing; scanning sends each paragraph once. The README estimates about $0.20 for a 300-page novel with Jev, and OpenAI's GPT-6 Luna Decisions can be chosen instead.
+
+**Jev's role:** Rates each paragraph (senses, show vs tell, thisness, tension, mood) as typed scores and choices.
+
+**Platform:** Sublime Text plugin (macOS, Windows, Linux).
+
+**Product:** [github.com/pawel-debik/author-tools](https://github.com/pawel-debik/author-tools)
+
+**Pricing / access:** Free source build (0BSD); BYOK OpenRouter costs, about $0.00006 per paragraph with Jev per the README. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Author Tools by Pawel Debik (Sublime Text plugin for fiction writers: Jev rates senses, show vs tell, mood and tension per paragraph) guide](author-tools.md) · [Source](https://github.com/pawel-debik/author-tools)
+
 ### Beam (Omarchy launcher with optional Jev intent search)
 
 `Open source` · `Free`
