@@ -2322,6 +2322,22 @@ Self-hosted command center for recurring expenses: subscriptions, renewals, remi
 
 [Full jizhang (self-hosted subscription and renewal tracker with optional Jev categories) guide](jizhang.md) · [Source](https://github.com/torr9522/jizhang)
 
+### Job Radar by Valerii Zhyla (self-hosted job-search workspace where Jev screens out unsuitable postings before a larger model reviews the rest)
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted job-search workspace. It collects vacancies through the freehire API, generates the search once from your CV and preferences, and screens every posting against your criteria: Jev does the preliminary screening, a larger model (Luna by default) verifies the promising ones with cited evidence and a short brief, and local ranking sorts them into AI match, needs human review and AI mismatch. Matches land in a private inbox and application tracker with email and Telegram notifications. Runs as three unprivileged Docker containers on SQLite, with a networkless CV-parser sandbox; a hosted instance is also available.
+
+**Jev's role:** Preliminary screening of each job posting against your CV and criteria, so only promising postings reach the larger model.
+
+**Platform:** Self-hosted web app (Docker Compose); hosted instance at jobs.valeriizhyla.com (sign-up).
+
+**Product:** [jobs.valeriizhyla.com/](https://jobs.valeriizhyla.com/)
+
+**Pricing / access:** Free source build (MIT); BYOK OpenRouter costs, about $0.001–$0.002 per posting per the README, capped by per-run and monthly USD limits. Hosted instance terms not verified. Checked 2026-12-02. Source inspected; live app not run on the review host.
+
+[Full Job Radar by Valerii Zhyla (self-hosted job-search workspace where Jev screens out unsuitable postings before a larger model reviews the rest) guide](job-radar.md) · [Source](https://github.com/ValeriiZhyla/job-radar)
+
 ### job-drill
 
 `Open source` · `Free source build` · `BYOK`
