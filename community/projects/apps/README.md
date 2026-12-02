@@ -1208,6 +1208,22 @@ Local natural-language SQLite playground: inspectable semantic decisions, typed 
 
 [Full IntentSQL guide](intentsql.md) · [Source](https://github.com/Amine-LG/IntentSQL)
 
+### Invoice PDF sorting demo by Takashi Matsumura (Japanese demo that OCRs scanned PDFs locally and asks Jev whether each one is a complete invoice)
+
+`Open source` · `Free source build` · `BYOK`
+
+Next.js demo, in Japanese, built to show accounting teams how scanned PDFs can be sorted before anyone reads them: invoice, needs review, not an invoice, or unreadable. Pages are rendered and transcribed by a local vision LLM (llama-server), a regex finds the T+13-digit qualified-invoice registration number and checks its check digit, and Jev answers typed questions about the transcribed text: document type, whether required fields are present, and whether the content looks cut off. Rules combine those answers into the final bucket, and the detail view shows the questions sent to Jev with each option's probability.
+
+**Jev's role:** Classifies each transcribed PDF: document type, required fields present, content cut off.
+
+**Platform:** Self-hosted local web app (npm or Docker) with a llama-server on the same machine.
+
+**Product:** [github.com/Takashi-Matsumura/jev-invoice-demo](https://github.com/Takashi-Matsumura/jev-invoice-demo)
+
+**Pricing / access:** Free source build; Jev calls are billed to your own TypeSafe account. Checked 2026-12-02. Source inspected; live app not run on the review host.
+
+[Full Invoice PDF sorting demo by Takashi Matsumura (Japanese demo that OCRs scanned PDFs locally and asks Jev whether each one is a complete invoice) guide](invoice-pdf-sorting-demo.md) · [Source](https://github.com/Takashi-Matsumura/jev-invoice-demo)
+
 ### Jagent (jev-agent.com)
 
 `Closed source` · `Freemium` · `Commercial`
