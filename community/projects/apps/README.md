@@ -7946,6 +7946,22 @@ Violentmonkey userscript that turns YouTube into a plain list of titles without 
 
 [Full Text-Only YouTube (userscript with Jev genre tags) guide](text-only-youtube.md) · [Source](https://github.com/JohnVonDrashek/youtube-text-only)
 
+### Tolerable X Feed by Nikko Gonzales (userscript that folds away engagement bait, promos, politics and showbiz on X, judged by Jev)
+
+`Open source` · `Free source build` · `BYOK`
+
+Tampermonkey or Violentmonkey userscript that reads your X timeline and collapses posts that exist only to farm replies or sell something. Jev scores every post from 0 to 1 for four filters (bait, promo, politics, showbiz), each with its own threshold; posts X labels as ads are caught from the page without any AI call. Collapsed posts show the author and can be opened with one click, your own posts are never classified, and scores are cached by post ID so nothing is paid for twice.
+
+**Jev's role:** Classifies each timeline post against the bait, promo, politics and showbiz filters.
+
+**Platform:** Browser userscript (Tampermonkey or Violentmonkey) on x.com.
+
+**Product:** [github.com/nikkoxgonzales/tolerable-x-feed](https://github.com/nikkoxgonzales/tolerable-x-feed)
+
+**Pricing / access:** Free source build (MIT); BYOK provider costs, about half a cent per 1,000 posts on hosted Jev per the README. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Tolerable X Feed by Nikko Gonzales (userscript that folds away engagement bait, promos, politics and showbiz on X, judged by Jev) guide](tolerable-x-feed.md) · [Source](https://github.com/nikkoxgonzales/tolerable-x-feed)
+
 ### ToS Decipher (terms-of-service and privacy-policy reviewer whose claims are checked by Jev)
 
 `Open source` · `Free source build` · `BYOK`
