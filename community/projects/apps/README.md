@@ -3238,6 +3238,22 @@ Hacksgiving 2026 project: a family of email agents on Fly.io Sprites where each 
 
 [Full Probate by Harsh Bhanushali (Hacksgiving email agents that die every night; a court with a Jev judge decides what the next generation inherits) guide](probate-email-agents.md) · [Source](https://github.com/harshbhx/probate)
 
+### Project-FlyGate by Team FlyGate (drug-safety agent from binding prediction to adverse-event surveillance, with Jev judging the literature)
+
+`Open source` · `Free source build` · `BYOK`
+
+Hackathon project (NVIDIA Korea Agentic AI Hackathon 2026) that follows a molecule from pre-market binding prediction to post-market adverse-event surveillance on an FAERS warehouse, built on NVIDIA NIM, Agent Skills and NemoClaw/OpenShell sandboxes. NVIDIA Nemotron writes the text; Jev handles the probability-only judgments, for example reading the top PubMed abstracts for a drug–reaction pair and judging each article's study design and whether it supports the association. Reviewed by a practising pharmacist; interface and docs are in Korean.
+
+**Jev's role:** Judges each retrieved PubMed article for a drug–reaction pair (study design, support for the association) as typed answers.
+
+**Platform:** Web dashboard (live demo on Vercel) plus a self-hosted API and agent CLI.
+
+**Product:** [project-flygate.vercel.app](https://project-flygate.vercel.app)
+
+**Pricing / access:** Live demo free to view; Free source build (Apache-2.0); BYOK TypeSafe and NVIDIA costs. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Project-FlyGate by Team FlyGate (drug-safety agent from binding prediction to adverse-event surveillance, with Jev judging the literature) guide](project-flygate.md) · [Source](https://github.com/dr-jun/Project-FlyGate)
+
 ### QuantDinger
 
 `Open source` · `Free source build` · `BYOK`
