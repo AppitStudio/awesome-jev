@@ -8608,6 +8608,22 @@ Early macOS command-line housekeeper: it identifies files locally first, masks r
 
 [Full Tidyward (private file housekeeper for macOS where Jev answers what each file is) guide](tidyward.md) · [Source](https://github.com/chatpoc-ai/tidyward)
 
+### WhatsApp Tasks by Eric Esposito-Cornelio (turns incoming WhatsApp messages into tasks: Jev decides what is a task, Claude drafts, you review in Telegram)
+
+`Source available` · `Free source build` · `BYOK`
+
+Self-hosted Python service that reads incoming WhatsApp messages through Beeper Desktop, asks Jev whether each one is a task, and stores tasks in SQLite with optional TickTick sync. When text alone can finish the job (a translation or a rewrite), Claude Haiku writes a draft, and you approve or reject it in Telegram. Nothing is ever sent back to WhatsApp, and your own messages are not read. The README opens with a frank privacy table of what each service receives.
+
+**Jev's role:** Decides whether each incoming message is a task, using the message, sender, chat type and up to six earlier messages from the last six hours.
+
+**Platform:** Self-hosted on your own computer (Python), with Beeper Desktop open and WhatsApp connected.
+
+**Product:** [github.com/EEC14/whatsapp-tasks](https://github.com/EEC14/whatsapp-tasks)
+
+**Pricing / access:** Free source build; Jev, Claude and other provider calls are billed to your own accounts. Checked 2026-12-02. Source inspected; live app not run on the review host.
+
+[Full WhatsApp Tasks by Eric Esposito-Cornelio (turns incoming WhatsApp messages into tasks: Jev decides what is a task, Claude drafts, you review in Telegram) guide](whatsapp-tasks.md) · [Source](https://github.com/EEC14/whatsapp-tasks)
+
 ## Discord bots
 
 ### home-bot by Varshneya Bhushan (control Home Assistant from a Discord channel; Jev picks the command, code decides whether to run, ask or ignore)
