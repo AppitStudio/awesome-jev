@@ -4298,6 +4298,22 @@ Browser voice app for mock interviews: it speaks a question, listens, and uses J
 
 [Full Voice Interview Coach by royharden (mock job interviews; Jev detects when you finished speaking and scores answers on STAR) guide](voice-interview-coach.md) · [Source](https://github.com/royharden/voice-interview-coach)
 
+### Vollna → Jev → Jobs board by pokemon225 (self-hosted board that scores incoming Upwork jobs with Jev)
+
+`Source available` · `Free source build` · `BYOK`
+
+Small Node service that receives new Upwork jobs from a Vollna webhook, stores them in SQLite and asks Jev seven questions about each in one call: is it a software job, which category, complexity, clarity of the brief, client quality, whether the budget fits the scope, and the probability of scam red flags. Jobs below a software threshold are hidden; the rest appear on a small website and JSON API with their scores.
+
+**Jev's role:** Scores each incoming job (software or not, category, complexity, clarity, client quality, budget fit, red flags).
+
+**Platform:** Self-hosted web service (Node.js); you deploy it or expose it with a tunnel.
+
+**Product:** [github.com/pokemon225/vollna-jev-job-radar](https://github.com/pokemon225/vollna-jev-job-radar)
+
+**Pricing / access:** Free source build (no licence file); BYOK TypeSafe costs and your own hosting; Vollna is a separate service. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Vollna → Jev → Jobs board by pokemon225 (self-hosted board that scores incoming Upwork jobs with Jev) guide](vollna-jev-job-radar.md) · [Source](https://github.com/pokemon225/vollna-jev-job-radar)
+
 ### Vonage Video API x Jev support demo
 
 `Open source` · `Free source build` · `BYOK`
