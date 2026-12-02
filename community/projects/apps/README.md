@@ -2136,6 +2136,22 @@ Hybrid movie recommender: FAISS + BM25 shortlist ~4,800 films, then TypeSafe Jev
 
 [Full Jevflix guide](jevflix.md) · [Source](https://github.com/ArielBubis/Jevflix)
 
+### Jevlab by Manuel J. Sánchez-Franco (Spanish-language teaching lab for text classification with Jev and entity extraction with GLiNER2)
+
+`Source available` · `Free source build` · `BYOK`
+
+Local browser app for students and researchers to practise classifying texts, compare results and understand confidence calculations. Classification runs on Jev with your own TypeSafe key (or a clearly labelled simulation), entity extraction on a local GLiNER2 install (or a lexical simulation), and a formula lab explains the maths. A small local Python server proxies requests so the key never reaches the browser, and the app ships an academic-integrity notice about human verification and data protection. Interface and docs are in Spanish.
+
+**Jev's role:** Classifies the texts you define against your categories, with probabilities shown for teaching.
+
+**Platform:** Local web app in the browser (Windows, macOS or Linux launcher scripts).
+
+**Product:** [github.com/majesus/Jevlab](https://github.com/majesus/Jevlab)
+
+**Pricing / access:** Free source build (no licence file); BYOK TypeSafe costs for real classification; the simulation mode needs no key. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Jevlab by Manuel J. Sánchez-Franco (Spanish-language teaching lab for text classification with Jev and entity extraction with GLiNER2) guide](jevlab-majesus.md) · [Source](https://github.com/majesus/Jevlab)
+
 ### Jevline
 
 `Source available` · `Free` · `BYOK`
