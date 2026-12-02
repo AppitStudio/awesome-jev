@@ -7434,6 +7434,22 @@ Browser extension plus your own Cloudflare Worker that scores Google, Bing and D
 
 [Full LinkScout guide](linkscout.md) · [Source](https://github.com/ianTPE/linkscout)
 
+### MarkPerch by soloshow-labs (Chrome extension that suggests the right bookmark folder, with TypeSafe Jev as one of its providers)
+
+`Open source` · `Free source build` · `BYOK`
+
+Chrome extension (English and Chinese) for saving a bookmark into the right folder of a large bookmark tree. It searches your folders by name, full path or pinyin, shows instant local picks, and streams AI recommendations with match scores and one-line reasons; you always confirm before saving. Providers include mainstream chat LLMs, local Ollama and TypeSafe Jev. In Jev mode it routes through the tree in two stages, asking a Choice question for where the page belongs and a suitability check per folder, so large libraries are never sent whole; the README reports 72% top-1 and 82% top-3 on an 822-folder library with Jev.
+
+**Jev's role:** Optional provider: picks the folder and checks that it suits the page.
+
+**Platform:** Desktop Chrome (load unpacked from the release ZIP; not on the Chrome Web Store yet).
+
+**Product:** [github.com/soloshow-labs/markperch-chrome-extension](https://github.com/soloshow-labs/markperch-chrome-extension)
+
+**Pricing / access:** Free (MIT); manual bookmarking needs no key, and AI calls are billed to your own provider account. Checked 2026-12-02. Source inspected; live app not run on the review host.
+
+[Full MarkPerch by soloshow-labs (Chrome extension that suggests the right bookmark folder, with TypeSafe Jev as one of its providers) guide](markperch.md) · [Source](https://github.com/soloshow-labs/markperch-chrome-extension)
+
 ### Noa
 
 `Open source` · `Pricing unverified` · `BYOK`
