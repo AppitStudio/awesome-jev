@@ -6650,6 +6650,22 @@ Windows voice-workflow app built for the Wispr No Hands challenge: dictate into 
 
 [Full FlowMesh guide](flowmesh-voice.md) · [Source](https://github.com/HamzaShaikh-source/flowmesh)
 
+### FlowPilot by Rohit (Windows 11 command palette for typed or dictated desktop tasks; Jev picks which on-screen control to use)
+
+`Open source` · `Free source build` · `BYOK`
+
+Press Ctrl+Alt+Space, type or dictate a task ("reduce the brightness", "copy folder notes from Desktop to Documents") and FlowPilot carries it out and checks the result on your real screen. Everyday commands run locally without a key. For app and browser tasks it reads the screen with UI Automation and Windows OCR, builds a numbered menu of safe options and asks Jev to pick one ID; an opt-in Jev 1.14 image mode can point at a target in a screenshot. Codex or Antigravity can plan multi-step tasks.
+
+**Jev's role:** Picks one option from the numbered list of on-screen controls (or a box on a screenshot) for each step; it never executes input itself.
+
+**Platform:** Windows 11 desktop (tray app; start from the repo's .cmd launcher).
+
+**Product:** [github.com/rohitrppatil9188/FlowPilot](https://github.com/rohitrppatil9188/FlowPilot)
+
+**Pricing / access:** Free MIT/Apache-2.0 source build; BYOK TypeSafe costs. The README mentions a Releases installer, but no release was published when checked on 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full FlowPilot by Rohit (Windows 11 command palette for typed or dictated desktop tasks; Jev picks which on-screen control to use) guide](flowpilot.md) · [Source](https://github.com/rohitrppatil9188/FlowPilot)
+
 ### gent (NVDA screen-reader add-on that changes speech settings from a plain-words request, with Jev choosing the setting through a relay)
 
 `Open source` · `Pricing unverified`
