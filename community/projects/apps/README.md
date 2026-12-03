@@ -8218,6 +8218,22 @@ Chrome extension that folds posts on X in real time: describe what you don't wan
 
 [Full X Semantic Filter (Chrome extension that folds low-value X posts by your plain-language rules, with Jev) guide](x-semantic-filter.md) · [Source](https://github.com/Nixz0824/x-semantic-filter)
 
+### XClean by YSoung99 (Chrome extension that hides ad, affiliate-spam and promo-account posts on X, with Jev judging what local filters miss)
+
+`Open source` · `Free source build` · `BYOK`
+
+Korean-language Manifest V3 Chrome extension for the main feed on x.com: an instant local keyword and account filter runs first, then Jev judges the remaining nearby posts in batches of 30 and hides likely ads with a one-line summary bar, thumbnail and text preview. Uncertain posts get a one-click feedback bar. Includes allow and block lists, custom keywords, JSON backup and gateway presets (LLM Gateway, Vercel AI Gateway, Pydantic AI Gateway or TypeSafe direct). A fork of the listed TypeSafe Adblock, redesigned for X.
+
+**Jev's role:** Gives each remaining feed post a probability that it is an ad or promotion; posts over your threshold are hidden.
+
+**Platform:** Chrome (load unpacked); x.com and twitter.com main feed.
+
+**Product:** [github.com/YSoung99/xclean](https://github.com/YSoung99/xclean)
+
+**Pricing / access:** Free MIT source build; BYOK Jev or gateway costs. Not on the Chrome Web Store. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full XClean by YSoung99 (Chrome extension that hides ad, affiliate-spam and promo-account posts on X, with Jev judging what local filters miss) guide](xclean.md) · [Source](https://github.com/YSoung99/xclean)
+
 ### Xift
 
 `Open source` · `Free source build` · `BYOK`
