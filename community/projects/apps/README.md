@@ -4420,6 +4420,22 @@ Status-update honesty auditor: TypeSafe Jev judges language while local code par
 
 [Full Watermelon guide](watermelon.md) · [Source](https://github.com/shashwatc12/watermelon) · [Product homepage](https://watermelon.shashwatchavan.com)
 
+### What Would Jev Wear? by arjunatharvagupta-sys (type the occasion and 2–5 outfits; Jev picks what to wear)
+
+`Source available` · `Free source build` · `BYOK`
+
+Mobile-first, fashion-editorial web app: describe the occasion (event, dress code, location, weather, vibe) and two to five outfits, and Jev picks the best one. A single call asks every question at once (the winner, 0–5 scores for occasion fit and dress code, 0–4 scores for weather and vibe, a mismatch flag and which item clashes), and the app composes the verdict in code with no generated prose.
+
+**Jev's role:** Chooses the winning outfit and scores each one for fit, dress code, weather and vibe, flagging the clashing item.
+
+**Platform:** Web app (Vite + TypeScript) you build and host yourself behind a same-origin proxy (here.now, Netlify, Vercel or Cloudflare).
+
+**Product:** [github.com/arjunatharvagupta-sys/what-would-jev-wear](https://github.com/arjunatharvagupta-sys/what-would-jev-wear)
+
+**Pricing / access:** Free source build (no licence file); BYOK TypeSafe costs and your own hosting. No hosted public instance found. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full What Would Jev Wear? by arjunatharvagupta-sys (type the occasion and 2–5 outfits; Jev picks what to wear) guide](what-would-jev-wear.md) · [Source](https://github.com/arjunatharvagupta-sys/what-would-jev-wear)
+
 ### Wisp (content-aware video player that fades video edges into the page, keeping Jev-tracked people sharp)
 
 `Open source` · `Free source build`
