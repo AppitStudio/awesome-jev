@@ -1266,6 +1266,22 @@ Chatbot whose every visible reply is a reviewed line committed to the repository
 
 [Full Jeff by Deepu (a chatbot that cannot write: Jev picks each reply from a checked-in bank of 242 lines) guide](jeff-askjeff.md) · [Source](https://github.com/Deepusleepy/jeff)
 
+### Jev - A Decision Model by Tibor (explainer site that classifies a message as a boolean, a choice or a score, with the request in PHP or JavaScript)
+
+`Open source` · `Free` · `BYOK`
+
+Explainer website for Jev that walks through its three question types on one message at a time, showing the question, the input and the request in PHP or JavaScript next to the answer and its probability. Run replays a recorded answer when no key is set and calls Jev through OpenRouter when one is. Built with Laravel and the Laravel AI SDK, with an `artisan jev:ask` yes/no command for the terminal.
+
+**Jev's role:** Classifies the sample message for each section (boolean, choice or score) when a key is configured.
+
+**Platform:** Public website (jev.tibor.io); self-hostable Laravel app.
+
+**Product:** [jev.tibor.io](https://jev.tibor.io)
+
+**Pricing / access:** Free to read at jev.tibor.io; MIT source; live calls when self-hosted use your own OpenRouter key. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Jev - A Decision Model by Tibor (explainer site that classifies a message as a boolean, a choice or a score, with the request in PHP or JavaScript) guide](jev-site-tibor.md) · [Source](https://github.com/tibor-src/jev-site)
+
 ### Jev 2048
 
 `Open source` · `Free` · `BYOK`
