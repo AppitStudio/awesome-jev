@@ -144,6 +144,22 @@ Tiny static web app for yes/no questions via TypeSafe Jev Noul through OpenRoute
 
 [Full AskJev (openconstruct) guide](openconstruct-askjev.md) · [Source](https://github.com/openconstruct/askjev)
 
+### AssetCurators OS by Hafid Baslam (self-hosted domain-portfolio CRM; Jev recommends renew, review or drop and buy, watch or skip)
+
+`Source available` · `Free source build` · `BYOK`
+
+Self-hosted CRM for domain investors, built in Python/Flask on SQLite: it syncs six registrars and six marketplaces into one console, runs sales landers and a storefront, and includes an AI agent with 91 tools behind explicit confirmation cards for risky actions. Jev handles the portfolio judgments: renew, review or drop for owned domains and buy now, watchlist or skip for acquisitions, with confidence, saved to the database for the agent to apply. Free for personal, noncommercial use; commercial use needs a separate licence.
+
+**Jev's role:** Scores each domain for renewal or acquisition and stores the decision and confidence; the agent proposes applying it.
+
+**Platform:** Self-hosted web app (Docker Compose demo, or Windows install scripts).
+
+**Product:** [github.com/peacehritik/assetcurators-os](https://github.com/peacehritik/assetcurators-os)
+
+**Pricing / access:** Source available under PolyForm Noncommercial 1.0.0 (personal and noncommercial use free; commercial licence from the author). BYOK TypeSafe and Gemini costs. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full AssetCurators OS by Hafid Baslam (self-hosted domain-portfolio CRM; Jev recommends renew, review or drop and buy, watch or skip) guide](assetcurators-os.md) · [Source](https://github.com/peacehritik/assetcurators-os)
+
 ### Atmosphere (animate a rigged 3D character from a plain-language action, with Jev judging each pose)
 
 `Open source` · `Free source build`
