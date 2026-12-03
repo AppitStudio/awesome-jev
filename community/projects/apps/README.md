@@ -2604,6 +2604,22 @@ A web app that imports Apple Watch workouts (through the Health Auto Export iOS 
 
 [Full loadline by d-station-grid (Apple Watch training dashboard where Jev checks each line a 3D avatar says in your weekly review) guide](loadline.md) · [Source](https://github.com/d-station-grid/loadline)
 
+### Lurka by Cargo (paste an X post and Jev sorts everyone who engaged to tell you how many could buy from you)
+
+`Open source` · `Freemium` · `Commercial`
+
+Web app: paste a link to a post on X and Lurka reads everyone who replied, reposted or quoted it, has Jev sort each person by role and how likely they are to buy what the author sells, sets aside creators, bots and paid promoters, and answers with how many engaged and how many could buy, in about a minute. The free public answer needs no sign-up and never names anyone; signing in with Cargo shows the people, their companies and contact routes in your Cargo workspace. Also has a weekly leaderboard, an `@lurka_ai` reply bot and an `npx lurka-ai check` command for coding agents.
+
+**Jev's role:** Judges each engaged person's role and likelihood to buy; people scoring at least 0.7 who are not set aside count as possible buyers.
+
+**Platform:** Hosted web app at lurka.ai; self-hostable Next.js app on Vercel; npm CLI `lurka-ai`.
+
+**Product:** [lurka.ai/](https://lurka.ai/)
+
+**Pricing / access:** Public checks are free with no sign-up (the README's default cap is five new checks per visitor per day). Named results, the CLI and self-hosting run on Cargo workspace credits ([Cargo pricing](https://www.getcargo.ai/pricing)). MIT source. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full Lurka by Cargo (paste an X post and Jev sorts everyone who engaged to tell you how many could buy from you) guide](lurka.md) · [Source](https://github.com/getcargohq/lurka)
+
 ### Magic Jev Ball
 
 `Open source` · `Free`
