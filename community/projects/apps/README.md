@@ -2318,6 +2318,22 @@ Paste a résumé or backstory and get a 1920s TRPG investigator sheet judged by 
 
 [Try JevTRPG](https://jevtrpg.chroniclecore.com) · [Full JevTRPG guide](jevtrpg.md) · [Source](https://github.com/Zaious/JevTRPG)
 
+### Jevvy by arjunatharvagupta-sys (plain-English yes/no, pick-one and how-much questions about any text, answered by Jev with a confidence)
+
+`Source available` · `Free source build` · `BYOK`
+
+A friendly front end for Jev with no developer vocabulary on the page: paste an email, review or support ticket, ask a question in plain English and get a straight answer with a confidence number. It handles three kinds of question (yes/no, which of your options, and where something lands on a scale such as low to critical) and shows how every option scored, with specific messages for a wrong key, no credits, text too long or rate limits. One HTML page and a standard-library Python helper; nothing is stored.
+
+**Jev's role:** Answers the user's yes/no, choice or scale question about the pasted text, with probabilities.
+
+**Platform:** Local web app (Python helper on port 8710) or any small host you run; a static here.now variant is described.
+
+**Product:** [github.com/arjunatharvagupta-sys/jevvy](https://github.com/arjunatharvagupta-sys/jevvy)
+
+**Pricing / access:** Free source build (no licence file; the README calls it a personal project); BYOK TypeSafe costs. No hosted public instance found. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Jevvy by arjunatharvagupta-sys (plain-English yes/no, pick-one and how-much questions about any text, answered by Jev with a confidence) guide](jevvy-decision-helper.md) · [Source](https://github.com/arjunatharvagupta-sys/jevvy)
+
 ### JevZero
 
 `Open source` · `Free source build` · `BYOK`
