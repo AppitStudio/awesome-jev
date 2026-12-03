@@ -7880,6 +7880,22 @@ Chrome extension + local FastAPI server that pauses commit-like clicks when Type
 
 [Full Regret Check guide](regret-check.md) · [Source](https://github.com/danilocecilia/sleep-on-it)
 
+### Ripple in awesome-llm-apps (Google Docs extension: change one fact and Jev finds the other sentences that now disagree)
+
+`Open source` · `Free source build` · `BYOK`
+
+Chrome or Brave extension plus a small local backend from the awesome-llm-apps collection. Enable it on a Google Doc, change a date, plan or requirement, and about two seconds after you stop typing Jev flags the sentences that conflict with the edit, marked with numbered margin notes. Gemini 3.5 Flash-Lite then drafts a fix for each one (replace, remove, keep or ask for missing information); nothing changes until you click.
+
+**Jev's role:** Finds the sentences that contradict the edited fact; Gemini only drafts the suggested fixes.
+
+**Platform:** Chrome or Brave (load unpacked) with a local Node backend on 127.0.0.1:4212.
+
+**Product:** [github.com/Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+
+**Pricing / access:** Free Apache-2.0 source build; BYOK TypeSafe and Gemini costs. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Ripple in awesome-llm-apps (Google Docs extension: change one fact and Jev finds the other sentences that now disagree) guide](ripple-docs-consistency.md) · [Source](https://github.com/Shubhamsaboo/awesome-llm-apps)
+
 ### ScrollPatrol
 
 `Open source` · `Free source build` · `BYOK`
