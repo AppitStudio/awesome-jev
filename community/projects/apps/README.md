@@ -4640,6 +4640,22 @@ Viewer for the session logs Claude Code keeps in `~/.claude/projects`: readable 
 
 [Full Claude Code Trace (desktop, web and terminal viewer for Claude Code session logs with an optional Jev efficiency analysis) guide](claude-code-trace.md) · [Source](https://github.com/delexw/claude-code-trace)
 
+### Clef Airy Decisions API Tester by ajdunn2 (Mac and Windows app for building and sending Jev, Ollama and Cloudflare decision requests)
+
+`Open source` · `Free` · `BYOK`
+
+Desktop app for trying System One decision APIs without writing code: build a request from form fields or raw JSON, send it to TypeSafe Jev, a local Ollama decision model such as Clef, or Cloudflare Workers AI, and inspect the typed answers and probabilities. Saves calls and presets so you can rerun and compare them. Built with Laravel and NativePHP; signed installers for Apple Silicon, Intel Macs and Windows are on GitHub Releases (v1.2.1, 2026-12-03).
+
+**Jev's role:** One of the backends the app sends your test requests to; it shows Jev's answers, probabilities and confidence.
+
+**Platform:** macOS (Apple Silicon and Intel) and Windows desktop installers.
+
+**Product:** [github.com/ajdunn2/clef-airy](https://github.com/ajdunn2/clef-airy)
+
+**Pricing / access:** Free MIT app and installers; BYOK provider costs. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Clef Airy Decisions API Tester by ajdunn2 (Mac and Windows app for building and sending Jev, Ollama and Cloudflare decision requests) guide](clef-airy.md) · [Source](https://github.com/ajdunn2/clef-airy)
+
 ### Dazzi by NomaDamas (Finder-style desktop file manager that answers questions about your files with citations, powered by AutoRAG and Jev)
 
 `Source available` · `Freemium` · `Commercial`
