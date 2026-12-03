@@ -1556,6 +1556,22 @@ Stick-figure fighting game where AI decision models such as Jev 1.13 and chat LL
 
 [Try Jev Fighter](https://jev-fighter.apps.sabater.io) · [Full Jev Fighter guide](jev-fighter.md) · [Source](https://github.com/Jose-Sabater/jev-fighter)
 
+### JEV Flash by Mervebeyazal (exit-intent coupon demo for a Trendyol-style shop; Jev picks the one product to offer, or none)
+
+`Open source` · `Free` · `BYOK`
+
+Turkish-language educational prototype, independent of Trendyol: an SDK scores how a shopper browses, builds a small pool of candidate products and, when the shopper is about to leave, asks Jev which single product deserves a short-lived one-time coupon, or `NO_OFFER`. Ships a 36-product demo store with a `/api/decide` endpoint and a Chrome extension that embeds the same SDK. Falls back to a local rule engine when there is no key or Jev fails.
+
+**Jev's role:** Chooses one product from the candidate pool for the coupon, or no offer, with a confidence check.
+
+**Platform:** Live demo store on Vercel; self-hostable Node app and an unpacked Chrome extension.
+
+**Product:** [jev-flash-trendyol-demo.vercel.app/](https://jev-flash-trendyol-demo.vercel.app/)
+
+**Pricing / access:** Free live demo and MIT source; live Jev calls when self-hosted use your own TypeSafe key. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full JEV Flash by Mervebeyazal (exit-intent coupon demo for a Trendyol-style shop; Jev picks the one product to offer, or none) guide](jev-flash-trendyol.md) · [Source](https://github.com/Mervebeyazal/jev-flash)
+
 ### Jev Fraud Shield
 
 `Open source` · `Free source build` · `BYOK`
