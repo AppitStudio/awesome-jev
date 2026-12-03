@@ -6032,6 +6032,22 @@ Native push-to-talk dictation for Portuguese, English and Spanish: hold a shortc
 
 [Full Resenha (free push-to-talk dictation for macOS with local Whisper and optional Jev corrections) guide](resenha.md) · [Source](https://github.com/luisroquette-labs/resenha)
 
+### SiftBar by kaboyo (macOS menu bar feed reader for fellowships, scholarships, jobs and grants, with an optional Jev filter)
+
+`Open source` · `Free` · `BYOK`
+
+macOS 13+ menu bar app that watches RSS and Atom feeds across Fellowships, Scholarships, Remote & AI Jobs, Research Grants and custom channels, with keyword filters and native notifications for new matches. An optional per-channel Jev Sieve asks whether each item is a real opportunity, which track it fits and how well it fits your criteria, with Balanced (60%) or Strict (80%) thresholds. Calls go straight to TypeSafe with a key in the Keychain, or through an included proxy (Node or Cloudflare Worker) so the key stays off the Mac. Derived from GrantBar.
+
+**Jev's role:** Decides whether each feed item is an opportunity, which track it belongs to and how well it fits; items under the threshold are hidden.
+
+**Platform:** macOS 13+ menu bar app; DMG on GitHub Releases (v1.1.0, 2026-12-03) or build from source.
+
+**Product:** [github.com/kaboyo/sift-bar/releases/latest](https://github.com/kaboyo/sift-bar/releases/latest)
+
+**Pricing / access:** Free AGPL-3.0 app and DMG; Jev calls use your own TypeSafe key. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full SiftBar by kaboyo (macOS menu bar feed reader for fellowships, scholarships, jobs and grants, with an optional Jev filter) guide](siftbar.md) · [Source](https://github.com/kaboyo/sift-bar)
+
 ### Sippy (macOS water-break companion with optional Jev sip confirmation)
 
 `Open source` · `Free source build` · `BYOK`
