@@ -2230,6 +2230,22 @@ Small Go web app: type a line of group-chat banter and the server scores all 200
 
 [Full jevmoji (web app that suggests emoji reactions for a chat message by scoring 200 emojis with Jev) guide](jevmoji.md) · [Source](https://github.com/amscotti/jevmoji)
 
+### Jevocado by arjunatharvagupta-sys (paste a conversation and your candidate replies; Jev picks the one that fits your intended tone)
+
+`Source available` · `Free source build` · `BYOK`
+
+Static Next.js web app for the "how do I say this" moment: paste the message you are replying to, describe the tone you want (warm but not eager, firm without being rude, short) and write two or more candidate replies. One Jev call scores every candidate against your intent, flags any that misread the tone and commits to a winner, with why it won and what the others got wrong. Jev never writes the message, so the words stay yours.
+
+**Jev's role:** Picks the best-fitting reply, scores each candidate against your stated intent and flags tone misreads.
+
+**Platform:** Static web app you build and host yourself (the README targets here.now, whose proxy adds the key server-side).
+
+**Product:** [github.com/arjunatharvagupta-sys/jevocado](https://github.com/arjunatharvagupta-sys/jevocado)
+
+**Pricing / access:** Free source build (no licence file); BYOK TypeSafe costs and your own hosting. No hosted public instance found. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Jevocado by arjunatharvagupta-sys (paste a conversation and your candidate replies; Jev picks the one that fits your intended tone) guide](jevocado.md) · [Source](https://github.com/arjunatharvagupta-sys/jevocado)
+
 ### Jevon by Murad Abdulkadyrov (message-classification dashboard: Jev labels spreadsheet messages, with optional side-by-side comparison against a Dify app)
 
 `Source available` · `Free source build` · `BYOK`
