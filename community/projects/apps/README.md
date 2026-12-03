@@ -1052,6 +1052,22 @@ Hacksgiving 2026 personal privacy agent on a Fly.io Sprite: it discovers unwante
 
 [Full GhostMe by Brendan Boyle (Hacksgiving privacy agent that finds unwanted subscriptions and accounts and works on exiting them; Jev makes the calls) guide](ghostme-privacy-agent.md) · [Source](https://github.com/brendanboyle87/ghostme)
 
+### Gmail Agent by programmer-vk (invite-only inbox assistant: Jev sorts threads into Respond Now, Today or Do Not Respond; drafts are never sent)
+
+`Source available` · `Free` · `BYOK`
+
+Multi-user, invite-only Gmail assistant. Cheap rules screen each thread first, then Jev answers eight structured questions (needs a reply, urgency, intent, is it automated, does it ask you to decide or pay) and a deterministic policy engine maps the answers to Respond Now, Respond Today or Do Not Respond with a reason. OpenAI gpt-5-nano writes reply drafts into Gmail, which it never sends, and urgent mail triggers Telegram or WhatsApp alerts. Includes an evaluation page against hand-labelled emails and a cost and latency page.
+
+**Jev's role:** Answers the triage questions for each thread; the policy engine turns them into a list and a reason.
+
+**Platform:** Self-hosted web app (deploy scripts for a GCP e2-micro); public demo with a fictional inbox.
+
+**Product:** [vk-agent.duckdns.org](https://vk-agent.duckdns.org)
+
+**Pricing / access:** Free demo (fictional inbox, no sign-up); source has no licence file; self-hosting uses your own TypeSafe, OpenAI and GCP accounts. Checked 2026-12-03. Source inspected; live app not run on the review host.
+
+[Full Gmail Agent by programmer-vk (invite-only inbox assistant: Jev sorts threads into Respond Now, Today or Do Not Respond; drafts are never sent) guide](vk-gmail-agent.md) · [Source](https://github.com/programmer-vk/email-agent)
+
 ### Goatside
 
 `Open source` · `Free source build` · `BYOK`
