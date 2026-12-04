@@ -6262,6 +6262,22 @@ Push-to-talk voice control for macOS: local faster-whisper transcribes, Jev deci
 
 [Full voicecom-jev by Matthew Ruiz Diaz (hold a key, say several commands at once, and Jev decides what your Mac does) guide](voicecom-jev.md) · [Source](https://github.com/MatthewRuizDiaz/voicecom-jev)
 
+### voicenav by Lucas Young (operate a Mac by voice through a router: fixed intents, saved routines, Jev, then Claude computer use)
+
+`Open source` · `Free source build` · `BYOK`
+
+Voice control for the whole Mac: local streaming Whisper feeds a router that tries fixed intents first, then routines learned from Claude's own successful runs, then Jev picking one control or routine from the front window's accessibility tree in about 0.2 s, and only then Claude computer use. On the author's 32-case bench Jev got 30 exact with no wrong actions at a 186 ms median against Claude's 1,501 ms. Run and decision logs feed routine promotion and labelled examples for the Jev tier, with eval harnesses for every tier.
+
+**Jev's role:** The fast decision tier: picks a control or saved routine from the accessibility tree, with a confidence threshold before falling back to Claude.
+
+**Platform:** macOS (Python 3.12 + Swift accessibility helper); build from source.
+
+**Product:** [github.com/Giant-Leap-ai/voicenav](https://github.com/Giant-Leap-ai/voicenav)
+
+**Pricing / access:** Free MIT source build; you pay your own Anthropic and TypeSafe usage. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full voicenav by Lucas Young (operate a Mac by voice through a router: fixed intents, saved routines, Jev, then Claude computer use) guide](voicenav.md) · [Source](https://github.com/Giant-Leap-ai/voicenav)
+
 ### YapCut (local talking-head video editor that cuts, titles, zooms, captions and grades a take, with an optional Jev frame check)
 
 `Open source` · `Free source build` · `BYOK`
