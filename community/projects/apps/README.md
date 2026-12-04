@@ -1570,6 +1570,22 @@ An independent research workspace: analyze AI-system descriptions with five gove
 
 [Full Jev Evaluation Lab by march (research workspace that classifies AI-system descriptions with Jev and compares results with human reviews) guide](jev-evaluation-lab.md) · [Source](https://github.com/marchexe/jev-evaluation-lab)
 
+### JEV explainer + Moodify 2.0 by Shrish (a Jev explainer blog and a BERT-vs-Jev sentiment comparison app)
+
+`Source available` · `Free source build` · `BYOK`
+
+Two Next.js projects in one repo: a static explainer blog about Jev with simulated demos, and Moodify 2.0, which runs the same text through the original Moodify BERT sentiment model and through Jev and shows the results side by side, with a three-tries-per-visitor daily quota.
+
+**Jev's role:** Classifies sentiment on the compare page so it can be set against the BERT model's answer.
+
+**Platform:** Two Next.js web apps (Vercel-ready) plus an optional FastAPI BERT service; build from source.
+
+**Product:** [github.com/Shrishkd/JEV-MODEL](https://github.com/Shrishkd/JEV-MODEL)
+
+**Pricing / access:** Free source build (no licence file); Jev calls use your own TypeSafe or Vercel AI Gateway key. Checked 2026-12-05. Source inspected; live app not run on the review host.
+
+[Full JEV explainer + Moodify 2.0 by Shrish (a Jev explainer blog and a BERT-vs-Jev sentiment comparison app) guide](moodify-jev.md) · [Source](https://github.com/Shrishkd/JEV-MODEL)
+
 ### Jev Fighter
 
 `Open source` · `Free` · `BYOK`
