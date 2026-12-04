@@ -28,7 +28,7 @@ Python library for assistants and agents that work over an app's own data (conta
 Install from the GitHub repository and start with the offline simulator before adding a key.
 
 ```sh
-pip install "jevtools @ git+https://github.com/umatter/jevtools"
+pip install "jevtools @ git+https://github.com/umatter/jevtools@v0.2.0"
 export TYPESAFE_API_KEY=...
 # import jevtools as jt  (see the README quickstart)
 ```
@@ -42,7 +42,7 @@ Live commands may contact TypeSafe (or the configured provider) and incur charge
 
 ## Limits and data handling
 
-Conversation text and candidate labels go to TypeSafe or OpenRouter. The README's benchmark (93% on 284 held-out synthetic app-domain cases) is the maintainer's own run; call confidence is not calibrated until you fit a calibrator on your own traffic. The README's `@v0.2.0` install tag was not published when checked (only `v0.1.0` exists), so install from the default branch.
+Conversation text and candidate labels go to TypeSafe or OpenRouter. The README's benchmark (93% on 284 held-out synthetic app-domain cases) is the maintainer's own run; call confidence is not calibrated until you fit a calibrator on your own traffic. The `v0.2.0` tag is published (checked 2026-12-04; it points at the reviewed commit), but the package is not on PyPI yet, so install from GitHub.
 
 ## Review and maintenance
 
