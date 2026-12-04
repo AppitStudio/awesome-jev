@@ -6490,6 +6490,22 @@ Open-source Android assistant built on DeepSeek Harness that operates apps on a 
 
 [Full DSB (trust-first Android AI assistant with a Jev command gate) guide](dsb.md) · [Source](https://github.com/tianye1999/dsb)
 
+### Edge Hybrid Agent by knarayanareddy (an on-device plus cloud AI agent for Android where Jev routes prompts and guards tools)
+
+`Source available` · `Free source build` · `BYOK`
+
+An Android agent that pairs on-device inference (MediaPipe / LiteRT) with cloud models through OpenRouter, Anthropic or Gemini. Before dispatch Jev scores prompt complexity, risk and token budget to pick the tier, blocks destructive tool actions, prunes tools, and checks answers afterwards; the app also keeps a learning ledger and supports MCP.
+
+**Jev's role:** Routes each prompt between on-device and cloud tiers, scores destructive tool actions and prunes the tool list before the model runs.
+
+**Platform:** Android app (Kotlin, Gradle); build from source and sideload.
+
+**Product:** [github.com/knarayanareddy/edge-hybrid-agent](https://github.com/knarayanareddy/edge-hybrid-agent)
+
+**Pricing / access:** Free source build (no licence file); cloud model and Jev calls on your own keys. Checked 2026-12-05. Source inspected; live app not run on the review host.
+
+[Full Edge Hybrid Agent by knarayanareddy (an on-device plus cloud AI agent for Android where Jev routes prompts and guards tools) guide](edge-hybrid-agent.md) · [Source](https://github.com/knarayanareddy/edge-hybrid-agent)
+
 ### Jev Chat Assistant
 
 `Open source` · `Free source build` · `BYOK`
