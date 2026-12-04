@@ -2388,6 +2388,22 @@ Score note articles for AI-slop writing patterns with TypeSafe Jev (multi-axis S
 
 [Try JevSlop](https://jevslop.pages.dev/) · [Full JevSlop guide](jevslop.md) · [Source](https://github.com/TKY-27/JevSlop)
 
+### Jevtore by Moes (voice-ordering kiosk demos for a burger bar, a café and a cantina, with Jev reading each order)
+
+`Source available` · `Free source build` · `BYOK`
+
+Three voice-ordering kiosk demos in one React app: a burger bar with multilingual ordering and live photo swaps, a café with a two-way buyer and barista dialogue and a tip prompt, and a cantina with an allergy and ingredient spotlight, dietary filters and multi-guest tables. Gemini Live handles speech and voice replies, while Jev decides what each utterance asks for (add or remove an item, which burger, which topping) and the kiosk updates the order.
+
+**Jev's role:** Interprets each customer utterance with typed Choice and Noul questions (order action, item, toppings) that drive the order state.
+
+**Platform:** Local web app (React 19 + Vite, Node backend on :3001); build from source.
+
+**Product:** [github.com/moeghashim/interactive-menu](https://github.com/moeghashim/interactive-menu)
+
+**Pricing / access:** Free source build (no licence file); Jev and Gemini calls use your own keys. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full Jevtore by Moes (voice-ordering kiosk demos for a burger bar, a café and a cantina, with Jev reading each order) guide](jevtore.md) · [Source](https://github.com/moeghashim/interactive-menu)
+
 ### JevTRPG
 
 `Open source` · `Free` · `BYOK`
