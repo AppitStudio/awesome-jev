@@ -4580,6 +4580,22 @@ Local web video player that softly fades a video's edges into the page; optional
 
 [Full Wisp (content-aware video player that fades video edges into the page, keeping Jev-tracked people sharp) guide](wisp-video-player.md) · [Source](https://github.com/nomanjack/wisp)
 
+### Yarvis by Abraham Robison (a local home assistant that screens WhatsApp and Gmail with Jev and turns real requests into a to-do list)
+
+`Open source` · `Free source build` · `BYOK`
+
+A single-user, local Jarvis-style assistant. It reads allowlisted WhatsApp chats and your Gmail inbox (read only), has Jev screen every message for spam, phishing and malicious content and ask whether each clean message holds an action item, rewrites each hit into a one-line to-do with `claude -p`, and stores the list in a Google Sheet shown by a React front end with a quarantine folder and controls.
+
+**Jev's role:** Screens each incoming message (spam, phishing, malicious) and decides whether it contains an action item; quarantined messages never reach the generating model.
+
+**Platform:** Local Node server + React web UI; build from source.
+
+**Product:** [github.com/aberson/yarvis](https://github.com/aberson/yarvis)
+
+**Pricing / access:** Free source build (MIT); TypeSafe and Claude usage on your own accounts. Checked 2026-12-05. Source inspected; live app not run on the review host.
+
+[Full Yarvis by Abraham Robison (a local home assistant that screens WhatsApp and Gmail with Jev and turns real requests into a to-do list) guide](yarvis.md) · [Source](https://github.com/aberson/yarvis)
+
 ### Zearch
 
 `Open source` · `Free source build` · `BYOK`
