@@ -1692,6 +1692,22 @@ Choose how much time you have and your mood, and Jev picks one study quest; afte
 
 [Full Jev Learning Quest (Japanese study app where Jev picks today's quest and judges whether you need a review) guide](jev-learning-quest.md) · [Source](https://github.com/moruku36/jev-learning-quest)
 
+### Jev Mail by drichar (local dashboard that scores Gmail threads for urgency with Jev)
+
+`Source available` · `Free source build` · `BYOK`
+
+Local Next.js dashboard that syncs your Gmail and asks Jev a fixed set of typed questions about each thread (who sent it, whether it asks something of you, deadlines and more). Every answer option carries a signed weight, the weighted sum is the thread's score, and threads above a bar (0.45 by default) are worth your attention; click a thread to see how its score was built. It can archive or mark read threads you mark Done, and never sends, drafts or deletes mail.
+
+**Jev's role:** Answers the per-thread questions whose weighted probabilities make up the urgency score.
+
+**Platform:** Local web app on 127.0.0.1 (Next.js, SQLite cache); build from source.
+
+**Product:** [github.com/drichar/jev-email-classifier](https://github.com/drichar/jev-email-classifier)
+
+**Pricing / access:** Free source build (no licence file); Jev calls use your own TypeSafe key. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full Jev Mail by drichar (local dashboard that scores Gmail threads for urgency with Jev) guide](jev-mail.md) · [Source](https://github.com/drichar/jev-email-classifier)
+
 ### Jev News (じぇぶニュース) by dezigozi (hourly Japanese headline portal where Jev sorts news into 16 genres)
 
 `Source available` · `Free`
