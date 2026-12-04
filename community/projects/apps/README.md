@@ -6632,6 +6632,22 @@ Hackathon prototype for Meta smart glasses: look at something and say what you w
 
 [Full Bearly (smart-glasses shopping helper where Jev reads what each spoken sentence asks for and boxes the items you look at) guide](bearly-smart-glasses-shopping.md) · [Source](https://github.com/jungkeun-hong/bearly)
 
+### CareBridge by Anand Rajaram (older people ask for help by speaking in their own language; Jev sorts each request)
+
+`Open source` · `Free source build` · `BYOK`
+
+Expo app with its own API: an older person records a request in their own language, on-device Whisper transcribes and translates it to English on the phone, and the server sorts it into food, medicine, transport, household or personal care with Jev so helpers see it in the right queue. Requests keep the original transcript and a step-by-step status history; without a TypeSafe key everything still works and requests are saved as not sorted yet.
+
+**Jev's role:** Classifies each translated request into a care category on the server.
+
+**Platform:** iOS and Android (Expo development build; Expo Go cannot run the speech model); build from source.
+
+**Product:** [github.com/anandrajaram21/CareBridge](https://github.com/anandrajaram21/CareBridge)
+
+**Pricing / access:** Free source build (MIT); Jev calls use your own TypeSafe key. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full CareBridge by Anand Rajaram (older people ask for help by speaking in their own language; Jev sorts each request) guide](carebridge.md) · [Source](https://github.com/anandrajaram21/CareBridge)
+
 ### Jev Jarvis for iOS (custom keyboard that shows a chat message's intent, risk and ranked reply suggestions in any chat app)
 
 `Open source` · `Free source build` · `BYOK`
