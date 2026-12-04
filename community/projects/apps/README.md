@@ -7638,6 +7638,22 @@ Find relevant X posts for your interests and optionally score unpublished drafts
 
 [Full jevx guide](jevx.md) · [Source](https://github.com/hawkyre/jevx)
 
+### JingLiu (净流) by tinchak0207 (Chrome extension that ranks text feeds with Jev and hides most items)
+
+`Source available` · `Free source build` · `BYOK`
+
+Chrome extension (README in Chinese) for scrolling text feeds: before items appear, Jev scores them against your preference prompt and each site keeps only the top-ranked ones (80% removed by default, adjustable with a slider). It has global filtering with block and allow lists, a custom judging prompt, a log of removed items, and shows items unchanged when a call times out or fails. Early version: the author says ranking and the slider haven't been fully tested in a real browser, and logged-in sites such as X, Reddit and Zhihu aren't adapted yet.
+
+**Jev's role:** Scores each visible feed item against your preference so the extension can keep the top-ranked share.
+
+**Platform:** Desktop Chrome, loaded unpacked from source (`extension/`).
+
+**Product:** [github.com/tinchak0207/JingLiu](https://github.com/tinchak0207/JingLiu)
+
+**Pricing / access:** Free source build (no licence file); Jev calls use your own TypeSafe key. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full JingLiu (净流) by tinchak0207 (Chrome extension that ranks text feeds with Jev and hides most items) guide](jingliu.md) · [Source](https://github.com/tinchak0207/JingLiu)
+
 ### Kuro (Chrome reading aid for ADHD with bold word starts, a focus reader and optional Jev paragraph triage)
 
 `Open source` · `Free source build` · `BYOK`
