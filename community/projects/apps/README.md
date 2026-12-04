@@ -4200,6 +4200,22 @@ Forensic timeline for AI-agent run traces (native JSON, OpenAI chat messages or 
 
 [Full Trace Forensics by royharden (upload an AI-agent run trace; Jev screens every step for risk, code builds the incident timeline) guide](trace-forensics.md) · [Source](https://github.com/royharden/trace-forensics)
 
+### Tradai by Nuno Gomes (local advisory-only dashboard for a solo investor; Claude and Jev make daily recommendations)
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted dashboard for monitoring a portfolio and a watch list of EU- and US-listed stocks and ETFs. Once a day after the US close, a worker pulls prices, news and technicals and runs the analysis with the Claude Agent CLI and Jev: typed decisions per holding over 6, 12 and 24 months, and per tracked name over 1, 3 and 6 months, from several lenses such as fundamentals, technicals and news. It writes recommendations and alerts locally and never places trades.
+
+**Jev's role:** Answers the typed Choice and Noul decisions per holding and horizon that the recommendations are built from.
+
+**Platform:** Self-hosted web app (Docker Compose) on 127.0.0.1:3000.
+
+**Product:** [github.com/gonun13/tradai](https://github.com/gonun13/tradai)
+
+**Pricing / access:** Free source build (MIT); Jev calls use your own TypeSafe key and Claude runs on your subscription. Checked 2026-12-04. Source inspected; live app not run on the review host.
+
+[Full Tradai by Nuno Gomes (local advisory-only dashboard for a solo investor; Claude and Jev make daily recommendations) guide](tradai.md) · [Source](https://github.com/gonun13/tradai)
+
 ### trading-jev by mario (momentum screen for Indonesian IDX small caps where Jev decides ENTER or SKIP and a journal scores whether it was right; places no orders)
 
 `Source available` · `Free source build` · `BYOK`
