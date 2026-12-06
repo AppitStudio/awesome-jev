@@ -7134,6 +7134,22 @@ Manifest V3 Chrome extension for competitor ad research. As you scroll the Meta 
 
 [Full Ad Library Saver by Jim Banks (Chrome extension that saves Meta Ad Library ads as you scroll and has Jev tag their format, call to action and funnel stage) guide](ad-library-saver.md) · [Source](https://github.com/jimbanks/ad-library-saver)
 
+### Adnihilator (a Chrome extension that hides Facebook feed ads, including unlabelled ones, by having Jev judge each post)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Manifest V3 Chrome extension for the Facebook news feed. It reads each post's label, call-to-action buttons, link domains and ad-slot markers, sends posts with ad evidence to Jev in batches, and hides a post when Jev rates it as sponsored, or when it sits in the ad slot with no readable label and its content scores as promotional. Borderline posts can optionally get a second opinion from Claude. An accuracy dashboard and an audit mode let you measure precision and recall yourself; the maintainer's own audit found 13 of 14 ads hidden and none of 43 normal posts. Without a Jev key it falls back to label-only rules.
+
+**Jev's role:** Answers two yes/no questions per post (is it a paid ad; is the content promotional, ignoring the label) and one choice question on the ad format; code turns those into hide or show with fixed thresholds.
+
+**Platform:** Chrome (and Chromium browsers), loaded unpacked from a source build; no Chrome Web Store listing was found when checked.
+
+**Product:** [github.com/alohatracker/adnihilator](https://github.com/alohatracker/adnihilator)
+
+**Pricing / access:** Free source build. You supply your own TypeSafe key (and optionally an Anthropic key); usage is billed to your accounts. Checked 2026-12-07. Source inspected; live app not run on the review host.
+
+[Full Adnihilator (a Chrome extension that hides Facebook feed ads, including unlabelled ones, by having Jev judge each post) guide](adnihilator.md) · [Source](https://github.com/alohatracker/adnihilator)
+
 ### AI, SI, or Whatever
 
 `Open source` · `Free source build` · `BYOK`
