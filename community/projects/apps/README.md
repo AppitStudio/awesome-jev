@@ -7084,6 +7084,22 @@ Windows disk-space map that draws your drive as a 3D city: every folder is a dis
 
 [Full SpaceSniffer, Jev edition (3D disk-space map for Windows that asks Jev which folders are safe to clear) guide](space-sniffer-jev.md) · [Source](https://github.com/NoxLoveYa/space-sniffer)
 
+### Study Tracker by Lazuli05 (a local Windows app that watches your screen and optionally your webcam and has Jev label whether you are studying, distracted, on your phone or away)
+
+`Source available` · `Free source build` · `BYOK`
+
+A Python app for Windows with a local web dashboard. Every 5 seconds it takes tiny grayscale thumbnails of the screen and webcam on your machine; only when something changes (window switch, mouse movement, new screen content, head movement) or a 90-second heartbeat is due does it send full images to Jev. Jev labels the screen (study material, distraction, other) and the desk (attentive, phone, looking away, away), and the dashboard shows study time, phone pickups, desk departures, top distracting apps and a 7-day trend against a daily goal. The maintainer estimates about $0.17 an hour.
+
+**Jev's role:** Two choice questions per check: what is on screen, and (with a webcam) what the student at the desk is doing; the answers become the logged label for that sample.
+
+**Platform:** Windows 10/11 with Python 3.10+; dashboard on localhost.
+
+**Product:** [github.com/Lazuli05/studytracker](https://github.com/Lazuli05/studytracker)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Study Tracker by Lazuli05 (a local Windows app that watches your screen and optionally your webcam and has Jev label whether you are studying, distracted, on your phone or away) guide](study-tracker-lazuli05.md) · [Source](https://github.com/Lazuli05/studytracker)
+
 ### StudyWhisper (Windows study assistant that listens only when you switch monitoring on and uses Jev to decide which transcribed speech is a real study question)
 
 `Open source` · `Free` · `BYOK`
