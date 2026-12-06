@@ -9122,6 +9122,22 @@ Self-hosted Python service that reads incoming WhatsApp messages through Beeper 
 
 ## Discord bots
 
+### Discord newcomer spam detector by Parumezatizu (a Discord bot that watches new members' first messages and uses Jev to flag spam, scams and phishing)
+
+`Open source` · `Free source build` · `BYOK`
+
+A self-hosted Discord bot that watches only new members' first 100 messages (configurable) for spam, scams, phishing and, optionally, abusive or sensitive content. It tries Jev 1.13 Free through OpenCode first, then Jev 1.14 through paid OpenCode Go if you configure a budget, then a local Laya model; a circuit breaker isolates failing backends. Dry run is the default; when enabled, action (timeout by default, or ban) needs both a high-probability Jev verdict and a check of the conversation context, never the local model alone. README in Japanese.
+
+**Jev's role:** Classifies each watched message (normal, spam, scam, phishing and separate abuse or sensitive questions) with probabilities; only high-probability Jev verdicts plus a context check can trigger a timeout or ban.
+
+**Platform:** Self-hosted Python bot on your own machine or server, connected to your Discord server.
+
+**Product:** [github.com/Parumezatizu/discord-spam-detector](https://github.com/Parumezatizu/discord-spam-detector)
+
+**Pricing / access:** Free source build. Jev 1.13 Free on OpenCode is a limited-time offer; OpenCode Go (Jev 1.14) is paid. You supply your own Discord bot token and OpenCode key. Checked 2026-12-06. Source inspected; live app not run on the review host.
+
+[Full Discord newcomer spam detector by Parumezatizu (a Discord bot that watches new members' first messages and uses Jev to flag spam, scams and phishing) guide](discord-newcomer-spam-detector.md) · [Source](https://github.com/Parumezatizu/discord-spam-detector)
+
 ### home-bot by Varshneya Bhushan (control Home Assistant from a Discord channel; Jev picks the command, code decides whether to run, ask or ignore)
 
 `Open source` · `Free source build` · `BYOK`
