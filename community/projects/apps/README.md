@@ -5622,6 +5622,22 @@ Desktop app where several AI agents, each with its own identity, model and skill
 
 [Full Fez by Kenneth Ashley (Mac chat room for a team of AI agents where Jev decides who takes each message and whether a reply is needed) guide](fez.md) · [Source](https://github.com/KennethAshley/fez)
 
+### Gemini AX by vorojar wu (a macOS menu-bar helper that auto-approves the Gemini desktop app's command cards, with Jev screening anything your own rules don't cover)
+
+`Open source` · `Free source build` · `BYOK`
+
+A native Swift menu-bar tool for the Gemini macOS desktop app. It reads Gemini's "run command" cards through the Accessibility API, and can also pick up scripts Gemini marks with `# gemini-ax:run` and run them in your own shell outside Gemini's sandbox. Each command goes through local `rules.json` allow and review lists first; anything not matched is sent to Jev with one yes/no question on whether it is safe to auto-approve, and only a rejection, an unavailable API or Jev turned off brings up a manual review window. README in Chinese and English.
+
+**Jev's role:** Answers one yes/no question per unmatched command (safe to auto-approve or not) against a 0.80 threshold; a no goes to a manual review window.
+
+**Platform:** macOS 13+ menu-bar app built from source with Xcode Command Line Tools; works with the Gemini macOS desktop app.
+
+**Product:** [github.com/vorojar/gemini-ax](https://github.com/vorojar/gemini-ax)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Gemini AX by vorojar wu (a macOS menu-bar helper that auto-approves the Gemini desktop app's command cards, with Jev screening anything your own rules don't cover) guide](gemini-ax.md) · [Source](https://github.com/vorojar/gemini-ax)
+
 ### Hermes Focus (Mac app that keeps you on task in 25-minute blocks, judged by Jev on your own keys)
 
 `Open source` · `Free source build` · `BYOK`
