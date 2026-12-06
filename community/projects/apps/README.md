@@ -34,6 +34,22 @@ Voice playground for generative UI: ask for something and Claude answers with a 
 
 [Full A2UI decision-model playground by Shahriar Bijoy (voice-driven generative UI where Claude builds each screen and Jev handles the follow-up edits) guide](a2ui-decision-playground.md) · [Source](https://github.com/ShahriarBijoy/A2ui)
 
+### Agent Warren by AmishKakka (a multi-agent stock research app where Jev decides which research agents and data calls each question needs before Gemini writes the note)
+
+`Source available` · `Free`
+
+A LangGraph web app that turns a question, with an optional NASDAQ ticker, into an investment research note. Jev acts as the supervisor: it scores whether the question needs news, financial statements, analyst outlook or sector agents, and only those above the threshold run in parallel. The statement and outlook agents ask Jev again which yfinance calls to make, and SEC EDGAR figures are pulled when a specific quarter is named. Gemini writes the final note from the evidence, and a side panel shows the supervisor scores and raw tool responses.
+
+**Jev's role:** Scores each research agent with a yes/no question (run at 0.53 or above) and, inside agents, picks which data calls to make (run at 0.65 or above).
+
+**Platform:** Web app (FastAPI, deployed on Vercel); also runs locally with uvicorn.
+
+**Product:** [finance-agent-uno-f70a.vercel.app](https://finance-agent-uno-f70a.vercel.app)
+
+**Pricing / access:** Hosted demo loads without an account (HTTP 200, checked 2026-12-07). Self-hosting needs your own Gemini, TypeSafe and Tavily keys (free tiers per the README). Source inspected; live app not run on the review host.
+
+[Full Agent Warren by AmishKakka (a multi-agent stock research app where Jev decides which research agents and data calls each question needs before Gemini writes the note) guide](agent-warren.md) · [Source](https://github.com/AmishKakka/finance-agent)
+
 ### AI;DR
 
 `Source available` · `Free`
