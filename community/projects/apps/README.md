@@ -1846,6 +1846,22 @@ Run local Instagram, TikTok, and LinkedIn research from a goal. Jev, through Ope
 
 [Live site](https://socai-io.github.io/jev-social/) · [Full Jev Social guide](jev-social.md) · [Source](https://github.com/socai-io/jev-social)
 
+### Jev Solves the Cube (rubikjev) by trou (a 3D Rubik's cube playground where Jev rates your scramble and then picks the solve one move at a time)
+
+`Source available` · `Free`
+
+A one-page 3D Rubik's cube game in the browser. You scramble the cube (presets up to 4,900 turns), Jev rates the result with a meme tier, a 1–5 star difficulty score and a roast, then plays the solve one judged move at a time over a server-sent event stream, with an option it can pick to hand the rest to a near-optimal solver. XP, ranks and a double-or-nothing slot round add the game layer.
+
+**Jev's role:** Rates each scramble (tier choice, difficulty score, yes/no on real disorder) and chooses each next move from the legal move set, or picks the solver option.
+
+**Platform:** Web app (Next.js on Vercel) at rubikjev.solo.engineer; source also builds locally with pnpm.
+
+**Product:** [rubikjev.solo.engineer](https://rubikjev.solo.engineer)
+
+**Pricing / access:** Hosted site loads without an account (checked 2026-12-06). Self-hosting needs your own TypeSafe key and Vercel or other hosting. Source inspected; live app not run on the review host.
+
+[Full Jev Solves the Cube (rubikjev) by trou (a 3D Rubik's cube playground where Jev rates your scramble and then picks the solve one move at a time) guide](rubikjev.md) · [Source](https://github.com/0xtrou/rubikjev)
+
 ### Jev Songwriter
 
 `Open source` · `Free` · `BYOK`
