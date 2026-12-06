@@ -8784,6 +8784,22 @@ Say "Jarvis, ..." and it opens apps, plays music, sets reminders, checks the cal
 
 [Full Jarvis by craigraphics (macOS voice-command CLI where patterns go first, Jev decides the rest and an LLM only writes) guide](jarvis-craigraphics.md) · [Source](https://github.com/craigraphics/jarvis)
 
+### Jev job router by Raviteja Bejawada (a CLI that gates job postings: plain rules reject the obvious, Jev decides apply, skip or unsure for the rest)
+
+`Open source` · `Free source build` · `BYOK`
+
+A command-line gate and ranker for job postings you have already fetched. Python rules first reject postings on location, required years, pay floor, staffing reposts, sponsorship or clearance and seniority; what remains goes to one Jev call that answers apply/skip/unsure, a 0–4 fit score and checks such as minimum years and US location. APPLY postings are ranked (with a sponsorship boost from a local USCIS lookup); UNSURE is the only verdict meant for a stronger model or a person, and every decision is logged.
+
+**Jev's role:** Answers APPLY, SKIP or UNSURE, a fit score and several yes/no and choice checks for each posting that survives the rule-based gates.
+
+**Platform:** Python CLI (`jev` / `python -m jev_router`) on your own computer; fetching postings is left to you.
+
+**Product:** [github.com/Raviteja-1851/jev-job-router](https://github.com/Raviteja-1851/jev-job-router)
+
+**Pricing / access:** Free source build; you supply a TypeSafe API key and pay for Jev calls (the README estimates about $0.0002 per scored posting). Checked 2026-12-06. Source inspected; live app not run on the review host.
+
+[Full Jev job router by Raviteja Bejawada (a CLI that gates job postings: plain rules reject the obvious, Jev decides apply, skip or unsure for the rest) guide](jev-job-router.md) · [Source](https://github.com/Raviteja-1851/jev-job-router)
+
 ### Jev Mail Classifier
 
 `Open source` · `Free source build` · `BYOK`
