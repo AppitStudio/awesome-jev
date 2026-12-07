@@ -2924,7 +2924,7 @@ Moderation copilot for streamers, built as a self-contained simulation: it plays
 
 ### Monid Social API for agents (pay-per-call social media data for agents, with Jev-powered viral UGC discovery)
 
-`Closed source` · `Paid` · `Commercial`
+`Closed source` · `Freemium` · `Commercial`
 
 Pay-per-call tool registry for agents whose Social API covers TikTok, Instagram, Reddit, YouTube, LinkedIn and ad data; Monid says its viral UGC discovery is Jev-powered.
 
@@ -2934,7 +2934,7 @@ Pay-per-call tool registry for agents whose Social API covers TikTok, Instagram,
 
 **Product:** [monid.ai](https://monid.ai)
 
-**Pricing / access:** Commercial, pay as you go per call with $1 free starting credit ([pricing and sample calls](https://monid.ai/lp/social-media-api)); checked 2026-11-20. Closed source; implementation not inspected, Jev use is the vendor's claim.
+**Pricing / access:** Freemium: a [Free Social API](https://monid.ai/lp/free-social-api) tier for Reddit, TikTok and YouTube (50 calls/hour, 200/day), otherwise pay as you go per call with $1 free starting credit ([pricing and sample calls](https://monid.ai/lp/social-media-api)); checked 2026-12-08. Closed source; implementation not inspected, Jev use is the vendor's claim.
 
 [Full Monid Social API for agents (pay-per-call social media data for agents, with Jev-powered viral UGC discovery) guide](monid-social-api.md) · [Source](https://monid.ai)
 

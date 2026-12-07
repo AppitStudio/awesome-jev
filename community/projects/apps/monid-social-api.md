@@ -7,9 +7,9 @@ Monid is a pay-per-call tool registry for AI agents ("OpenRouter for agent tools
 | At a glance | Details |
 | --- | --- |
 | Source | [Source](https://monid.ai) |
-| Tags | `Closed source` · `Paid` · `Commercial` |
+| Tags | `Closed source` · `Freemium` · `Commercial` |
 | Product homepage | [monid.ai](https://monid.ai) |
-| Pricing and access | Pay as you go with no subscription; the [Social API page](https://monid.ai/lp/social-media-api) lists per-call prices (for example $0.001 for a TikTok search or creator profile) and $1 of free credit to start. The free credit is a trial, not a free tier. Checked **2026-11-20**; sign-up was not tested. |
+| Pricing and access | Freemium. Monid's [Free Social API](https://monid.ai/lp/free-social-api) (launched 2026-12-07, also at freeapi.so) gives 16 Reddit, TikTok and YouTube endpoints at $0 within 50 calls an hour and 200 a day (300 a day across all free tools), with paid endpoints beyond the limit; Jev creator scoring is listed as a paid extra. Other Social API calls are pay as you go per call on the [Social API page](https://monid.ai/lp/social-media-api) with $1 of free starting credit. Checked **2026-12-08**; sign-up was not tested. |
 | Jev evidence | Vendor claim: Monid's [launch post](https://x.com/MonidHQ/status/2123543931438895491) (2026-11-19) introduces the "Social API for agents, powered by Jev", and the [Social API page](https://monid.ai/lp/social-media-api) describes "Jev-powered viral UGC discovery, end to end". Which steps call Jev was not stated, and the implementation was not inspected. |
 | Disclosure | Closed source, commercial service. Jev use is the vendor's public claim, not independently observed API traffic. Monid's public GitHub repositories were checked earlier and showed no Jev code. Independently curated for Awesome Jev; no affiliation or commercial relationship with the vendor; no referral link. Inclusion is not an endorsement. Discovered via X ([post](https://x.com/MonidHQ/status/2123543931438895491)). |
 | Maintainer | [Monid](https://monid.ai) ([@MonidHQ](https://x.com/MonidHQ)). |
