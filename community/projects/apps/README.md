@@ -3624,6 +3624,22 @@ Point your website's form at Rondyr and every message is saved in your own Cloud
 
 [Full Rondyr by Basaltbytes (self-hosted form backend on Cloudflare that screens messages for spam and sales pitches with Jev) guide](rondyr.md) · [Source](https://github.com/basaltbytes/rondyr)
 
+### Rubberstamp by Sargun Vohra (a GitHub App that labels new issues and pull requests from your label descriptions, with Jev judging which labels fit)
+
+`Open source` · `Free`
+
+A hosted GitHub App that labels new issues and pull requests using the label descriptions your repository already has. You group labels in `.config/rubberstamp.yml` with minimum and maximum counts; Rubberstamp asks Jev whether each label fits, or asks one choice question for single-label groups, and applies those above the threshold. Rules can apply or skip labels first based on item type, changed files or an extra yes/no question to Jev. It can also judge which CI units a pull request's changes need. A dashboard shows what it labeled and previews how a config would label your recent items.
+
+**Jev's role:** Answers one yes/no question per label (or one choice per single-label group) on whether it fits the issue or pull request, plus optional rule questions and CI-unit questions.
+
+**Platform:** Hosted GitHub App with a web dashboard (Cloudflare Workers); the source can be self-hosted.
+
+**Product:** [rubberstamp.sargunv.dev](https://rubberstamp.sargunv.dev)
+
+**Pricing / access:** Free for public repositories; private repositories by invitation, per the README. Dashboard and app page load (HTTP 200, checked 2026-12-07). Source inspected; live app not run on the review host.
+
+[Full Rubberstamp by Sargun Vohra (a GitHub App that labels new issues and pull requests from your label descriptions, with Jev judging which labels fit) guide](rubberstamp.md) · [Source](https://github.com/sargunv/rubberstamp)
+
 ### Rusuban by Blockchain Oracle (personal agent on its own Fly.io Sprite; Jev sorts what needs you and checks every action against your own words)
 
 `Open source` · `Free` · `BYOK`
