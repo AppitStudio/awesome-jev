@@ -3170,6 +3170,22 @@ Free movie browser and player for public-domain films on archive.org (orphanedfi
 
 [Full Orphaned Films guide](orphaned-films.md) · [Source](https://github.com/amponce/archive-movie-browser)
 
+### outreach-desk by Owen Alderson (a self-hosted cold-email desk where Claude writes drafts, Jev checks each draft, rates lead fit and labels replies, and you approve every send)
+
+`Open source` · `Free` · `BYOK`
+
+A self-hosted outreach app installed with pipx: contacts, networking or sales campaigns with follow-up sequences, a review queue, sending through your own mailbox, IMAP reply sync, a pipeline board and analytics, plus an n8n node. Claude writes first emails and follow-ups only from facts you gave about each contact. Jev checks each draft for clichés, invented facts, unclear asks and tone, scores how well a lead fits the campaign, and labels replies (interested, meeting request, unsubscribe, bounce and so on). Nothing is sent until you approve that exact draft, any reply stops the sequence, and low-confidence decisions go to you.
+
+**Jev's role:** Checks drafts with yes/no and score questions, rates lead fit and seniority, and labels each reply with a choice question; low-confidence answers are routed to you.
+
+**Platform:** Self-hosted web app on your own machine or server (FastAPI + HTMX), installed from PyPI; Docker files included.
+
+**Product:** [pypi.org/project/outreach-desk/](https://pypi.org/project/outreach-desk/)
+
+**Pricing / access:** Free to self-host. You supply an Anthropic key (required) and optionally a TypeSafe key; without it, the same questions are answered by Claude Haiku through TypeSafe's system-one-adapter. PyPI 2.0.2, checked 2026-12-07. Source inspected; live app not run on the review host.
+
+[Full outreach-desk by Owen Alderson (a self-hosted cold-email desk where Claude writes drafts, Jev checks each draft, rates lead fit and labels replies, and you approve every send) guide](outreach-desk.md) · [Source](https://github.com/owen-alderson/outreach-desk)
+
 ### Paper Radar
 
 `Open source` · `Free source build` · `BYOK`
