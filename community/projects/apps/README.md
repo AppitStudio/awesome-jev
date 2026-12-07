@@ -9216,6 +9216,22 @@ Send an idea from the command line to a small FastAPI backend: an LLM extracts t
 
 [Full System IQ by Harsh Tomar (CLI that turns a project idea into a system design, with Jev making the bounded architecture choices and checking the result) guide](system-iq.md) · [Source](https://github.com/TFD666/system-iq)
 
+### SystemOne Mailsift by Naraku J (an IMAP mail sorter that asks a decision model, Jev via OpenRouter or a local model, for each message's category)
+
+`Open source` · `Free source build` · `BYOK`
+
+A standard-library Python script you run on a schedule. It reads IMAP folders over TLS, asks a decision model for one category and a probability per category for each message (text, and images with Pillow), and moves a message only when its winning category has a routing rule and clears its threshold; everything else stays where it is and unread. Dry-run by default, with a lock file against overlapping runs. Two backends: a local oMLX `/v1/systemone` server (the default) or OpenRouter's Decisions API, where the default model is TypeSafe's Jev.
+
+**Jev's role:** On the OpenRouter backend, Jev (`typesafe/jev-1.14`) picks each message's category with probabilities; the script applies your thresholds and rules.
+
+**Platform:** Python script for macOS or Linux (cron, launchd or another scheduler); any IMAP mailbox.
+
+**Product:** [github.com/Narakuku/s1-mailsift](https://github.com/Narakuku/s1-mailsift)
+
+**Pricing / access:** Free source build. The default backend is a local oMLX model; the Jev path needs your own OpenRouter key, billed to your account. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full SystemOne Mailsift by Naraku J (an IMAP mail sorter that asks a decision model, Jev via OpenRouter or a local model, for each message's category) guide](s1-mailsift.md) · [Source](https://github.com/Narakuku/s1-mailsift)
+
 ### Tidyward (private file housekeeper for macOS where Jev answers what each file is)
 
 `Open source` · `Free source build` · `BYOK`
