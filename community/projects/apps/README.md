@@ -1118,6 +1118,22 @@ Self-hosted personal finance tracker: type spending in plain words and the agent
 
 [Full Goatside guide](goatside.md) · [Source](https://github.com/joshxfi/goatside)
 
+### goFate! by cp-yu (a ten-minute life-simulation web game where Jev sets the odds when you push a life in a direction and an LLM only writes the story)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Chinese-language browser game that plays one life from birth to death or age 100 in about ten minutes. You pick talents, attributes and personality points, then from age 9 you can type a direction to push the life in. Jev turns each push into a seven-level score whose probabilities give the success chance (kept between 2% and 98%), and a seeded dice roll decides. In years you don't push, Jev judges which candidate events fit the person's life, and whether a long-term goal is due or lost. A separate chat model only writes the text. Event and talent data come from the MIT-licensed remake project.
+
+**Jev's role:** Gives the success odds for each push as a seven-level score, judges whether candidate events fit the life with yes/no questions, and reads the effect of new events on attributes.
+
+**Platform:** Self-hosted web app (Node.js server plus Vite front end), local by default; no public demo found.
+
+**Product:** [github.com/cp-yu/goFate-](https://github.com/cp-yu/goFate-)
+
+**Pricing / access:** Free source build. You supply your own TypeSafe key and an OpenAI-compatible chat model key; usage is billed to your accounts. Checked 2026-12-07. Source inspected; live app not run on the review host.
+
+[Full goFate! by cp-yu (a ten-minute life-simulation web game where Jev sets the odds when you push a life in a direction and an LLM only writes the story) guide](gofate.md) · [Source](https://github.com/cp-yu/goFate-)
+
 ### Hearth
 
 `Open source` · `Free source build` · `BYOK`
