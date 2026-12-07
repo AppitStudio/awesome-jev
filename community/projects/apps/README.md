@@ -2270,6 +2270,22 @@ Browser vision probes report calibrated facts (or abstain); TypeSafe Jev plans w
 
 [Full JevEye guide](jeveye.md) · [Source](https://github.com/Adityakhalkar/JevEye)
 
+### JevFace by Wang bowen (a browser experiment where Jev turns each edit of your text into 52 facial actions and head movement on a live 3D face)
+
+`Source available` · `Free source build` · `BYOK`
+
+A Next.js experiment in model-driven facial feedback. As you type, each text revision is scored by Jev against 52 ARKit-compatible facial actions plus three head axes, and the answers drive a 3D avatar directly, with no emotion labels in between. Modes switch between reacting to the text and mirroring it, per-keystroke or latest-only requests, and spring-damped or raw motion; an instrument panel shows every channel value and request ordering. A mock mode tests rendering without Jev calls. Different project from the already listed jev-face by imjungjuna.
+
+**Jev's role:** Scores every facial action and head axis for each text revision; an uncertainty gate drops low-confidence channels.
+
+**Platform:** Self-hosted web app (Next.js, runs locally in the browser).
+
+**Product:** [github.com/yongzhouwangbowen/jev-face](https://github.com/yongzhouwangbowen/jev-face)
+
+**Pricing / access:** Free source build. You supply your own TypeSafe key; usage is billed to your account. Checked 2026-12-07. Source inspected; live app not run on the review host.
+
+[Full JevFace by Wang bowen (a browser experiment where Jev turns each edit of your text into 52 facial actions and head movement on a live 3D face) guide](yongzhouwangbowen-jev-face.md) · [Source](https://github.com/yongzhouwangbowen/jev-face)
+
 ### Jevflix
 
 `Open source` · `Free source build` · `BYOK`
