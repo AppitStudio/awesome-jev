@@ -4034,6 +4034,22 @@ ONE 1.0 FM, a fictional radio station with one listener, run by an agent on a Fl
 
 [Full Station of One by Tarik Moody (hourly synthetic-voice newscast where Jev decides which stories air) guide](station-of-one.md) · [Source](https://github.com/tmoody1973/station-of-one)
 
+### Stop-Hunt Desk by CryptoCT01 (a paper-trading crypto dashboard on CoinMarketCap data where Jev picks whether and how to trade each stop-hunt zone)
+
+`Open source` · `Free source build` · `BYOK`
+
+A self-hosted dashboard built for the Build with CMC hackathon. It turns CoinMarketCap derivatives data (open interest, funding, liquidations) and OHLCV into ranked stop-hunt zones on the top crypto perpetuals. After each 4h close Jev decides for each top zone whether to take it, where in the zone to place the limit, how far beyond it to put the stop and which level to target, choosing only among options computed from the data; rule guardrails then check the plan. Two $1,000 paper books (Jev plans and a sweep-and-reclaim rule) are scored on live CMC prices. Paper only: there is no exchange order code.
+
+**Jev's role:** Answers four typed questions per zone (take or skip, entry, stop buffer in ATR, target level) from options computed in code; guardrails and the paper engine do the rest.
+
+**Platform:** Self-hosted web dashboard (Bun server, browser UI).
+
+**Product:** [github.com/CryptoCT01/stop-hunt-desk](https://github.com/CryptoCT01/stop-hunt-desk)
+
+**Pricing / access:** Free source build. You need your own CoinMarketCap API key and an OpenRouter key for Jev plans (optional); usage is billed to your accounts. Checked 2026-12-07. Source inspected; live app not run on the review host.
+
+[Full Stop-Hunt Desk by CryptoCT01 (a paper-trading crypto dashboard on CoinMarketCap data where Jev picks whether and how to trade each stop-hunt zone) guide](stop-hunt-desk.md) · [Source](https://github.com/CryptoCT01/stop-hunt-desk)
+
 ### stream95 (Windows 95-style live-stream overlay whose chat is moderated by rules and Jev before it shows)
 
 `Open source` · `Free source build`
