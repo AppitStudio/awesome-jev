@@ -7296,6 +7296,22 @@ Chrome extension for x.com that pre-screens replies with local keywords, then op
 
 [Full Anti Slop for X (Chrome extension that folds AI-bait and bot replies on X, scored by Jev) guide](anti-slop-for-x.md) · [Source](https://github.com/Caph-dev/anti-slop-for-x)
 
+### Antibait by mormonnegro (a Chrome and Brave extension that hides ragebait in your X feed, with Jev judging each post's tone and a local filter that learns from your marks)
+
+`Source available` · `Free source build` · `BYOK`
+
+A Spanish-language Manifest V3 extension for x.com. Each tweet is briefly blurred while Jev answers four yes/no questions about it (does it seek anger, insult or belittle, argue in bad faith, bait engagement), plus an optional question with your own definition. Local multilingual embeddings remember the posts you mark 🚫 or 👍, and a small logistic regression blends Jev's answers with your marks, giving your judgment up to 85% of the weight over time. Posts above the threshold collapse with the reason, or vanish entirely, and near-duplicates are caught too; a dashboard shows what was hidden.
+
+**Jev's role:** Answers four or five typed yes/no questions about each tweet's tone; the extension combines the probabilities with your personal filter.
+
+**Platform:** Chrome or Brave (unpacked extension built from source), on x.com.
+
+**Product:** [github.com/mormonnegro/antibait](https://github.com/mormonnegro/antibait)
+
+**Pricing / access:** Free source build. You supply your own TypeSafe key; usage is billed to your account. The local embedding model (~118 MB) downloads once. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full Antibait by mormonnegro (a Chrome and Brave extension that hides ragebait in your X feed, with Jev judging each post's tone and a local filter that learns from your marks) guide](antibait.md) · [Source](https://github.com/mormonnegro/antibait)
+
 ### Attention Vaccine (Chrome extension that flags manipulation techniques with Jev)
 
 `Open source` · `Free`
