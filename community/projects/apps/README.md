@@ -8892,6 +8892,22 @@ Spanish-language Windows workflow that turns a monthly multi-portal news Excel i
 
 [Full Clasificador de noticias regionales con Jev guide](clasificador-noticias-jev.md) · [Source](https://github.com/EdgarTapara/clasificador-noticias-jev)
 
+### Círculo by cmatosengenharia (a self-evolving "Jev First" agent loop in Portuguese that turns requests into missions, with Jev deciding every step before an LLM runs)
+
+`Source available` · `Free source build` · `BYOK`
+
+A Portuguese-language, always-on local system that takes any request (its first domain is family finance tracking), turns it into a mission, researches, builds, measures and keeps improving it and itself. Every decision goes through a cost cascade, rule or cache, then Jev, then a small LLM, then a large one: Jev picks the step and model, decides whether spending is worth it and checks LLM output for format, injection, personal data and fit before it moves on. Missions have hidden acceptance criteria, a ratchet that discards worse versions, and lessons held in quarantine; a local panel runs at 127.0.0.1:8765. With GitHub and Claude Code configured, a Developer agent opens PRs against the loop's own code and a merge gate can merge them automatically.
+
+**Jev's role:** First rung of every decision: chooses the cascade step, model and budget use, and checks LLM outputs before they are accepted.
+
+**Platform:** macOS or Linux daemon (launchd or systemd) with a local web panel.
+
+**Product:** [github.com/cmatosengenharia/circulo](https://github.com/cmatosengenharia/circulo)
+
+**Pricing / access:** Free source build. You supply your own TypeSafe key (and optionally Anthropic, GitHub and Claude Code); usage is billed to your accounts. Without a TypeSafe key a local decider with the same contract stands in. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full Círculo by cmatosengenharia (a self-evolving "Jev First" agent loop in Portuguese that turns requests into missions, with Jev deciding every step before an LLM runs) guide](circulo-jev-first.md) · [Source](https://github.com/cmatosengenharia/circulo)
+
 ### Gmail Classifier
 
 `Open source` · `Free source build` · `BYOK`
