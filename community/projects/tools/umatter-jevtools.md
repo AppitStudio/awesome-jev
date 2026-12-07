@@ -2,7 +2,7 @@
 
 [All projects](../README.md) · [SDKs and integrations](README.md#sdks-and-integrations)
 
-Python library for assistants and agents that work over an app's own data (contacts, accounts, tickets, deals, files). For each tool parameter, code builds a finite pool of candidates from the user's words, your registries and closed sets; Jev picks the tool and elects one candidate per argument in a single fan-out request, so a call can never contain a recipient, ID or amount that is not in the user's words or your data. The answers compose into a call confidence, and a risk-tiered policy decides whether to execute, confirm, clarify, escalate, abstain or refuse, with a replayable trace. Alpha (v0.2.0 in pyproject); not on PyPI yet.
+Python library for assistants and agents that work over an app's own data (contacts, accounts, tickets, deals, files). For each tool parameter, code builds a finite pool of candidates from the user's words, your registries and closed sets; Jev picks the tool and elects one candidate per argument in a single fan-out request, so a call can never contain a recipient, ID or amount that is not in the user's words or your data. The answers compose into a call confidence, and a risk-tiered policy decides whether to execute, confirm, clarify, escalate, abstain or refuse, with a replayable trace. Alpha (v0.4.0 tag published 2026-12-07); not on PyPI yet.
 
 | At a glance | Details |
 | --- | --- |
@@ -28,7 +28,7 @@ Python library for assistants and agents that work over an app's own data (conta
 Install from the GitHub repository and start with the offline simulator before adding a key.
 
 ```sh
-pip install "jevtools @ git+https://github.com/umatter/jevtools@v0.2.0"
+pip install "jevtools @ git+https://github.com/umatter/jevtools@v0.4.0"
 export TYPESAFE_API_KEY=...
 # import jevtools as jt  (see the README quickstart)
 ```
@@ -42,7 +42,7 @@ Live commands may contact TypeSafe (or the configured provider) and incur charge
 
 ## Limits and data handling
 
-Conversation text and candidate labels go to TypeSafe or OpenRouter. The README's benchmark (93% on 284 held-out synthetic app-domain cases) is the maintainer's own run; call confidence is not calibrated until you fit a calibrator on your own traffic. The `v0.2.0` tag is published (checked 2026-12-04; it points at the reviewed commit), but the package is not on PyPI yet, so install from GitHub.
+Conversation text and candidate labels go to TypeSafe or OpenRouter. The README's benchmark (93% on 284 held-out synthetic app-domain cases) is the maintainer's own run; call confidence is not calibrated until you fit a calibrator on your own traffic. Release tags up to `v0.4.0` are published (v0.3.0 and v0.4.0 on 2026-12-07; checked 2026-12-08), while the pages above are pinned to the v0.2.0 commit that was reviewed in detail. The package is not on PyPI yet, so install from GitHub.
 
 ## Review and maintenance
 
