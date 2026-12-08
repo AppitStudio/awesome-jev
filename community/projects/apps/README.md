@@ -1576,6 +1576,22 @@ Self-contained Jev/System One demo folders (fetch-then-write, Laya-vs-Jev judge,
 
 [Full Jev demos (mani-aiml) guide](mani-aiml-jev-demos.md) · [Source](https://github.com/mani-aiml/jev-demos)
 
+### Jev Dispute Router by aayushg-007 (a fintech complaint triage demo: one Jev request answers nine typed questions and a policy in code routes the ticket)
+
+`Source available` · `Free`
+
+A web demo for payment-complaint triage. A customer message goes to Jev in one request with nine typed questions, and `lib/policy.js` turns the probabilities into auto-route, route-with-agent-confirmation or hand-to-a-human, plus a priority and next actions. Fraud and takeover signals override everything, and Noul answers have an explicit unsure band. An eval harness over 40 labelled synthetic complaints reports accuracy, coverage-vs-accuracy curves, fraud precision/recall, latency and cost per 1,000 tickets. A mock mode shows the UI without a key.
+
+**Jev's role:** Answers nine typed questions about each complaint (category, fraud and account-takeover signals, wants a human, repeat contact, escalation threat, urgency, frustration); routing thresholds are plain code.
+
+**Platform:** Hosted demo on Vercel; source runs locally on Node 20+ or deploys to your own Vercel project.
+
+**Product:** [jev-dispute-router.vercel.app](https://jev-dispute-router.vercel.app)
+
+**Pricing / access:** Free live demo, no account needed (rate-limited per IP). Running your own copy needs a TypeSafe key or an OpenRouter key; calls are billed to you. Checked 2026-12-09. Source inspected; live app not run on the review host.
+
+[Full Jev Dispute Router by aayushg-007 (a fintech complaint triage demo: one Jev request answers nine typed questions and a policy in code routes the ticket) guide](jev-dispute-router.md) · [Source](https://github.com/aayushg-007/jev-dispute-router)
+
 ### JEV Document Classification
 
 `Open source` · `Free source build` · `BYOK`
