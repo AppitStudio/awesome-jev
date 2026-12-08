@@ -1134,6 +1134,22 @@ A Chinese-language browser game that plays one life from birth to death or age 1
 
 [Full goFate! by cp-yu (a ten-minute life-simulation web game where Jev sets the odds when you push a life in a direction and an LLM only writes the story) guide](gofate.md) · [Source](https://github.com/cp-yu/goFate-)
 
+### Going Rate by ahmardchain (a going-rate card for agent spending sessions; Jev decision steps classify the task and settle the payment)
+
+`Open source` · `Free`
+
+Before you approve a Kite Passport spending session with your passkey, Going Rate tells you and the agent what people usually approve for that kind of task, so the agent asks for the right caps the first time. It runs as two OpenServ SERV Reasoning graphs: "Price the ask" (code validates the caps, a Jev decision step picks one of 8 task types, code computes p25 / median / p75 and suggested caps, a small model writes one sentence) and "Settle the payment" (code parses Kite's raw JSON, a Jev decision step decides paid / refused / pending / rejected, code checks listed versus charged price and whether the rate should learn, a model writes the ledger note). Built for SERV Hackathon 02 (Kite track); a public ledger lists real payments.
+
+**Jev's role:** Makes the two structured decisions (task type; payment outcome) inside SERV graphs; all money maths is code.
+
+**Platform:** Hosted demo on Cloudflare Workers; source runs locally with Wrangler.
+
+**Product:** [going-rate.ahmardchain.workers.dev/](https://going-rate.ahmardchain.workers.dev/)
+
+**Pricing / access:** Free live demo, no account needed. Running your own copy needs an OpenServ SERV API key (and Kite Passport for real payments); usage is billed to your accounts. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full Going Rate by ahmardchain (a going-rate card for agent spending sessions; Jev decision steps classify the task and settle the payment) guide](going-rate.md) · [Source](https://github.com/ahmardchain/going-rate)
+
 ### Hearth
 
 `Open source` · `Free source build` · `BYOK`
