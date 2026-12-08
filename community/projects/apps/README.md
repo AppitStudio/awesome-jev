@@ -7942,6 +7942,22 @@ Find relevant X posts for your interests and optionally score unpublished drafts
 
 [Full jevx guide](jevx.md) · [Source](https://github.com/hawkyre/jevx)
 
+### JevX by Pratik Pakhale (a BYOK Chrome extension that filters your X timeline with plain-English rules judged by Jev)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Chrome extension that cleans up the X timeline: you write rules in plain English ("written mainly to provoke anger", "promotes a memecoin"), each with a threshold and an action, and Jev checks each post before it scrolls into view. Hide rules can label, blur, collapse or remove a post; highlight rules add a gold border or pin it to a floating list. It includes templates (rage bait, engagement bait, AI slop, crypto shilling, self-promotion, deep technical insight), a rule tester, per-post caching so threshold changes don't call Jev again, account lists and auto-mute, correction-based threshold learning, a daily digest and spend controls. It fails open: with no key, a reached cap or an API error, posts stay visible. Not the same project as the separately listed hawkyre jevx.
+
+**Jev's role:** Answers each rule's question for each post; the extension applies the threshold and action.
+
+**Platform:** Chrome (Manifest V3), loaded unpacked from a source build; not verified on the Chrome Web Store.
+
+**Product:** [github.com/pratikpakhale/jevx](https://github.com/pratikpakhale/jevx)
+
+**Pricing / access:** Free source build. You supply your own TypeSafe API key; usage is billed to your TypeSafe account, with a daily call cap and monthly budget alert in the extension. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full JevX by Pratik Pakhale (a BYOK Chrome extension that filters your X timeline with plain-English rules judged by Jev) guide](pratikpakhale-jevx.md) · [Source](https://github.com/pratikpakhale/jevx)
+
 ### JingLiu (净流) by tinchak0207 (Chrome extension that ranks text feeds with Jev and hides most items)
 
 `Source available` · `Free source build` · `BYOK`
