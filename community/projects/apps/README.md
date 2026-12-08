@@ -4666,6 +4666,22 @@ Vonage Community demo where Jev reads a customer's chat messages for sentiment a
 
 [Full Vonage Video API x Jev support demo guide](vonage-video-jev-starter.md) · [Source](https://github.com/Vonage-Community/demo-video-javascript-jev-starter)
 
+### Vulnder by fullymiddleaged (CVE alerts for your stack ranked by real exploitation; Jev screens the input and judges how well matches fit)
+
+`Open source` · `Free`
+
+A Cloudflare Worker and D1 app that takes a description of your stack, a lockfile, an SBOM or MCP config, or a scanner report (Nessus, Qualys, Tenable, Trivy, Grype) and ranks every matching CVE by evidence of exploitation (CISA KEV, EPSS, SSVC) rather than CVSS alone, explaining why. Jev screens free text before extraction (is it aimed at an AI rather than describing a stack, and what scale and hosting does it describe?) and, after matching, scores how well each close match suits the stack and which team owns each component; fixed logic acts on those answers and Jev never ranks CVEs or hides a match. Both steps fail open. Free to use at vulnder.com with no account, or self-host on your own Worker.
+
+**Jev's role:** Screens the stack description for prompt injection, scale and hosting, and judges close-match fit and team ownership; ranking stays deterministic.
+
+**Platform:** Hosted web app (vulnder.com) or self-hosted Cloudflare Worker + D1 + Workers AI.
+
+**Product:** [vulnder.com/](https://vulnder.com/)
+
+**Pricing / access:** Free hosted site, no account needed. Self-hosting runs on Cloudflare's free plan; Jev calls are billed in your AI Gateway credits. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full Vulnder by fullymiddleaged (CVE alerts for your stack ranked by real exploitation; Jev screens the input and judges how well matches fit) guide](vulnder.md) · [Source](https://github.com/fullymiddleaged/vulnder)
+
 ### Waterline by noah-thing (checks a link in a sealed browser before it goes on stream, with Jev confirming or clearing what the rules flag)
 
 `Open source` · `Free` · `BYOK`
