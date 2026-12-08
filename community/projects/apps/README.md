@@ -4402,6 +4402,22 @@ Hosted tool registry from Superdesign: agents use one base URL and token to call
 
 [Full Treg ("OpenRouter for agent tools": pay-per-call tool catalog whose tool search is judged by Jev) guide](treg.md) · [Source](https://github.com/superdesigndev/treg)
 
+### TrialProof by opaielsheikh (audits subscription-trial paywalls: Jev finds the disclosures and pixel maths measures them)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Next.js app that audits a subscription trial funnel from the ad copy, a paywall screenshot and the billing JSON. Jev answers `noul`, `choice`, `score` and `box` questions, such as whether the paywall matches the ad, what trial length was advertised and where the renewal terms sit; when a disclosure looks tiny or uncertain, code crops the region for a second look, then measures ink height and WCAG contrast and checks billing values exactly. It catches micro-print or missing renewal terms, hidden annual totals and bait-and-switch offers, and shows a trace of which inputs and rules produced each verdict. The maintainer's recorded run: 14/14 controlled cases matched with `jev-1.14.0` versus 13/14 for a GPT-6 Sol VLM baseline, and 17/21 matches with 4 escalations on real App Store screens.
+
+**Jev's role:** Reads the screenshot and copy into typed answers and boxes; code makes the pass, block or escalate decision.
+
+**Platform:** Local Next.js web app (Node 22.9+); the Benchmark Explorer works without keys.
+
+**Product:** [github.com/opaielsheikh/trialproof](https://github.com/opaielsheikh/trialproof)
+
+**Pricing / access:** Free source build. Live audits need your own TypeSafe API key (OpenRouter only to rerun the VLM baseline); usage is billed to your accounts. Checked 2026-12-08. Source inspected; live app not run on the review host.
+
+[Full TrialProof by opaielsheikh (audits subscription-trial paywalls: Jev finds the disclosures and pixel maths measures them) guide](trialproof.md) · [Source](https://github.com/opaielsheikh/trialproof)
+
 ### Typecheckers by jevplay.games (American checkers against Jev, where every Jev move is a typed choice you can inspect, replay and verify)
 
 `Open source` · `Free source build` · `BYOK`
