@@ -1166,6 +1166,22 @@ Before you approve a Kite Passport spending session with your passkey, Going Rat
 
 [Full Going Rate by ahmardchain (a going-rate card for agent spending sessions; Jev decision steps classify the task and settle the payment) guide](going-rate.md) · [Source](https://github.com/ahmardchain/going-rate)
 
+### Hacker News Judge by Rishi Raj Jain (a Hacker News reader where Jev reads the most-discussed threads comment by comment and code turns that into one verdict)
+
+`Source available` · `Free`
+
+A Hacker News reader built on Neon Lakebase Postgres with BM25 full-text search. Threads with six or more comments get a Jev verdict strip on the home page: each comment is scored by Jev and the results are combined in code into a per-thread verdict, and a "finding" card is computed live over all judged threads. Any unjudged thread can be judged on demand, and a batch script scores threads offline.
+
+**Jev's role:** Scores each comment (up to 400 per thread) with typed questions on sentiment toward the article, substance, quotability and open questions; the verdict card is assembled deterministically from those answers.
+
+**Platform:** Hosted Next.js site on Vercel; source runs on Node with a Neon Postgres database.
+
+**Product:** [hnjudge.vercel.app](https://hnjudge.vercel.app)
+
+**Pricing / access:** Free hosted site, no account; on-demand judging is limited to 10 new threads per IP per day. Self-hosting needs a Neon database and your own TypeSafe key. Checked 2026-12-09 (the site returned HTTP 429 to the review host's automated check). Source inspected; live app not run on the review host.
+
+[Full Hacker News Judge by Rishi Raj Jain (a Hacker News reader where Jev reads the most-discussed threads comment by comment and code turns that into one verdict) guide](hn-thread-judge.md) · [Source](https://github.com/rishi-raj-jain/hn-thread-judge)
+
 ### Hearth
 
 `Open source` · `Free source build` · `BYOK`
