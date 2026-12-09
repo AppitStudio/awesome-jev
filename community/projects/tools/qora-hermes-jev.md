@@ -6,13 +6,13 @@ A Hermes Agent plugin (plugin ID `jev-router`; the repo was renamed from jev-rou
 
 | At a glance | Details |
 | --- | --- |
-| Source | [Source](https://github.com/ValueMoonLab/qora-Hermes-jev) |
+| Source | [Source](https://github.com/ValueMoonLab/qora-jev) |
 | Maintainer | [ValueMoon](https://github.com/ValueMoonLab). Independently curated. |
 | Format | Python plugin for Hermes Agent, plus a judge CLI |
 | Requirements | A Hermes Agent build with the `llm_execution` middleware API and an OpenRouter API key. |
-| License | [MIT](https://github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/LICENSE) |
+| License | [MIT](https://github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/LICENSE) |
 | Disclosure | AI-assisted catalog review; no affiliation with the maintainer. Listing is not an endorsement. Install and live calls not run on the review host. |
-| Jev evidence | [`__init__.py`](https://github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/__init__.py) at the pinned commit. |
+| Jev evidence | [`__init__.py`](https://github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/__init__.py) at the pinned commit. |
 
 ## When to use
 
@@ -21,14 +21,14 @@ A Hermes Agent plugin (plugin ID `jev-router`; the repo was renamed from jev-rou
 
 ## How it works
 
-`__init__.py` posts each turn's request to OpenRouter's Decisions endpoint (`https://openrouter.ai/api/alpha/decisions`) with `~typesafe/jev-latest` by default (`scripts/judge.py` pins `typesafe/jev-1.14`), then maps tier and risk to the routes in `router.json`. Integration evidence: [`__init__.py`](https://github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/__init__.py).
+`__init__.py` posts each turn's request to OpenRouter's Decisions endpoint (`https://openrouter.ai/api/alpha/decisions`) with `~typesafe/jev-latest` by default (`scripts/judge.py` pins `typesafe/jev-1.14`), then maps tier and risk to the routes in `router.json`. Integration evidence: [`__init__.py`](https://github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/__init__.py).
 
 ## Get started
 
 Copy the plugin into your Hermes plugins directory, add your OpenRouter key, map the routes to models on your gateway and enable it.
 
 ```sh
-git clone https://github.com/ValueMoonLab/qora-Hermes-jev <HERMES_HOME>/plugins/jev-router
+git clone https://github.com/ValueMoonLab/qora-jev <HERMES_HOME>/plugins/jev-router
 export OPENROUTER_API_KEY=sk-or-...
 cp <HERMES_HOME>/plugins/jev-router/router.example.json <HERMES_HOME>/jev/router.json   # edit routes
 hermes config set plugins.enabled '["<your-existing-plugins>","jev-router"]'
@@ -39,9 +39,9 @@ Live commands may contact TypeSafe (or the configured provider) and incur charge
 
 ## Examples and demos
 
-- Agent skill notes: [github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/SKILL.md](https://github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/SKILL.md)
-- Benchmark script: [github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/benchmark.py](https://github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/benchmark.py)
-- Example routes: [github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/router.example.json](https://github.com/ValueMoonLab/qora-Hermes-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/router.example.json)
+- Agent skill notes: [github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/SKILL.md](https://github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/SKILL.md)
+- Benchmark script: [github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/benchmark.py](https://github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/benchmark.py)
+- Example routes: [github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/router.example.json](https://github.com/ValueMoonLab/qora-jev/blob/f77dba7001afc2e7e1abb1194dfbe258380f05ac/router.example.json)
 
 ## Limits and data handling
 
@@ -49,4 +49,4 @@ The start of each turn's user request goes to OpenRouter and TypeSafe for the de
 
 ## Review and maintenance
 
-Reviewed **2026-12-08** (Europe/Sofia) at [commit f77dba7001af](https://github.com/ValueMoonLab/qora-Hermes-jev/tree/f77dba7001afc2e7e1abb1194dfbe258380f05ac). Inspected the README, LICENSE and `__init__.py` at the pinned commit; nothing was installed or run on the review host. Catalog checks (`npm run check`) ran locally; they verify navigation, not project claims. AI-assisted review.
+Reviewed **2026-12-08** (Europe/Sofia) at [commit f77dba7001af](https://github.com/ValueMoonLab/qora-jev/tree/f77dba7001afc2e7e1abb1194dfbe258380f05ac). Inspected the README, LICENSE and `__init__.py` at the pinned commit; nothing was installed or run on the review host. Catalog checks (`npm run check`) ran locally; they verify navigation, not project claims. AI-assisted review.
