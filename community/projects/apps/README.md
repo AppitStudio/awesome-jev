@@ -5526,6 +5526,22 @@ Open-source AI agent that operates the Unreal Editor (levels, blueprints, materi
 
 [Full UE Box (Unreal Editor agent with a Jev judge role) guide](uebox-jev-judge.md) · [Source](https://github.com/ueboxai/uebox)
 
+### Verdikt (decision-qa) by chkalofff (a local web app for asking typed questions about documents across Jev and local decision models side by side)
+
+`Source available` · `Free` · `BYOK`
+
+A Russian-language app (Вердикт) for putting structured decision questions (yes/no, choice, score) to documents and batches of files and getting probability distributions back. Several models run at once and their answers are compared: local LLMs via SGLang's `/v1/decisions`, Cloudflare Clef MLX conversions and a small Laya GGUF model on `/v1/systemone`, and cloud Jev from TypeSafe, which also takes image questions through a separate adapter. A model manager handles downloads, a RAM budget and API keys; the `dqa` CLI reuses the server and config packs for repeatable batch runs and downstream automation.
+
+**Jev's role:** One of several decision backends: cloud Jev (`jev-latest`, on by default once a key is saved; `jev-preview` optional) answers yes/no, choice and score questions about your material, alongside local SGLang, Clef (MLX) and Laya models for comparison.
+
+**Platform:** macOS (Apple Silicon) and 64-bit Windows release archives with installers; the app runs a local web UI at 127.0.0.1:8000, plus a `dqa` CLI.
+
+**Product:** [github.com/chkalofff/decision-qa](https://github.com/chkalofff/decision-qa)
+
+**Pricing / access:** Free download from GitHub Releases (no licence file); Jev calls are billed to your own TypeSafe account, and local models run on your hardware. Checked 2026-12-10. Source inspected; live app not run on the review host.
+
+[Full Verdikt (decision-qa) by chkalofff (a local web app for asking typed questions about documents across Jev and local decision models side by side) guide](decision-qa-verdikt.md) · [Source](https://github.com/chkalofff/decision-qa)
+
 ### Vibeless by Vibeless LLC (desktop project manager for Claude Code, Codex, Cursor and OpenCode; paid plans add Jev checks that flag scope drift on each finished ticket)
 
 `Closed source` · `Freemium` · `Commercial`
