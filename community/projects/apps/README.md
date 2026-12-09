@@ -984,6 +984,16 @@ Paste a URL and a panel of personas (investor, first-time user, designer) grades
 
 [Full FirstScreen by royharden (landing-page review of what is visible above the fold; Jev scores a persona panel, code does the math) guide](firstscreen-landing-page.md) · [Source](https://github.com/royharden/firstscreen)
 
+### Float receipt matching by Float Financial (Canadian spend-management platform; Jev finds receipts in Gmail and picks the right card transaction)
+
+`Closed source` · `Freemium` · `Commercial`
+
+Float is a Canadian corporate card, business account and expense-management platform. Its co-founder reports that Jev now powers receipt chasing for every customer: Float finds receipts in a connected Gmail inbox and attaches them to the right card transaction, and when a receipt is hard to place Jev picks the matching one. Float reports automatic matching went from 85% to 88% in testing with zero wrong matches.
+
+**Access:** sign up at [floatcard.com](https://floatcard.com) (Canada). [Pricing](https://floatcard.com/pricing): Essentials $0 CAD per user per month includes automated receipt collection and matching; paid Professional and Enterprise plans (checked 2026-12-09). Closed source — implementation not inspected; Jev use is reported by the vendor on X. Not an endorsement.
+
+[Full Float receipt matching guide](float-receipt-matching.md) · [Product homepage](https://floatcard.com)
+
 ### Fly x Jev
 
 `Open source` · `Free source build` · `BYOK`
