@@ -4836,6 +4836,22 @@ Perplexity-style open-source UI for TypeSafe Jev: search to evidence state to ty
 
 [Full Zearch guide](zearch.md) · [Source](https://github.com/zearchcomputer/zearch)
 
+### Zero Dash by Frainer Encarnación (an analytics dashboard with an empty canvas that builds a view for each question, with Jev choosing and composing the layout through json-render)
+
+`Open source` · `Free` · `BYOK`
+
+An ERP-style analytics app (Spanish-first, English starter questions work) whose canvas starts empty. You ask by typing, suggestion chips or browser voice input, and the app builds a view: a prepared or planner-written read-only query plan runs only against allowlisted fields on the server, passes fidelity and catalog checks, and renders from an approved React component registry via json-render. Results can be exported as PNG or PDF, and a Developer Mode shows the pipeline. When a question can't be answered faithfully, it shows an explicit unavailable state.
+
+**Jev's role:** Decides whether a request reuses, composes or can't be answered (capability gap), and composes layouts from bounded component candidates through json-render's experimental composer; it does not produce the numbers.
+
+**Platform:** Hosted demo (Next.js); source runs locally or on your own Vercel project.
+
+**Product:** [zerodash.fraineralex.dev](https://zerodash.fraineralex.dev)
+
+**Pricing / access:** Free hosted demo, no account. Self-hosting is free under MIT; live Jev composition needs your own Vercel AI Gateway key (`AI_GATEWAY_API_KEY`), and without one the app uses its deterministic fallback. Checked 2026-12-09. Source inspected; live app not run on the review host.
+
+[Full Zero Dash by Frainer Encarnación (an analytics dashboard with an empty canvas that builds a view for each question, with Jev choosing and composing the layout through json-render) guide](zero-dash.md) · [Source](https://github.com/fraineralex/zero-dashboard)
+
 ### Zéro Ping (local inbox for lead developers ranked with Jev)
 
 `Open source` · `Free source build`
