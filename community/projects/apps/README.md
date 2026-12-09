@@ -8144,6 +8144,22 @@ Manifest V3 extension for Chrome and Brave: on click it collects the loaded page
 
 [Full Linis (Chromium extension that captures loaded page evidence, asks Jev which blocks are useful for your goal, and exports the originals) guide](linis.md) · [Source](https://github.com/TheFindingPath/linis)
 
+### LinkedIn Clean Feed by lautigrz (an Edge and Chrome extension that uses Jev to collapse LinkedIn feed noise and keep job opportunities)
+
+`Source available` · `Free source build` · `BYOK`
+
+A Spanish-language Manifest V3 extension that cleans the LinkedIn feed as you scroll. Each visible post is classified by Jev into 11 categories with signals such as active hiring, recruiter posts, remote or hybrid work, skills and engagement bait; noise collapses into a slim dark bar you can expand, re-hide or send to LinkedIn as "Not interested", while job offers and useful posts stay visible with a label. Strict, professional and other filter modes decide what is shown, and a usage tab tracks Jev tokens, estimated cost, latency and cache savings.
+
+**Jev's role:** Classifier: each visible post goes to Jev with typed questions (11 categories, active hiring, recruiter, work mode, skills, engagement bait, professional value); the filter modes, collapse bar and caches are code.
+
+**Platform:** Microsoft Edge or Google Chrome (Manifest V3, loaded unpacked) on linkedin.com, plus a local Node backend.
+
+**Product:** [github.com/lautigrz/clean-feed-linkedin](https://github.com/lautigrz/clean-feed-linkedin)
+
+**Pricing / access:** Free source build (no licence file); Jev calls are billed to your own TypeSafe account, and the popup shows tokens, estimated USD and cache savings. Checked 2026-12-10. Source inspected; live app not run on the review host.
+
+[Full LinkedIn Clean Feed by lautigrz (an Edge and Chrome extension that uses Jev to collapse LinkedIn feed noise and keep job opportunities) guide](linkedin-clean-feed.md) · [Source](https://github.com/lautigrz/clean-feed-linkedin)
+
 ### LinkedIn Slop Filter
 
 `Open source` · `Free source build` · `BYOK`
