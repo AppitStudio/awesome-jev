@@ -1100,6 +1100,22 @@ Multi-user, invite-only Gmail assistant. Cheap rules screen each thread first, t
 
 [Full Gmail Agent by programmer-vk (invite-only inbox assistant: Jev sorts threads into Respond Now, Today or Do Not Respond; drafts are never sent) guide](vk-gmail-agent.md) · [Source](https://github.com/programmer-vk/email-agent)
 
+### gmail-decision-filter by Jason He (a Google Apps Script Gmail filter where a decision model such as Jev routes cold pitches, promos, applicants and newsletters)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Gmail filter you paste into Google Apps Script. It sends each new email with header signals (OAuth GCP project IDs of AI and CRM senders, SMTP sequencers, fake `Re:` subjects, plain-text API sends) to a decision model and routes it to your labels: cold pitches, promos and updates, and job applicants are archived, while newsletters stay in the inbox. New installs start with a 24-hour dry run, removing a label allowlists the sender, and verified AI-connector sends get an `AI-Written` badge. Providers are hot-swappable with an optional fallback.
+
+**Jev's role:** Optional provider: answers the typed routing questions about each email and its header signals; labels, archiving, dry run and learning rules are code. Cloudflare Clef, OpenAI, Anthropic, Gemini or any OpenAI-compatible endpoint can be used instead.
+
+**Platform:** Google Apps Script web app in your own Google account (runs every minute on a trigger).
+
+**Product:** [github.com/jasonjche/gmail-decision-filter](https://github.com/jasonjche/gmail-decision-filter)
+
+**Pricing / access:** Free source build; you supply a provider key (Jev via a Vercel AI Gateway key) or use the optional free-tier Cloudflare Clef Worker proxy. Checked 2026-12-09. Source inspected; live app not run on the review host.
+
+[Full gmail-decision-filter by Jason He (a Google Apps Script Gmail filter where a decision model such as Jev routes cold pitches, promos, applicants and newsletters) guide](gmail-decision-filter.md) · [Source](https://github.com/jasonjche/gmail-decision-filter)
+
 ### Goatside
 
 `Open source` · `Free source build` · `BYOK`
