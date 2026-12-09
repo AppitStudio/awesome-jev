@@ -7402,6 +7402,22 @@ Chrome extension that lets TypeSafe Jev choose AI / SI / alternating / custom we
 
 [Full AI, SI, or Whatever guide](ai-si-or-whatever.md) · [Source](https://github.com/SjJ1017/ai-si-or-whatever)
 
+### AI-SLOP by Weizhi Wang (a Chrome extension that stamps AI slop, clickbait covers and shill posts on Xiaohongshu and X, with TypeSafe Jev as an optional decision provider)
+
+`Open source` · `Free` · `BYOK`
+
+A Manifest V3 Chrome extension for Xiaohongshu (RedNote) and X. As you scroll feeds and comment sections it scores each card's cover image and copy and slams a transparent `SLOP` stamp (or a red X or badge) on AI slop, clickbait covers, soft ads, shill replies and engagement-bait templates, with one-click peek, a live page "SLOP concentration" meter, optional stamp sound and a privacy blur for screen recordings. Xiaohongshu cards in the 30–70% gray zone are rechecked against their full note body under strict rate limits.
+
+**Jev's role:** Optional provider: scores feed cards, cover images and replies for AI slop, clickbait and shilling; the threshold, stamp overlay, meter and rate limits are code. Google `gemini-decision-1` is the default provider.
+
+**Platform:** Chrome (Manifest V3) extension, loaded unpacked from the GitHub release or a clone; works on xiaohongshu.com and x.com.
+
+**Product:** [github.com/Popcornnnnnnnn/ai-slop](https://github.com/Popcornnnnnnnn/ai-slop)
+
+**Pricing / access:** Free under MIT; you bring a Google AI Studio key (default) or a TypeSafe key for Jev (`jev-latest`), and pay that provider's usage. Checked 2026-12-09. Source inspected; live app not run on the review host.
+
+[Full AI-SLOP by Weizhi Wang (a Chrome extension that stamps AI slop, clickbait covers and shill posts on Xiaohongshu and X, with TypeSafe Jev as an optional decision provider) guide](ai-slop-stamp.md) · [Source](https://github.com/Popcornnnnnnnn/ai-slop)
+
 ### Anti Slop for X (Chrome extension that folds AI-bait and bot replies on X, scored by Jev)
 
 `Open source` · `Free source build` · `BYOK`
