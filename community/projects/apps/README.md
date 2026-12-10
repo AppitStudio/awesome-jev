@@ -3640,6 +3640,22 @@ Hosted growth teammate that investigates product, search, content, and ad signal
 
 [Full Refix guide](refix.md) · [Source](https://www.refix.ai) · [Product homepage](https://www.refix.ai)
 
+### Relay by Kevin Liu (a Slack-like playground for computer-use agents where Jev can pick each action from a menu of the page's real controls)
+
+`Open source` · `Free` · `BYOK`
+
+A mock Slack-like workspace for testing computer-use agents on real interactions in isolated workspaces, with live browser replay, graders and an audit trail of every request. Generative models act on pixels, accessibility text, page JSON or an actor API; the Jev mode instead builds a menu from the visible, enabled controls (clicks, fills from literal task quotes, keys, scroll, wait, finish) and lets Jev choose one. Results, full costs and replays from the maintainer's 306 model trials are published on the site.
+
+**Jev's role:** Optional action policy: with your TypeSafe key, each step sends the task, the page's visible text and a deterministic menu of enabled controls to Jev as one Choice question; Relay executes only the offered action it picks and shows the returned probabilities.
+
+**Platform:** Hosted web app (relay.kevinliu.studio) or local Node 24 + Playwright build; Docker Compose included.
+
+**Product:** [relay.kevinliu.studio](https://relay.kevinliu.studio)
+
+**Pricing / access:** Hosted demo is free with no account: free runs use operator-paid cheap generative routes ($0.05 per run, three attempts per network per UTC day, $5/day shared cap). Jev runs require your own TypeSafe key and are billed to your account. Checked 2026-12-10. Source inspected; live app not run on the review host.
+
+[Full Relay by Kevin Liu (a Slack-like playground for computer-use agents where Jev can pick each action from a menu of the page's real controls) guide](relay-computer-use-playground.md) · [Source](https://github.com/Kevin-Liu-01/Relay)
+
 ### Releval (self-hosted search relevance evaluation with AI judges that grade results with Jev)
 
 `Closed source` · `Freemium` · `Commercial` · `BYOK`
