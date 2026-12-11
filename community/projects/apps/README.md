@@ -1176,6 +1176,22 @@ Before you approve a Kite Passport spending session with your passkey, Going Rat
 
 [Full Going Rate by ahmardchain (a going-rate card for agent spending sessions; Jev decision steps classify the task and settle the payment) guide](going-rate.md) · [Source](https://github.com/ahmardchain/going-rate)
 
+### GTM voices tracker by Adam Schoenfeld (563 go-to-market people moving from LinkedIn to X, tagged by Jev)
+
+`Closed source` · `Free`
+
+A live, filterable list of go-to-market voices sorted into Ramping on X, Steady mix and LinkedIn focused, with a composite X score, X and LinkedIn metrics and export. Jev reads each person's bio and recent posts and picks the tags (Mktg, Sales, RevOps, GTM Eng, GTM Tech, AI x GTM); Apify pulls the posts.
+
+**Jev's role:** Tags each listed person from their bio and recent posts into six GTM role tags used by the filters (per the page and the author).
+
+**Platform:** Any modern browser.
+
+**Product:** [adamgtm.com/gtm-twitter](https://adamgtm.com/gtm-twitter)
+
+**Pricing / access:** Public page, no account needed; filter and export are free. Checked 2026-12-12. Source inspected; live app not run on the review host.
+
+[Full GTM voices tracker by Adam Schoenfeld (563 go-to-market people moving from LinkedIn to X, tagged by Jev) guide](gtm-voices-tracker.md) · [Source](https://adamgtm.com/gtm-twitter)
+
 ### Hacker News Judge by Rishi Raj Jain (a Hacker News reader where Jev reads the most-discussed threads comment by comment and code turns that into one verdict)
 
 `Source available` · `Free`
