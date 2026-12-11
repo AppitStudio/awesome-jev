@@ -1914,6 +1914,22 @@ Run local evidence-linked research from a prompt. Jev selects methods, questions
 
 [Full Jev Radar guide](jev-radar.md) · [Source](https://github.com/Eliovp-BV/Jev-Radar)
 
+### Jev Sayfa Kurucu by Hakan (a Turkish landing-page builder where Jev picks a ready-made open-source component for each section to fit your content)
+
+`Source available` · `Free source build` · `BYOK`
+
+You fill in a Turkish form with your site's content (brand, hero, features, steps, numbers, chart, pricing, FAQ, call to action, footer). Code measures the content (item counts, text lengths, images, whether chart labels are a time series), drops components that would break, and Jev picks one of 35 hand-picked HyperUI, Meraki UI and Charts.css candidates per section. The chosen components are filled with your text and the home page downloads as a single HTML file. Jev never writes text. Only the home page is built for now.
+
+**Jev's role:** For each section (menu, hero, features, chart, pricing, FAQ, call to action, footer) Jev answers a choice among the hand-picked candidates that survived the code's hard rules; low-confidence or invalid answers fall back to rules, and Gemini answers the same fixed-choice questions if Jev is unavailable.
+
+**Platform:** Self-hosted web app (Node.js 20+, Vercel-style API routes); the README's hosted demo returned 404 on the review date.
+
+**Product:** [github.com/HakanKoco/jev-sayfa-kurucu](https://github.com/HakanKoco/jev-sayfa-kurucu)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Jev Sayfa Kurucu by Hakan (a Turkish landing-page builder where Jev picks a ready-made open-source component for each section to fit your content) guide](jev-sayfa-kurucu.md) · [Source](https://github.com/HakanKoco/jev-sayfa-kurucu)
+
 ### Jev Search
 
 `Open source` · `Pricing unverified` · `BYOK`
