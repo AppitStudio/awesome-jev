@@ -9120,6 +9120,22 @@ Local Gmail triage CLI (uv): TypeSafe Jev classifies threads (category/priority)
 
 [Full Gmail Classifier guide](gmail-classifier.md) · [Source](https://github.com/leomfu/gmail-classifier)
 
+### Gmail Email Classifier Agent by Chain Ring Labs (a self-hosted service that labels unread Gmail with Jev: one yes/no question per label, multi-label, with tunable thresholds)
+
+`Open source` · `Free source build` · `BYOK`
+
+A long-running agent that polls a Gmail inbox for unread mail and labels it. Labels and their descriptions live in a JSON file; each email goes to Jev once with one yes/no question per label and one best-fit choice. Every label at or above the label threshold (0.7 by default) is applied, otherwise the best choice if it clears the fallback confidence, otherwise nothing (optionally a review label). Includes a dry-run mode, state persistence so mail isn't reprocessed, a one-call setup check and Docker files.
+
+**Jev's role:** Answers one Noul per configured label plus one Choice across all labels (and `None`) for each unread email; code applies thresholds, validates labels against your config and writes them to Gmail.
+
+**Platform:** Self-hosted Python service (uv or Docker) that polls one Gmail inbox through the Gmail API.
+
+**Product:** [github.com/chainringlabs/gmailclassifier](https://github.com/chainringlabs/gmailclassifier)
+
+**Pricing / access:** Free source build under MIT; you need your own OpenRouter key (Jev `typesafe/jev-1.13`), roughly $0.00007 per email by the author's estimate. Checked 2026-12-11. Source inspected; live app not run on the review host.
+
+[Full Gmail Email Classifier Agent by Chain Ring Labs (a self-hosted service that labels unread Gmail with Jev: one yes/no question per label, multi-label, with tunable thresholds) guide](gmailclassifier-chainringlabs.md) · [Source](https://github.com/chainringlabs/gmailclassifier)
+
 ### ifseen by Krish Joshi (plain-English triggers for your screen, camera and mic, judged by decision models such as Jev)
 
 `Open source` · `Free source build` · `BYOK`
