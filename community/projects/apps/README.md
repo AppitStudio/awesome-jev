@@ -4636,6 +4636,22 @@ Web app that takes the last 14 days of videos from your YouTube subscriptions an
 
 [Full uCable (your YouTube subscriptions as an early-2000s satellite TV guide, with Jev tagging every video) guide](ucable.md) · [Source](https://github.com/hiitsmax/ucable)
 
+### UGC Hooks by Composio (gallery of 1,000+ short-form video openings across 50 brands, picked by Jev)
+
+`Closed source` · `Free`
+
+A free gallery of the openings (hooks) of user-generated-content videos that did well for brands such as ChatGPT, Claude, Cursor, Lovable and Replit, 1,000+ hooks across 50 brands. The page says Jev picked the hooks; a copyable agent prompt then plans your own video with Composio Instant.
+
+**Jev's role:** Selected the 1,000+ hooks shown in the gallery (vendor-stated); how candidates were scored was not published.
+
+**Platform:** Any modern browser (ugchooks.ai redirects to composio.dev/ugc-hooks).
+
+**Product:** [composio.dev/ugc-hooks](https://composio.dev/ugc-hooks)
+
+**Pricing / access:** Browsing the gallery is free with no account. The "Find hooks for my brand" prompt sets up Composio Instant, Composio's own product, which needs an account and may be paid. Checked 2026-12-12. Source inspected; live app not run on the review host.
+
+[Full UGC Hooks by Composio (gallery of 1,000+ short-form video openings across 50 brands, picked by Jev) guide](composio-ugc-hooks.md) · [Source](https://composio.dev/ugc-hooks)
+
 ### Uncle Gerd's Graveyard of Dead Side Projects by Jens Martsch (pixel-art graveyard of your stale GitHub repos where Jev judges revival odds)
 
 `Source available` · `Free` · `BYOK`
