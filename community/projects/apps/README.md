@@ -8352,6 +8352,22 @@ Grade readable page sections for clarity, writing, and on-page SEO with TypeSafe
 
 [Full PageGrade guide](pagegrade.md) · [Source](https://github.com/kitze/pagegrade)
 
+### Peekray (free scam-link checker that asks Jev five questions about links no threat list knows)
+
+`Closed source` · `Free`
+
+A free Chrome extension and website that check where a link really goes before you open it: Peekray unwraps short links and redirects, looks the destination up in OpenPhish, PhishTank and URLhaus, and for links no list knows asks Jev five questions in one call (phishing?, does the link text name a different place?, spammy?, overall Safe/Suspicious/Scam, would reading the page change the answer?). Its own rules sit on top and can only make the verdict more careful. Formerly LinkGuard.
+
+**Jev's role:** Judges links that none of the three public threat lists know: four scores and one choice, which Peekray's rules turn into Safe, Check first, Suspicious or Scam (vendor-documented).
+
+**Platform:** Chrome extension; web checker at peekray.com (works on phones).
+
+**Product:** [peekray.com](https://peekray.com)
+
+**Pricing / access:** Free Chrome extension ([Chrome Web Store](https://chromewebstore.google.com/detail/peekray/bmiolholodlhbdfecjihpkencpccknjp)) and free paste-a-link checker on [peekray.com](https://peekray.com); no account needed. Checked 2026-12-12. Source inspected; live app not run on the review host.
+
+[Full Peekray (free scam-link checker that asks Jev five questions about links no threat list knows) guide](peekray.md) · [Source](https://peekray.com)
+
 ### Please.exe
 
 `Open source` · `Free`
