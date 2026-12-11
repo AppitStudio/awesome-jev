@@ -6,12 +6,12 @@ Add semantic field selection and source-backed extraction to Playwright tests, b
 
 | At a glance | Details |
 | --- | --- |
-| Source | [Source](https://github.com/tontoko/jev-browser) |
-| Maintainer | [tontoko](https://github.com/tontoko). Independently curated; no upstream affiliation or sponsorship is asserted. |
-| Format | TypeScript SDK, persistent CLI, and MCP server sharing one core. |
-| Requirements | Git, Node.js 22.15+, npm, and Playwright Chromium for this guide. `JEV_API_KEY` or `TYPESAFE_API_KEY` is needed only for live semantic operations. |
-| Reviewed package | `@tontoko/jev-browser` 0.5.0; Playwright 1.63.0; TypeSafe JavaScript SDK 0.6.0. |
-| License | [Apache-2.0](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/LICENSE). Hosted inference is separate. |
+| Source | [Source](https://github.com/polku-learning/jev-browser) |
+| Maintainer | [polku-learning](https://github.com/polku-learning) (moved from [tontoko](https://github.com/tontoko); the package is still `@tontoko/jev-browser`, and old `tontoko/jev-browser` links redirect). Independently curated; no upstream affiliation or sponsorship is asserted. |
+| Format | TypeScript SDK, persistent CLI, and MCP server sharing one core; plus `./playwright`, `./workers` (Cloudflare Workers) and, new in 0.19.0, `./trace` (trace replay) subpaths. |
+| Requirements | Git, Node.js 22.15+, npm, and Playwright Chromium for this guide. `JEV_API_KEY` or `TYPESAFE_API_KEY` is needed only for live semantic operations against hosted Jev (the default). A compatible System One endpoint (`JEV_BASE_URL`) or an opt-in OpenAI-compatible provider can be configured instead. |
+| Reviewed package | `@tontoko/jev-browser` 0.19.0 (GitHub release tarball, not on the npm registry); `playwright-core` >=1.62 and `zod` 4 as peer dependencies; `@typesafe-ai/sdk` 0.7.0 as an optional dependency. |
+| License | [Apache-2.0](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/LICENSE). Hosted inference is separate. |
 
 ## When to use
 
@@ -28,7 +28,7 @@ Use ordinary locators when the target is already known. Native macOS and iOS app
 
 ## How it works
 
-The [decision adapter](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/src/decision.ts) sends observed DOM/ARIA candidates to Jev. Jev selects a candidate ID; Playwright performs the action. Caller-supplied `values` provide exact text, so a separate writing model is unnecessary. Extraction selects observed values and returns their source evidence.
+The [decision adapter](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/src/decision.ts) sends observed DOM/ARIA candidates to Jev. Jev selects a candidate ID; Playwright performs the action. Caller-supplied `values` provide exact text, so a separate writing model is unnecessary. Extraction selects observed values and returns their source evidence.
 
 | Responsibility | Owner |
 | --- | --- |
@@ -36,7 +36,7 @@ The [decision adapter](https://github.com/tontoko/jev-browser/blob/92a318b1f4215
 | Supply the email, enforce allowed operations, and execute the selected action | Your code and Playwright |
 | Establish that the intended record was saved exactly once | Your assertions or application API |
 
-Caller-provided `expect` assertions or an `until` predicate define success. Automatic `ui-readback` combines selected result evidence with local value comparisons and lists unobserved fields; it is weaker than a backend assertion. [Semantic assertions](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/docs/semantic-verification.md) are separately labeled model judgments and can return inconclusive. A model's completion opinion is insufficient by itself.
+Caller-provided `expect` assertions or an `until` predicate define success. Automatic `ui-readback` combines selected result evidence with local value comparisons and lists unobserved fields; it is weaker than a backend assertion. [Semantic assertions](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/docs/semantic-verification.md) are separately labeled model judgments and can return inconclusive. A model's completion opinion is insufficient by itself.
 
 ## Get started
 
@@ -45,17 +45,17 @@ Caller-provided `expect` assertions or an `until` predicate define success. Auto
 Run in a directory outside Awesome Jev. Installation downloads packages and Chromium but makes no inference requests. Check `node --version` first; this package needs at least **22.15**.
 
 ```sh
-git clone https://github.com/tontoko/jev-browser.git
+git clone https://github.com/polku-learning/jev-browser.git
 cd jev-browser
-git checkout 92a318b1f4215f064e9dd663172fb08534d2abdc
+git checkout v0.19.0
 npm ci --ignore-scripts
 npx playwright install chromium
 npm run check
 ```
 
-Expect a successful build and **270 passing tests**. They use local pages and injected decisions. Keep this shell in the `jev-browser` checkout for the following commands.
+Expect a successful build and **800 passing tests (one skipped)**. They use local pages and injected decisions. The full check took about five minutes on the review host. Keep this shell in the `jev-browser` checkout for the following commands.
 
-For an existing app, upstream also distributes compiled [GitHub release tarballs](https://github.com/tontoko/jev-browser/releases); follow the [pinned installation instructions](https://github.com/tontoko/jev-browser/tree/92a318b1f4215f064e9dd663172fb08534d2abdc#install). Registry publication and release tarball installation were not checked in this review.
+For an existing app, upstream distributes compiled [GitHub release tarballs](https://github.com/polku-learning/jev-browser/releases) rather than an npm registry package: `npm install --save-dev https://github.com/polku-learning/jev-browser/releases/download/v0.19.0/tontoko-jev-browser-0.19.0.tgz`, then `npx jev-browser install chromium`. See the [pinned installation instructions](https://github.com/polku-learning/jev-browser/tree/7fedad1a9d901d91606639120be7220cb2d89319#install). Tarball installation was not checked in this review.
 
 ### 2. Fill a local form without a key
 
@@ -128,7 +128,7 @@ chmod 600 .env
 
 Set `JEV_API_KEY` inside that file using a local editor. Do not put the value in chat, source code, shell command arguments, or an MCP configuration committed to Git. `TYPESAFE_API_KEY` is also supported; `JEV_API_KEY` takes precedence when both are present. The SDK does not automatically load `.env`; the next command explicitly asks Node to load it.
 
-The walkthrough pins `jev-1.13.0`, listed by the [current model documentation](https://docs.typesafe.ai/models) when checked on 2026-09-19. Recheck model availability before changing it. Other upstream examples use their configured SDK default unless `JEV_MODEL` is set.
+The walkthrough pins `jev-1.13.0`, listed by the [model documentation](https://docs.typesafe.ai/models) when this guide was first written (2026-09-19); public projects reviewed on 2026-12-11 report `jev-latest` resolving to `jev-1.14.0`. Check the model documentation and change the pin deliberately. Other upstream examples use their configured SDK default unless `JEV_MODEL` is set.
 
 ### 4. Optionally try one live decision
 
@@ -144,13 +144,13 @@ On success, expect `"mode": "live"`, `"status": "executed"`, and `"providerAttem
 
 ### Test an app with Playwright
 
-Start with the [upstream Playwright example](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/examples/playwright.spec.ts). It fills a synthetic email field, clicks Save, and checks the heading and extraction evidence. Its semantic operations require live credentials.
+Start with the [upstream Playwright example](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/examples/playwright.spec.ts). It fills a synthetic email field, clicks Save, and checks the heading and extraction evidence. Its semantic operations require live credentials.
 
 For your own test, keep authentication, fixtures, and cleanup in Playwright. Pass its `page` to `new JevBrowser({ page })`, use Jev only for the ambiguous selection, then assert the exact result. For a create/update test, query a test-only application endpoint and compare the saved record and count; a success toast alone does not establish persistence. Closing a borrowed `JevBrowser` leaves Playwright responsible for its page.
 
 ### Fill a multi-step form
 
-The [goal example](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/examples/goal.mjs) runs a synthetic contact server and independently checks that exactly one expected record was saved. Follow the [goal runtime guide](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/docs/goal-runtime.md) when adapting it.
+The [goal example](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/examples/goal.mjs) runs a synthetic contact server and independently checks that exactly one expected record was saved. Follow the [goal runtime guide](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/docs/goal-runtime.md) when adapting it.
 
 Supply the values as named data, narrow the task, and configure `maxSteps`, `maxDecisions`, and `decisionRetries: 0`. Add a deterministic `until` or `expect` condition. These larger workflows are a separate opt-in from the one-call walkthrough; do not assume `npm run example:goal` has the same one-request budget. Count actual provider attempts when setting a cost limit.
 
@@ -182,7 +182,7 @@ Expect **7 passing tests**, including two-row isolation, source links, nested ob
 
 ### Connect the CLI or MCP server
 
-The [CLI and MCP instructions](https://github.com/tontoko/jev-browser/tree/92a318b1f4215f064e9dd663172fb08534d2abdc#cli-persistent-browser-independent-commands) cover named sessions and client configuration. Native commands such as snapshot, selector-based fill, and assertions need no Jev key. Natural-language `act`, semantic assertions, and extraction can call TypeSafe. Start a dedicated test session, close it when finished, and scope permitted commands in code. Using an MCP client does not remove these distinctions or establish a request budget.
+The [CLI and MCP instructions](https://github.com/polku-learning/jev-browser/tree/7fedad1a9d901d91606639120be7220cb2d89319#cli-persistent-browser-independent-commands) cover named sessions and client configuration. At the reviewed release, the CLI and MCP also gate optional capabilities (`--caps`) and deny file uploads unless `--file-root` is given. Native commands such as snapshot, selector-based fill, and assertions need no Jev key. Natural-language `act`, semantic assertions, and extraction can call TypeSafe. Start a dedicated test session, close it when finished, and scope permitted commands in code. Using an MCP client does not remove these distinctions or establish a request budget.
 
 ## Customize and troubleshoot
 
@@ -199,14 +199,14 @@ The [CLI and MCP instructions](https://github.com/tontoko/jev-browser/tree/92a31
 
 ## Limits and data handling
 
-The [security guide](https://github.com/tontoko/jev-browser/blob/92a318b1f4215f064e9dd663172fb08534d2abdc/SECURITY.md) documents `allowAction` and `allowCommand` hooks. They are application controls, not a network sandbox. The walkthrough's allowlist permits only one field fill. AI observation uses DOM/ARIA; arbitrary canvas interpretation needs another component. Browser events can still race with target checks.
+The [security guide](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/SECURITY.md) documents `allowAction` and `allowCommand` hooks. They are application controls, not a network sandbox. The walkthrough's allowlist permits only one field fill. AI observation uses DOM/ARIA; arbitrary canvas interpretation needs another component. Browser events can still race with target checks.
 
-Instructions, page text, URLs, labels, history, and expected semantic meanings can reach TypeSafe. Explicit `values` are withheld from decision payloads, but page echoes and quoted instructions can reveal them. Retain traces privately. Mutation failures are not automatically replayed; read-only decisions in a goal can retry, so a step limit is not a billing cap. Confidence thresholds require task-specific evaluation.
+Instructions, page text, URLs, labels, history, and expected semantic meanings can reach TypeSafe (or the endpoint you configure). Opt-in screen commands send screenshots to an image-capable endpoint you configure. Explicit `values` are withheld from decision payloads, but page echoes and quoted instructions can reveal them. Retain traces privately. Mutation failures are not automatically replayed; read-only decisions in a goal can retry, so a step limit is not a billing cap. Confidence thresholds require task-specific evaluation.
 
 ## Review and maintenance
 
-AI-assisted review on **2026-09-19**, pinned to [92a318b](https://github.com/tontoko/jev-browser/tree/92a318b1f4215f064e9dd663172fb08534d2abdc), covered the license, package scripts, provider adapter, completion logic, policy boundaries, and tests. In a separate checkout with provider credentials absent, dependency installation, Chromium installation, and `npm run check` passed: **270 tests, zero skipped**. These used real Chromium with local fixtures and injected/fake decisions.
+AI-assisted re-review on **2026-12-11** (Europe/Sofia), pinned to release [v0.19.0](https://github.com/polku-learning/jev-browser/tree/7fedad1a9d901d91606639120be7220cb2d89319) after the repository moved from `tontoko` to `polku-learning`. It covered the license (still Apache-2.0), package manifest, the [decision adapter](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/src/decision.ts) (hosted Jev remains the default; `JEV_API_KEY`/`TYPESAFE_API_KEY` go only to `https://api.typesafe.ai`), the security guide, and the [0.19.0 release notes](https://github.com/polku-learning/jev-browser/blob/7fedad1a9d901d91606639120be7220cb2d89319/docs/releases/0.19.0.md). With provider credentials absent, `npm ci --ignore-scripts`, Chromium installation and `npm run check` passed: **801 tests, 800 passed, 1 skipped**. These use real Chromium with local fixtures and injected or fake decisions.
 
-For this expanded guide, the exact `catalog-form.mjs` synthetic walkthrough passed on a supported Node runtime, including its independent value assertion; `node --test test/structured.test.mjs` passed all **7 tests** again. The current TypeSafe JavaScript SDK, model, and source-value extraction documentation were checked. Live inference, Firefox/WebKit, published artifacts, and workload quality were not tested. The walkthrough is original catalog teaching code using the upstream public API; its fixture responses are authored, not recorded Jev output.
+The unchanged `catalog-form.mjs` synthetic walkthrough passed against 0.19.0 (`"status": "executed"`, `"providerAttempts": 0`, exact value asserted), and `node --test test/structured.test.mjs` passed all **7 tests**. Live inference, Firefox/WebKit, the release tarball, the Workers entry point and workload quality were not tested. The walkthrough is original catalog teaching code using the upstream public API; its fixture responses are authored, not recorded Jev output. First reviewed 2026-09-19 at 0.5.0 (`92a318b`).
 
 Related: [computer-use guide](../../../docs/computer-use.md) · [offline decision cycle](../../../examples/computer-use/README.md) · [Jev Ultrafast](jev-ultrafast.md).
