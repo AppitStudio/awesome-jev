@@ -7432,6 +7432,22 @@ A Manifest V3 Chrome extension for the Facebook news feed. It reads each post's 
 
 [Full Adnihilator (a Chrome extension that hides Facebook feed ads, including unlabelled ones, by having Jev judge each post) guide](adnihilator.md) · [Source](https://github.com/alohatracker/adnihilator)
 
+### AI Reply Detector for X by Amicatek (Chrome extension that badges likely AI-written posts and replies using Jev probabilities)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Chrome extension that puts a small `AI 86%` / `AI bait 74%` / `unsure` pill on X posts and replies that look machine-generated. A free local pre-filter runs first; only posts that pass go to an OpenRouter decision model (Jev 1.14 by default) with your own key, and the probabilities drive a threshold you set. No server of its own, opt-in privacy checkbox, muted accounts, a per-minute call cap and a spend counter.
+
+**Jev's role:** Default classifier (`typesafe/jev-1.14` on OpenRouter): answers typed questions such as "was this written by a model?" and "human, generated or engagement bait?" with probabilities, which drive the badge thresholds.
+
+**Platform:** Chrome 116+ (load unpacked from a local build); works on x.com.
+
+**Product:** [github.com/amicatek/ai-reply-detector](https://github.com/amicatek/ai-reply-detector)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full AI Reply Detector for X by Amicatek (Chrome extension that badges likely AI-written posts and replies using Jev probabilities) guide](ai-reply-detector-x.md) · [Source](https://github.com/amicatek/ai-reply-detector)
+
 ### AI, SI, or Whatever
 
 `Open source` · `Free source build` · `BYOK`
