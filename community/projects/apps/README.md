@@ -3172,6 +3172,22 @@ Local node-graph studio for image, video, audio, text, 3D and world generation w
 
 [Full Nebula Nodes (local AI creation canvas with Jev Decide, Pick Best and Box nodes that gate or choose between generated images, video and text) guide](nebula-nodes.md) · [Source](https://github.com/JustinPerea/nebula-nodes)
 
+### Nee nee, kiite yo! Unazuki-san by manji6 (LINE-style chat where Jev decides how a listener nods along)
+
+`Source available` · `Free`
+
+A Japanese joke prototype styled like a LINE chat: you talk to a listener character, Unazuki-san, who only replies with back-channel phrases ("I see", "really?"). Jev decides the kind and strength of the reply, rule checks in code gate the answer, and the reply comes from the character's phrase dictionary. A "How it works" page explains the flow, the gatekeeper rules and the checks.
+
+**Jev's role:** Answers four typed questions per message (which kind of back-channel reply, whether you have finished talking, whether agreement is needed, and how strong) so the app can pick one listening reply from a fixed phrase list; Jev never writes text.
+
+**Platform:** Web (Cloudflare Workers); hosted prototype or self-host. Japanese UI.
+
+**Product:** [unazuki-san.amanohashi.date/](https://unazuki-san.amanohashi.date/)
+
+**Pricing / access:** The hosted prototype loaded without sign-in on 2026-12-12; no pricing is shown. Self-hosting on Cloudflare Workers needs your own TypeSafe key. Source inspected; live app not run on the review host.
+
+[Full Nee nee, kiite yo! Unazuki-san by manji6 (LINE-style chat where Jev decides how a listener nods along) guide](unazuki-san.md) · [Source](https://github.com/manji6/unazuki-san)
+
 ### Neon Chase
 
 `Open source` · `Free source build` · `BYOK`
