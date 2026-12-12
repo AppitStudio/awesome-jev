@@ -6836,6 +6836,22 @@ Personal-maintained Android assistant based on jev-chat/jev-chat-jarvis: visible
 
 [Full bianzhu-android (personal Android assistant fork with TypeSafe Jev as a judge provider) guide](bianzhu-android.md) · [Source](https://github.com/xlgbyyds/bianzhu-android)
 
+### Der Jev (Android scanner where Jev picks the answer to each multiple-choice question)
+
+`Open source` · `Free source build` · `BYOK`
+
+Android app that reads a photo of multiple-choice questions on the phone (Google ML Kit OCR), has a reader model on OpenRouter pull out each question and its options, and asks Jev 1.14 to choose an answer, showing Jev's probability for every option, a per-question retry and a "check before submitting" note. Only the scanned text is sent, never the image.
+
+**Jev's role:** Gets one choice question per extracted multiple-choice question and picks the answer, returning a probability for every option; a separate reader model turns the scanned text into questions first.
+
+**Platform:** Android (API 24+); arm64 testing-build APK v1.7.2 on GitHub Releases (pre-release, published 2026-12-12), or a development build from source. Does not run in Expo Go.
+
+**Product:** [github.com/boredom1234/der-jev](https://github.com/boredom1234/der-jev)
+
+**Pricing / access:** Free MIT source and free testing-build APKs on GitHub Releases (pre-release, sideload only; no Play Store listing). You need your own OpenRouter key: Jev 1.14 calls and any paid reader model are billed to it, and free reader models have OpenRouter request caps. Checked 2026-12-12. Source inspected; live app not run on the review host.
+
+[Full Der Jev (Android scanner where Jev picks the answer to each multiple-choice question) guide](der-jev.md) · [Source](https://github.com/boredom1234/der-jev)
+
 ### DotLauncher (Android home app in a waybar/walker style where Jev finds apps by meaning and sorts them into categories)
 
 `Open source` · `Free source build` · `BYOK`
