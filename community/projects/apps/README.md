@@ -4836,6 +4836,22 @@ A Cloudflare Worker and D1 app that takes a description of your stack, a lockfil
 
 [Full Vulnder by fullymiddleaged (CVE alerts for your stack ranked by real exploitation; Jev screens the input and judges how well matches fit) guide](vulnder.md) · [Source](https://github.com/fullymiddleaged/vulnder)
 
+### Wardrobe AI (local-first wardrobe where Jev evaluates potential purchases and ranks outfits from metadata)
+
+`Open source` · `Free source build` · `BYOK`
+
+A local-first wardrobe app: Gemini turns clothing photos into a fixed metadata taxonomy you review, and Jev then evaluates a potential purchase against what you already own (Compatibility, Use, Distinctiveness and Value scored independently, with the closest owned items) and ranks outfits, using metadata only, never the photos. Original images stay on your machine.
+
+**Jev's role:** Scores a potential purchase on Compatibility, Use, Distinctiveness and Value against the closest owned items, judges pairwise similarity and outfit compatibility, and ranks outfits, all from garment metadata only.
+
+**Platform:** Local web app (Vite + Node.js 22+) on your own machine.
+
+**Product:** [github.com/Allison0802/wardrobe-ai](https://github.com/Allison0802/wardrobe-ai)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Wardrobe AI (local-first wardrobe where Jev evaluates potential purchases and ranks outfits from metadata) guide](wardrobe-ai.md) · [Source](https://github.com/Allison0802/wardrobe-ai)
+
 ### Waterline by noah-thing (checks a link in a sealed browser before it goes on stream, with Jev confirming or clearing what the rules flag)
 
 `Open source` · `Free` · `BYOK`
