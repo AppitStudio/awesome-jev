@@ -528,6 +528,22 @@ Swarm of user-owned crawlers that watch X accounts, Telegram channels and new So
 
 [Try CrawlHive](https://crawlhive.xyz) · [Full CrawlHive guide](crawl-hive.md) · [Source](https://github.com/h100envy/crawl-hive)
 
+### Croma + TypeSafe AI by Croma Labs (open GovTech Hackathon 2026 template where Jev triages Colombian public records)
+
+`Open source` · `Free source build`
+
+An open template from the GovTech Hackathon 2026: Croma's API pulls official Colombian public records (court rulings, public contracts, government procedures, employment programmes), Jev answers short yes/no questions about each record with a probability, and a readable rules table decides what to do. Records Jev is unsure about go to a human-review queue, with a slider for how sure Jev must be and a link to the official document for every case. Spanish UI and docs.
+
+**Jev's role:** Answers yes/no questions about each official record (for example, did the Court protect a right?) with a probability; written rules turn the answers into an action, and anything Jev is unsure about goes to a person.
+
+**Platform:** Web (Next.js); hosted demo at typesafe.usecroma.com, or run locally with Node.js 22+ and pnpm. Spanish-language UI.
+
+**Product:** [typesafe.usecroma.com](https://typesafe.usecroma.com)
+
+**Pricing / access:** The hosted demo page loaded without sign-in on 2026-12-12. Self-hosting is a free source build that needs a Croma API key (Croma credits) and your own TypeSafe key for live questions. Source inspected; live app not run on the review host.
+
+[Full Croma + TypeSafe AI by Croma Labs (open GovTech Hackathon 2026 template where Jev triages Colombian public records) guide](croma-jev.md) · [Source](https://github.com/croma-labs/croma-jev)
+
 ### Crush Monitor
 
 `Open source` · `Free source build` · `BYOK`
