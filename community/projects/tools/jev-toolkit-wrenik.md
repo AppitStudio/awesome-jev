@@ -2,6 +2,8 @@
 
 [All projects](../README.md) · [Developer tools](README.md#developer-tools)
 
+**Archived upstream on 2026-12-12.** The repository is now read-only, and its README says it is no longer maintained and has known bugs. Each tool now lives in its own repository: [Jev-toolkit-usage](https://github.com/Wrenik/Jev-toolkit-usage) ([guide](jev-toolkit-usage.md)), [Jev-toolkit-FactCheck](https://github.com/Wrenik/Jev-toolkit-FactCheck) ([guide](jev-toolkit-factcheck.md)), [Compiler](https://github.com/Wrenik/Jev-toolkit-Compiler), [Monitor](https://github.com/Wrenik/Jev-toolkit-Monitor), [Scanner](https://github.com/Wrenik/Jev-toolkit-Scanner) and [Sources](https://github.com/Wrenik/Jev-toolkit-Sources). The description below is of the archived repository at the pinned commit.
+
 Small tools that put a judgement model next to a generative LLM. The working parts are `jev_core` (a judge interface with a Jev adapter, a fake judge, cache and decision log) and a `jev-router` mod for Claude Code that asks Jev about each prompt and either suggests (advise mode) or switches model and effort (auto mode); the context compiler is measurement only and the rest are designs, not built. The author calls it a learning project.
 
 | At a glance | Details |
@@ -42,7 +44,7 @@ Live commands may contact TypeSafe (or the configured provider) and incur charge
 
 ## Limits and data handling
 
-Everything passed as state goes to TypeSafe; the README notes where it is processed is not stated in TypeSafe's docs (checked 2026-10-30) and warns against sending secrets. Live calls are not covered by an automated test. Independent project; not affiliated with TypeSafe.
+The upstream repository was archived on 2026-12-12 (last commit [f4fdf5a7828c](https://github.com/Wrenik/jev-toolkit/tree/f4fdf5a7828cb876927c50d9d1afa49ec0e39dd3)); prefer the successor repositories for new use. Everything passed as state goes to TypeSafe; the README notes where it is processed is not stated in TypeSafe's docs (checked 2026-10-30) and warns against sending secrets. Live calls are not covered by an automated test. Independent project; not affiliated with TypeSafe.
 
 ## Review and maintenance
 
