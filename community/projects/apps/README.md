@@ -66,6 +66,22 @@ Ranked daily AI-news site and digest whose importance scoring can use Jev throug
 
 [Full AI;DR guide](aidr.md) · [Source](https://github.com/duyet/aidr)
 
+### Ailerix by tylerjharden (OpenAI-compatible model router where Jev classifies each request before a cost frontier picks the model)
+
+`Source available` · `Pricing unverified` · `Commercial`
+
+A hosted model router with one public model slug, `ailerix/auto`. Jev sorts each request into one of seven task families (intelligence, coding, agents, vision, factual, long context, professional), then a cost-per-task walk along an Artificial Analysis snapshot picks the model. It offers OpenAI-style chat, a route endpoint that returns the decision, a System One-compatible endpoint, an OAuth MCP server, a playground and a Cursor plugin. Developer preview.
+
+**Jev's role:** Classifier: Jev (`jev-latest`) answers typed task-family questions for each request; the router code then picks the cheapest model on the frontier for that family. Without a TypeSafe key, a local heuristic engine (`ailerix-local`) returns the same answer shapes.
+
+**Platform:** Web service and API (Next.js on Vercel, Neon Postgres); MCP server at `https://ailerix.com/api/mcp`; Hugging Face demo Space.
+
+**Product:** [ailerix.com](https://ailerix.com)
+
+**Pricing / access:** Anonymous callers get 25 routed requests per day (per the [docs](https://ailerix.com/docs)); routing, completions and credit purchases otherwise need a Clerk sign-in, and credits are prepaid through Stripe. No public price list was found (`/pricing` returned 404). The docs say completions stay mocked until provider credentials are added. Checked 2026-12-13. Source inspected; live app not run on the review host.
+
+[Full Ailerix by tylerjharden (OpenAI-compatible model router where Jev classifies each request before a cost frontier picks the model) guide](ailerix.md) · [Source](https://github.com/tylerjharden/ailerix)
+
 ### Allowance by Sele / Nuntio (personal agent with an allowance on a Fly.io Sprite: the model proposes, your rules decide, Jev checks it is what you asked for)
 
 `Open source` · `Free source build` · `BYOK`
