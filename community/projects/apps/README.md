@@ -7122,6 +7122,22 @@ Expo app with its own API: an older person records a request in their own langua
 
 [Full CareBridge by Anand Rajaram (older people ask for help by speaking in their own language; Jev sorts each request) guide](carebridge.md) · [Source](https://github.com/anandrajaram21/CareBridge)
 
+### Dishworthy (private food journal and dinner picker where Jev matches dish photos to menus, crops photos and reranks what to order)
+
+`Closed source` · `Paid` · `Commercial`
+
+An iPhone app for remembering the restaurant dishes your household liked and agreeing on what to order. Snap or import a dish photo and it matches the photo to a nearby restaurant's menu; a dinner picker reranks your saved dishes as people vote Yes, No or Meh. Android is in closed beta, and there is a desktop web companion and a Chrome extension for importing DoorDash and Uber Eats orders.
+
+**Jev's role:** Per the maker, Jev (`jev-1.13.0` and `jev-1.14.0`) gates photos (food present, problematic image), picks which candidate menu item a photo shows, proposes square food crops, reranks dinner-picker batches from your votes and modifiers, and triages feedback. Menu text extraction uses a separate OpenAI model.
+
+**Platform:** iPhone app ([App Store](https://apps.apple.com/us/app/dishworthy/id6816595289)); Android closed beta; desktop web companion and Chrome extension.
+
+**Product:** [dishworthy.app](https://dishworthy.app)
+
+**Pricing / access:** [Pricing](https://dishworthy.app/#pricing): 21-day free trial with no card, then $3.99/month or $39.99/year for up to two adults; saved dishes stay viewable after cancelling. iOS on the App Store; Android in closed beta. Checked 2026-12-14. Source inspected; live app not run on the review host.
+
+[Full Dishworthy (private food journal and dinner picker where Jev matches dish photos to menus, crops photos and reranks what to order) guide](dishworthy.md) · [Source](https://dishworthy.app)
+
 ### Jev Jarvis for iOS (custom keyboard that shows a chat message's intent, risk and ranked reply suggestions in any chat app)
 
 `Open source` · `Free source build` · `BYOK`
