@@ -34,6 +34,22 @@ Voice playground for generative UI: ask for something and Claude answers with a 
 
 [Full A2UI decision-model playground by Shahriar Bijoy (voice-driven generative UI where Claude builds each screen and Jev handles the follow-up edits) guide](a2ui-decision-playground.md) · [Source](https://github.com/ShahriarBijoy/A2ui)
 
+### Aftertone 余音 by Emanon4 (open-source music discovery site where Jev scores candidate songs to pick the next seven)
+
+`Open source` · `Free`
+
+Give it one song you like and Aftertone recalls candidates from a 145,000-track Deezer metadata index, pre-ranks 600 of them by metadata links, then has Jev score each one to return two sets of seven songs (one per artist). Feedback steers the next round, favourites stay in the browser, and you can open each pick in Spotify, Apple Music, NetEase and other services. Chinese and English UI; installable as a PWA.
+
+**Jev's role:** Scorer: Jev (`jev-latest` by default) scores each pre-ranked candidate against the seed song's metadata and your stated preferences. It does not analyse audio. Users can switch to an OpenAI, DeepSeek or Qwen OpenAI-compatible model.
+
+**Platform:** Web app (GitHub Pages front end, Cloudflare Worker + D1 + Durable Object back end); PWA.
+
+**Product:** [emanon4.github.io/aftertone/](https://emanon4.github.io/aftertone/)
+
+**Pricing / access:** The public site is free to use and runs on the maintainer's Jev key with daily round limits; you can paste your own Jev key or an OpenAI-compatible key instead. Self-hosting needs a TypeSafe key and a Cloudflare account. The README notes the Deezer API terms allow non-commercial use only. Checked 2026-12-14. Source inspected; live app not run on the review host.
+
+[Full Aftertone 余音 by Emanon4 (open-source music discovery site where Jev scores candidate songs to pick the next seven) guide](aftertone.md) · [Source](https://github.com/Emanon4/aftertone)
+
 ### Agent Warren by AmishKakka (a multi-agent stock research app where Jev decides which research agents and data calls each question needs before Gemini writes the note)
 
 `Source available` · `Free`
