@@ -7848,6 +7848,22 @@ Browser extension that uses TypeSafe Jev (via OpenRouter Decisions) to classify 
 
 [Full Focus guide](focus.md) · [Source](https://github.com/bramtechs/Focus)
 
+### Focus by rhithesh (Chrome extension that blurs clickbait, scams and off-goal posts on YouTube, X and LinkedIn using Jev)
+
+`Source available` · `Free`
+
+Write down what you're on YouTube, X or LinkedIn for, and Focus blurs clickbait, spam and posts that don't serve that goal; hover any item to see it anyway. One request judges every item in view, and a toolbar popup shows the week's tally. Works in Chrome and other Chromium browsers, with a Firefox temporary-add-on path from source.
+
+**Jev's role:** Judge: for each item Jev answers two 4-level `score` questions (engagement bait, off-goal) and one `noul` (spam or scam). The extension's own thresholds and a minimum-confidence gate decide what blurs.
+
+**Platform:** Chrome Web Store extension (Chrome, Brave, Edge, Arc); Firefox 140+ as a temporary add-on from source.
+
+**Product:** [ff.hithesh.online](https://ff.hithesh.online)
+
+**Pricing / access:** Free on the [Chrome Web Store](https://chromewebstore.google.com/detail/mfcjcbmgdedipgjenjcalfmmdnoejaik) with no key: requests go through the maker's free-tier proxy, which uses the project's own key and has per-IP and global daily caps (keyword rules stand in when a cap is hit). Optionally add your own OpenRouter or TypeSafe key so requests go direct. Checked 2026-12-14. Source inspected; live app not run on the review host.
+
+[Full Focus by rhithesh (Chrome extension that blurs clickbait, scams and off-goal posts on YouTube, X and LinkedIn using Jev) guide](focus-goal-feeds.md) · [Source](https://github.com/rhithesh/youtube-focus)
+
 ### GitMemoMark (Chrome extension that saves X posts and web pages to your GitHub repo as Markdown, with optional Jev folder sorting)
 
 `Open source` · `Free source build` · `BYOK`
