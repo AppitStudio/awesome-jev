@@ -4202,6 +4202,22 @@ One Docker container with a web admin UI that sorts any IMAP inbox (Gmail, Outlo
 
 [Full Sortroom by mhoenes (self-hosted IMAP mail sorter where a decision model such as Jev files new mail into your own folders) guide](sortroom.md) · [Source](https://github.com/mhoenes/sortroom)
 
+### Squad Six by ventsislavnikolov (picks fair 6-a-side office football teams: code builds even splits, Jev judges fairness, players vote)
+
+`Source available` · `Free source build` · `BYOK`
+
+A small web app for a weekly office game: pick the twelve who turned up and get three team proposals to vote on. Code tries all 462 ways to split twelve players and keeps about ten near-even ones; Jev scores each from one-sided to dead even, flags splits that look stacked and picks the best game; code ranks the answers. Every step is shown on the match page. The interface is in Bulgarian.
+
+**Jev's role:** Judges the fairness of candidate team splits and picks the best one; code does all counting and ranking.
+
+**Platform:** Self-hosted web app (deployed on Vercel by the author); Bulgarian interface.
+
+**Product:** [github.com/ventsislavnikolov/squadsix](https://github.com/ventsislavnikolov/squadsix)
+
+**Pricing / access:** No fee; self-host. Needs a Neon Postgres database, Vercel or another Node host, and your own OpenRouter key for Jev (billed by OpenRouter). Without the key the app falls back to arithmetic only and says so. The README links the author's own live deployment; it was not used for this review. Checked 2026-12-15. Source inspected; live app not run on the review host.
+
+[Full Squad Six by ventsislavnikolov (picks fair 6-a-side office football teams: code builds even splits, Jev judges fairness, players vote) guide](squad-six.md) · [Source](https://github.com/ventsislavnikolov/squadsix)
+
 ### Stack4That
 
 `Open source` · `Free source build` · `BYOK`
