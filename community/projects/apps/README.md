@@ -6942,6 +6942,22 @@ Non-invasive Android overlay: Accessibility reads on-screen chat; TypeSafe Jev (
 
 [Full Jev Chat Assistant guide](jev-chat-jarvis.md) · [Source](https://github.com/jev-chat/jev-chat-jarvis)
 
+### Jev Universal OCR (Android 11+ chat copilot that reads chats with on-device OCR and uses Jev to judge intent and rank replies)
+
+`Open source` · `Free source build` · `BYOK`
+
+An Android fork of jev-chat/jev-chat-jarvis that reads the visible chat with bundled offline ML Kit OCR (so it works where the accessibility tree is empty), shows the exact recognised conversation for one-tap correction, and suggests ranked replies in your tone per contact. It only appears on apps you allowlist, runs on manual trigger, and never sends a message for you.
+
+**Jev's role:** Judge: Jev (`typesafe/jev-1.13` on OpenRouter by default, `jev-latest` with TypeSafe direct) judges the conversation's intent and ranks candidate replies; a separate OpenAI-compatible model you configure writes the reply drafts.
+
+**Platform:** Android 11+ (arm64-v8a) APK; sideloaded, not on Google Play.
+
+**Product:** [github.com/qhp54457-lang/jev-universal-ocr](https://github.com/qhp54457-lang/jev-universal-ocr)
+
+**Pricing / access:** Free APK on [GitHub Releases](https://github.com/qhp54457-lang/jev-universal-ocr/releases) (v1.4.2, 2026-12-14) or build from MIT source. Bring your own judge key (OpenRouter by default, or TypeSafe direct, Vercel AI Gateway, OpenCode Zen, Bocha or a custom endpoint) and a reply-model key; provider charges apply. Checked 2026-12-14. Source inspected; live app not run on the review host.
+
+[Full Jev Universal OCR (Android 11+ chat copilot that reads chats with on-device OCR and uses Jev to judge intent and rank replies) guide](jev-universal-ocr.md) · [Source](https://github.com/qhp54457-lang/jev-universal-ocr)
+
 ### JevBystander
 
 `Open source` · `Free source build` · `BYOK`
