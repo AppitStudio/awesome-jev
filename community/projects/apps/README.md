@@ -8384,6 +8384,22 @@ Chrome extension that conservatively hides high-confidence ragebait, hostile thr
 
 [Full L Ragebait guide](l-ragebait.md) · [Source](https://github.com/davidherring123/l-ragebait)
 
+### Last Call by MustafaB3irat (Chrome extension that ranks open tabs to close, with optional Jev judgement)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Chrome extension that ranks your open tabs, gives a reason for each ("untouched for 4 days, about 680 MB"), merges duplicates, and closes or sleeps the ones you won't miss, with undo. Without a key everything runs offline on local signals; with a TypeSafe key, Jev adds a judgement on each tab from its title, cleaned address and usage stats.
+
+**Jev's role:** Optional judge: with a key, Jev answers three typed questions per tab (still needed?, category, cost of closing) that feed the Let go / Not sure / Keep buckets. Without a key, local signals (idle time, visits, memory) decide.
+
+**Platform:** Google Chrome 121+ (Manifest V3, loaded unpacked).
+
+**Product:** [github.com/MustafaB3irat/last-call](https://github.com/MustafaB3irat/last-call)
+
+**Pricing / access:** Free source build under MIT. Jev is optional and billed to your own TypeSafe key. Checked 2026-12-16. Source inspected; live app not run on the review host.
+
+[Full Last Call by MustafaB3irat (Chrome extension that ranks open tabs to close, with optional Jev judgement) guide](last-call.md) · [Source](https://github.com/MustafaB3irat/last-call)
+
 ### Linis (Chromium extension that captures loaded page evidence, asks Jev which blocks are useful for your goal, and exports the originals)
 
 `Open source` · `Free source build` · `BYOK`
