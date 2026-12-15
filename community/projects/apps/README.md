@@ -6692,6 +6692,22 @@ Menu bar app for hourly contractors that records which app, window and tab you a
 
 [Full Tally (automatic time, income and evidence tracking for hourly contract work) guide](tally-contract-time.md) · [Source](https://github.com/0Calories/tally)
 
+### Third Hand by shhivv (macOS chat assistant that operates apps, with Jev choosing the control when a step is ambiguous)
+
+`Open source` · `Free` · `BYOK`
+
+A macOS assistant you chat with: tag an app ("@Spotify play something chill") and Third Hand reads its accessibility controls, clicks and types, and checks the result, in the foreground or in the background. ChatGPT plans the steps, and Jev picks the right control when a label is ambiguous. It is built on the author's arc-cua driver, and the author describes it as a proof that Jev can be used for computer use.
+
+**Jev's role:** Grounding: ChatGPT plans the steps; when a step's label is ambiguous or doesn't match exactly, Jev picks the control from the candidates that fit. A TypeSafe key is required.
+
+**Platform:** macOS 14+ on Apple Silicon (signed, notarized release v0.1.3) or an Xcode 15+ source build.
+
+**Product:** [github.com/shhivv/third-hand](https://github.com/shhivv/third-hand)
+
+**Pricing / access:** Free MIT app. Requires a ChatGPT plan that allows third-party apps (sign in with ChatGPT) and your own TypeSafe key; both are billed by their providers. Checked 2026-12-16. Source inspected; live app not run on the review host.
+
+[Full Third Hand by shhivv (macOS chat assistant that operates apps, with Jev choosing the control when a step is ambiguous) guide](third-hand.md) · [Source](https://github.com/shhivv/third-hand)
+
 ### TipTour
 
 `Open source` · `Free source build` · `BYOK`
