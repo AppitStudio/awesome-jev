@@ -3095,6 +3095,7 @@ These projects study related typed-decision patterns using other models. They ar
 | [yoagent](yoagent.md) | Build Rust agents and add Jev typed decisions: advisory skill/tool hints, a fail-closed destructive-call gate, and a prompt-injection input guard. | Rust · crate `yoagent` (feature `decision`) (MIT) |
 | [zenai](zenai.md) | Call TypeSafe Jev from Zig with typed `Questions` and answers (`zenai.typesafe.Client`). | Zig · library (Apache-2.0) |
 | [ZeroAlloc.Jev](zeroalloc-jev.md) | Call TypeSafe Jev System One from .NET with a source-generated, Native AOT–friendly unofficial client. | .NET · library (MIT) |
+| [zig-jev by aoprisan (Zig 0.16 Jev client with questions as Zig structs; distinct from jakeknowlton's jev.zig)](aoprisan-zig-jev.md) | Unofficial Zig 0.16 client for TypeSafe's System One API, separate from the listed jakeknowlton jev.zig. You declare questions as a Zig struct (`jev.Yes`, `jev.Choice(enum)`, `jev.Score`); the request JSON is built at compile time and the answer is parsed back into the struct, with retries and a typed error set. | Zig package (`zig fetch`, v0.1.0) (MIT) |
 
 ## Search and retrieval
 
