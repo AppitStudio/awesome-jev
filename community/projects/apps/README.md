@@ -9536,6 +9536,22 @@ Annotate videos with Jev judgments about sentence-level rhetoric, then render ov
 
 [Full Jevmeter guide](jevmeter.md) · [Source](https://github.com/ChetasLua/jevmeter)
 
+### Kaseifu by routeflags (macOS file organizer CLI where Jev picks which existing folder a file belongs in)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Rust command-line tool for macOS that answers "where does this file belong?". It reads file metadata, Spotlight attributes and extracted text, finds folders that already exist, and asks Jev which one fits. It is a dry run by default, moves only with `--execute`, journals every move in SQLite with `undo`, and never deletes files.
+
+**Jev's role:** Classifier: Jev picks one of the folders that Spotlight already found and returns a confidence; below the threshold Kaseifu asks instead of moving. Discovery, moves, journal and undo are code.
+
+**Platform:** macOS command line (Rust with a Swift bridge; source build needs Xcode 26 or later), Homebrew tap or source build.
+
+**Product:** [github.com/routeflags/kaseifu](https://github.com/routeflags/kaseifu)
+
+**Pricing / access:** Free source build under MIT; Jev calls are billed to your own TypeSafe key. The README's `cargo install kaseifu` path was not found on crates.io at review time; use the Homebrew tap or a source build. Checked 2026-12-16. Source inspected; live app not run on the review host.
+
+[Full Kaseifu by routeflags (macOS file organizer CLI where Jev picks which existing folder a file belongs in) guide](kaseifu.md) · [Source](https://github.com/routeflags/kaseifu)
+
 ### keyed james bible
 
 `Open source` · `Free source build` · `BYOK`
