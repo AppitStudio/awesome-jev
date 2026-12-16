@@ -7852,6 +7852,22 @@ Desktop Chrome extension for YouTube's home feed and watch sidebar: every card s
 
 [Full Feed Filter (Chrome extension that blurs YouTube feed cards until Jev checks each video against goals you write) guide](feed-filter-youtube.md) · [Source](https://github.com/ranawaqas-ai/feed-filter)
 
+### Feed Sieve by nebanche (Chrome extension that screens X Home posts with a Jev yes/no question before showing them)
+
+`Open source` · `Free source build` · `BYOK`
+
+A Chrome extension inspired by Bouncer that filters posts on X Home (For You, optionally Following) before you see them. Select Jev, write the judge question, and posts Jev says match are collapsed; Show once reveals one, and an archive lets you review, search and export hidden posts. A test form checks a sample post without touching your feed.
+
+**Jev's role:** Judge (optional): Jev answers one yes/no question per post ("yes" means hide) at an 80% default threshold. Without a key, a few narrow offline rules run instead; no other decision model is offered.
+
+**Platform:** Chrome (load unpacked from source; no build step).
+
+**Product:** [github.com/nebanche/feed-sieve](https://github.com/nebanche/feed-sieve)
+
+**Pricing / access:** Free MIT source build; Jev calls are billed to your own TypeSafe key. The optional AI-writing check uses a separate paid Pangram key. Checked 2026-12-16. Source inspected; live app not run on the review host.
+
+[Full Feed Sieve by nebanche (Chrome extension that screens X Home posts with a Jev yes/no question before showing them) guide](feed-sieve.md) · [Source](https://github.com/nebanche/feed-sieve)
+
 ### FeedLens (Chrome extension that tracks the LinkedIn posts you see and has Jev sort each one as In Focus or Off Topic for your own interests)
 
 `Open source` · `Free source build` · `BYOK`
