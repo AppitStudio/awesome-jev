@@ -8980,6 +8980,22 @@ German-language Chrome extension for people with many tabs: quick search, groups
 
 [Full Tabwerk guide](tabwerk.md) · [Source](https://github.com/DigitalIQ/tabwerk)
 
+### tailor by rawsab (Chrome extension where Jev picks which resume version to send for a job posting)
+
+`Open source` · `Free source build` · `BYOK`
+
+Right-click a job posting and choose Pick resume: tailor finds the job description (LinkedIn, Glassdoor, JobPosting data, or highlighted text), asks Jev which of your resume versions fits best, flags eligibility blockers and missing skills, and keeps a history of what you sent. It only names the file; it never stores or uploads resumes.
+
+**Jev's role:** Matcher: Jev compares the posting with your resume-version descriptions and check questions and picks the version to send; the extension does nothing without a Jev key.
+
+**Platform:** Chrome (load unpacked from source).
+
+**Product:** [github.com/rawsab/tailor](https://github.com/rawsab/tailor)
+
+**Pricing / access:** Free MIT source build; Jev calls are billed to your own TypeSafe key. Checked 2026-12-16. Source inspected; live app not run on the review host.
+
+[Full tailor by rawsab (Chrome extension where Jev picks which resume version to send for a job posting) guide](tailor.md) · [Source](https://github.com/rawsab/tailor)
+
 ### Text-Only YouTube (userscript with Jev genre tags)
 
 `Open source` · `Free`
