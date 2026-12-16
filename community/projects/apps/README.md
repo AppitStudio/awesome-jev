@@ -1968,6 +1968,22 @@ A browser game lab: you play White at chess or a Connect Four game against Jev, 
 
 [Full Jev Plays Chess by hs094 (play chess and Connect Four against Jev in the browser while Jev runs a Dino game) guide](hs094-jev-plays-chess.md) · [Source](https://github.com/hs094/Jev-Plays-Chess)
 
+### Jev Polls by gm2211 (local workspace for synthetic-persona studies where Jev answers every question for every profile)
+
+`Source available` · `Free source build` · `BYOK`
+
+A local visual workspace for virtual research cohorts: generate and edit synthetic personas, build multi-phase studies where each phase asks one question to a cohort, connect outputs to later phases, and review weighted probability distributions, segment breakdowns and run comparisons. A CLI and MCP tools let existing agents prepare and start studies; `run_study` always asks first because it spends TypeSafe usage.
+
+**Jev's role:** Respondent: Jev answers each phase's Choice, Score and Noul questions for every synthetic profile through the official TypeSafe SDK. Drafting uses your installed Codex or Claude CLI (or another provider), never Jev.
+
+**Platform:** Local web workspace (Node 22+) with a CLI and MCP server; the TypeSafe key is saved in the macOS Keychain. Optional password-protected Render demo.
+
+**Product:** [github.com/gm2211/jev-polls](https://github.com/gm2211/jev-polls)
+
+**Pricing / access:** Free source build with no LICENSE file; TypeSafe usage is billed to your key, and each run shows a request budget and estimated cost before it starts. Checked 2026-12-16. Source inspected; live app not run on the review host.
+
+[Full Jev Polls by gm2211 (local workspace for synthetic-persona studies where Jev answers every question for every profile) guide](jev-polls.md) · [Source](https://github.com/gm2211/jev-polls)
+
 ### Jev Radar
 
 `Open source` · `Free source build` · `BYOK`
