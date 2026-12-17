@@ -8548,6 +8548,22 @@ Chrome extension (English and Chinese) for saving a bookmark into the right fold
 
 [Full MarkPerch by soloshow-labs (Chrome extension that suggests the right bookmark folder, with TypeSafe Jev as one of its providers) guide](markperch.md) · [Source](https://github.com/soloshow-labs/markperch-chrome-extension)
 
+### Naukri Job Fit by kundalik-dev (Chrome extension where Jev colours each Naukri job card by fit with your resume)
+
+`Source available` · `Free source build` · `BYOK`
+
+A Chrome extension that paints a red, orange or green bar on each Naukri job card as you scroll, scored against your own profile and tech stack. Jev (`typesafe/jev-1.14` via OpenRouter's Decisions API) does the scoring; a chat model you choose parses your profile once and writes a gap analysis only when you click a job.
+
+**Jev's role:** Scorer: Jev answers a four-way fit question for each job card; a chat model only parses the profile and writes on-demand gap analyses, never the score.
+
+**Platform:** Chrome (load the built `dist/` folder unpacked); works on naukri.com search pages.
+
+**Product:** [github.com/kundalik-dev/naukari-jev-chrome-extension](https://github.com/kundalik-dev/naukari-jev-chrome-extension)
+
+**Pricing / access:** Free source build with no LICENSE file; Jev and chat-model calls are billed to your own OpenRouter key (the README estimates about $0.04 per 1,000 jobs scored). Checked 2026-12-17. Source inspected; live app not run on the review host.
+
+[Full Naukri Job Fit by kundalik-dev (Chrome extension where Jev colours each Naukri job card by fit with your resume) guide](naukri-job-fit.md) · [Source](https://github.com/kundalik-dev/naukari-jev-chrome-extension)
+
 ### Noa
 
 `Open source` · `Pricing unverified` · `BYOK`
