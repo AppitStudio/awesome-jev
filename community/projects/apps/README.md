@@ -6816,6 +6816,22 @@ Voice control for the whole Mac: local streaming Whisper feeds a router that tri
 
 [Full voicenav by Lucas Young (operate a Mac by voice through a router: fixed intents, saved routines, Jev, then Claude computer use) guide](voicenav.md) · [Source](https://github.com/Giant-Leap-ai/voicenav)
 
+### Wingman by chyiiiiiiiiiiii (macOS menu-bar reply helper where Jev reads the chat and ranks drafts)
+
+`Open source` · `Free source build` · `BYOK`
+
+A macOS menu-bar companion that reads the chat in front of you (Slack, Discord, Messenger, Instagram, Threads, LINE, Telegram) and suggests three replies. Jev decides what the message wants, whether and how soon to reply and which reply strategies fit, an LLM writes one draft per strategy, and Jev scores the drafts. Wingman types the one you pick; you press Enter yourself. Distinct from the listed Wingman by adrianliechti.
+
+**Jev's role:** Decider and ranker: Jev answers six typed questions about the last messages, the app keeps the three likeliest reply strategies (or stops when no reply is needed), and Jev scores the drafts. The LLM only writes text.
+
+**Platform:** macOS 14+; built from source with Xcode 16+ (`scripts/install.sh`).
+
+**Product:** [github.com/chyiiiiiiiiiiii/jev-wingman](https://github.com/chyiiiiiiiiiiii/jev-wingman)
+
+**Pricing / access:** Free MIT source build. An OpenRouter key is required for drafting (DeepSeek V4.1 Flash by default); a TypeSafe key is optional. Usage is billed to your own keys. Checked 2026-12-17. Source inspected; live app not run on the review host.
+
+[Full Wingman by chyiiiiiiiiiiii (macOS menu-bar reply helper where Jev reads the chat and ranks drafts) guide](jev-wingman.md) · [Source](https://github.com/chyiiiiiiiiiiii/jev-wingman)
+
 ### YapCut (local talking-head video editor that cuts, titles, zooms, captions and grades a take, with an optional Jev frame check)
 
 `Open source` · `Free source build` · `BYOK`
