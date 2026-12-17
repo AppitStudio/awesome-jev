@@ -6438,6 +6438,22 @@ Local Mac app that syncs Gmail threads read-only into SQLite and labels the newe
 
 [Full Omni Mail by BradWMorris (read-only Gmail inbox that labels mail Action or No Action with Jev or local Liquid AI models) guide](omni-mail.md) · [Source](https://github.com/bradwmorris/omni-mail)
 
+### Open Skydive by AzizMuminov (voice agent for macOS where a decision model, Jev by default, picks every step)
+
+`Source available` · `Free source build` · `BYOK`
+
+A prototype voice agent for Apple-silicon Macs: you speak, Whisper transcribes on your Mac, and Jev picks each step as a typed answer (yes/no, one option, a level, or a box on the screenshot), with no chat model and no keyword rules. Actions run in front of you with the real mouse and keyboard, and a large gold pointer shows where it is working. The README lists the phrases it handles and reports 48 of 49 unseen test commands done correctly.
+
+**Jev's role:** Decider: Jev (`typesafe/jev-1.14` via OpenRouter's Decisions API, the default) chooses every action from options the code lists. `--local` swaps in an open decision model on the Mac.
+
+**Platform:** macOS on Apple silicon (Whisper on MLX); Python 3.13 with uv.
+
+**Product:** [github.com/AzizMuminov/open-skydive](https://github.com/AzizMuminov/open-skydive)
+
+**Pricing / access:** Free source build with no LICENSE file; Jev runs through OpenRouter on your own key. A `--local` mode runs an open decision model on your Mac instead. Checked 2026-12-17. Source inspected; live app not run on the review host.
+
+[Full Open Skydive by AzizMuminov (voice agent for macOS where a decision model, Jev by default, picks every step) guide](open-skydive.md) · [Source](https://github.com/AzizMuminov/open-skydive)
+
 ### Parrot (native macOS meeting recorder with a live AI assistant that can use Jev for instant answers from your own documents)
 
 `Open source` · `Free` · `BYOK`
