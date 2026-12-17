@@ -3410,9 +3410,9 @@ A self-hosted outreach app installed with pipx: contacts, networking or sales ca
 
 Daily arXiv paper radar: TypeSafe Jev judges every new paper against plain-English interests; publish GitHub Pages + RSS (optional chat/email digests). Offline `paper-radar demo` needs no key.
 
-**Access:** fork the [MIT source](https://github.com/Eliot5566/JEV-Paper-Radar) and enable Actions/Pages with `TYPESAFE_API_KEY` or OpenRouter, or `pip install` the CLI. No app purchase fee; provider usage is separate. Source inspected; live arXiv/Jev and author cost claims not verified on the review host. Distinct from Jev Radar (research workspace).
+**Access:** fork the [MIT source](https://github.com/Eliot5566/paper-radar) and enable Actions/Pages with `TYPESAFE_API_KEY` or OpenRouter, or `pip install` the CLI. No app purchase fee; provider usage is separate. Source inspected; live arXiv/Jev and author cost claims not verified on the review host. Distinct from Jev Radar (research workspace).
 
-[Full Paper Radar guide](paper-radar.md) · [Source](https://github.com/Eliot5566/JEV-Paper-Radar)
+[Full Paper Radar guide](paper-radar.md) · [Source](https://github.com/Eliot5566/paper-radar)
 
 ### PaperRadar
 
