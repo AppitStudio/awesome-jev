@@ -2592,6 +2592,22 @@ React dashboard built with the AI SDK. Upload an Excel workbook of messages and 
 
 [Full Jevon by Murad Abdulkadyrov (message-classification dashboard: Jev labels spreadsheet messages, with optional side-by-side comparison against a Dify app) guide](jevon.md) · [Source](https://github.com/murabcd/jevon)
 
+### Jevoodle by Eventum (drawing game where Jev guesses your sketch while you draw)
+
+`Open source` · `Free`
+
+Draw a word and watch Jev's guesses change as you draw. Modes include six-word classic rounds, a shared daily set with a leaderboard, Beat Jev (race Jev's recorded recognition time on Quick, Draw! sketches), Teach Jev a word from three examples, and challenges you send to a friend.
+
+**Jev's role:** Recognizer: the server renders your strokes as an image and asks Jev a Choice question over the deck's words up to four times a second; for taught words it compares against your example drawings.
+
+**Platform:** Browser (hosted at jevoodle.com); self-hostable with Node.js 20.9+ and Python 3.12.
+
+**Product:** [www.jevoodle.com](https://www.jevoodle.com)
+
+**Pricing / access:** Free to play at [jevoodle.com](https://www.jevoodle.com) (no sign-in seen on 2026-12-17). Self-hosting is a free MIT source build; real play then makes paid Jev calls on your own TypeSafe key. Source inspected; live app not run on the review host.
+
+[Full Jevoodle by Eventum (drawing game where Jev guesses your sketch while you draw) guide](jevoodle.md) · [Source](https://github.com/EventumAI/jevoodle)
+
 ### JevPDF
 
 `Open source` · `Free` · `BYOK`
