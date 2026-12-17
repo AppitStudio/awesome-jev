@@ -50,10 +50,10 @@
       "step": "Run daily paper triage against plain-English interests and fit its must-read and maybe thresholds to your own labels",
       "why": "Paper Radar asks Jev one probability per interest for each new arXiv paper, keeps thresholds in config, and has label and calibrate commands that report Brier score, calibration error and a precision/recall table on your labels. elvis does not name it.",
       "evidence": [
-        "https://github.com/Eliot5566/JEV-Paper-Radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/README.md",
-        "https://github.com/Eliot5566/JEV-Paper-Radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/paper_radar/calibrate.py",
-        "https://github.com/Eliot5566/JEV-Paper-Radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/paper_radar/jev.py",
-        "https://github.com/Eliot5566/JEV-Paper-Radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/LICENSE"
+        "https://github.com/Eliot5566/paper-radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/README.md",
+        "https://github.com/Eliot5566/paper-radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/paper_radar/calibrate.py",
+        "https://github.com/Eliot5566/paper-radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/paper_radar/jev.py",
+        "https://github.com/Eliot5566/paper-radar/blob/d55299b911ea4ada60912648158bf5258d99ccfa/LICENSE"
       ],
       "limitations": "Open source, free source build, BYOK; MIT Python 3.11+ package with a GitHub Actions and Pages workflow. Live runs send titles, abstracts and interest text to TypeSafe or OpenRouter and are billed; the TypeSafe default model is the moving jev-latest alias. Its calibrate command fits and reports on the same labels, so hold out separate papers for the final check. The calibrator warns about labels with no stored decision and excludes them from its metric denominator. Offline test suite re-run (68 passed); no live arXiv or Jev run."
     },
