@@ -5500,6 +5500,22 @@ AI focus mode for Omarchy / Hyprland on Linux: you declare a task, and Laser jud
 
 [Full Laser (Omarchy focus mode) guide](omarchy-laser.md) · [Source](https://github.com/iYassr/omarchy-laser)
 
+### mbc2
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted Rust GUI and CLI video censor and auto-cutter that scores video frames with Jev (`typesafe/jev-1.16` default) and trims flagged shots with FFmpeg.
+
+**Jev's role:** Evaluates plain-English scene rules on sampled video frames (defaults to `typesafe/jev-1.16` via OpenRouter, with direct TypeSafe `jev-latest` and optional Google Gemini Decision 2).
+
+**Platform:** Windows, macOS, and Linux (prebuilt releases or Cargo build)
+
+**Product:** [github.com/Khalil-Alturk/mbc2](https://github.com/Khalil-Alturk/mbc2)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full mbc2 guide](mbc2.md) · [Source](https://github.com/Khalil-Alturk/mbc2)
+
 ### Modex
 
 `Open source` · `Free source build` · `BYOK`
