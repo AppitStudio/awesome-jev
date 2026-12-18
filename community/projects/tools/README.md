@@ -1096,6 +1096,7 @@ See the [computer-use guide](../../../docs/computer-use.md) for a comparison, fo
 | [jev-issue-radar](jev-issue-radar.md) | Find duplicate/related GitHub issues with TypeSafe Jev evidence choices in a local read-only dashboard. | Node.js · loopback server + static UI (0.1.1) |
 | [jev-judge](jev-judge.md) | Run cheap, structured output checks in CI with thresholds, using Jev as the judge. | Python · CLI `jev-judge` (MIT) |
 | [jev-judge-mcp (PyModel)](pymodel-jev-judge-mcp.md) | MCP typed judgment tools (verify/screen/find/classify/rerank/decide/…); policy owns auto/review/escalate. | Python · MCP (`jev-mcp-python`, MIT) |
+| [jev-labels (CompozyOS extension)](compozy-ext-jev-labels.md) | Go extension for CompozyOS that calls Jev (`typesafe/jev-1.14` via OpenRouter) after each agent turn to set a session's `Type` and `On me` labels. | CompozyOS extension (Go, MIT) (MIT) |
 | [jev-layer](jev-layer.md) | Route harness capability choices with receipts/replay; host keeps execution (demo/OpenRouter/TypeSafe). | TypeScript · CLI, MCP and harness installers (`jev-layer` 0.1.0) |
 | [jev-lgtm](jev-lgtm.md) | GitHub Action: Jev reads a PR diff and returns LGTM or Review Advised. | TypeScript · GitHub Action (MIT) |
 | [jev-lint](jev-lint.md) | Ast-grep selects subjects; TypeSafe Jev Noul scores one-sentence semantic rules (distinct from huntedman/JevLint). | TypeScript · npm CLI (`jev-lint` 0.4.1) |
