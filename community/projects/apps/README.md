@@ -2226,6 +2226,22 @@ Browser board-game hall (Gomoku, Go 9x9, Xiangqi, chess, checkers, Chinese check
 
 [Full Jev 棋馆 (Jev board games) guide](jev-board-games.md) · [Source](https://github.com/tripodxu/board-games)
 
+### jev-classify-poc
+
+`Open source` · `Free source build` · `BYOK`
+
+Zero-dependency local Node.js web workbench for testing Jev classification on custom context, questions, and Vietnamese or general customer messages with latency and cost readouts.
+
+**Jev's role:** Calls TypeSafe Jev (`jev-latest`, `jev-1.16.0`, `jev-1.14.0`, `jev-1.13.0`) directly or via OpenRouter or Vercel AI Gateway to display decisions, confidence, option probabilities, latency, tokens, and cost.
+
+**Platform:** Web browser via local Node.js server (`http://127.0.0.1:4870`)
+
+**Product:** [github.com/chauvoluuhuong/jev-classify-poc](https://github.com/chauvoluuhuong/jev-classify-poc)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full jev-classify-poc guide](jev-classify-poc.md) · [Source](https://github.com/chauvoluuhuong/jev-classify-poc)
+
 ### jev-demofast
 
 `Open source` · `Free source build` · `BYOK`
