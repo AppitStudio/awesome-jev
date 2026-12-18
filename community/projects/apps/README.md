@@ -6016,6 +6016,22 @@ macOS menu bar app that puts every window back on the right display, Mission Con
 
 [Full DeskRecall by sreenivasanac (macOS menu bar app that restores window layouts per display setup, with Jev deciding the fuzzy matches) guide](deskrecall.md) · [Source](https://github.com/sreenivasanac/deskrecall)
 
+### Doppio
+
+`Open source` · `Free source build` · `BYOK`
+
+Full-duplex macOS voice desktop agent that listens while speaking, using Jev (`jev-1.14.0`) to pick visible UI controls and batched visual decisions.
+
+**Jev's role:** Selects visible desktop controls and batched visual choices (`jev-1.14.0` via TypeSafe API, with optional OpenRouter or local GS1 server); separate reasoning, ASR, and TTS models handle conversation and planning.
+
+**Platform:** macOS
+
+**Product:** [github.com/bigai-nlco/Doppio](https://github.com/bigai-nlco/Doppio)
+
+**Pricing / access:** Free source build; bring your own TypeSafe/provider key when live. Source inspected; live app not run on the review host.
+
+[Full Doppio guide](doppio.md) · [Source](https://github.com/bigai-nlco/Doppio)
+
 ### Falcon by Zheng Li (native macOS Jev HTTP and MCP proxy that records and lets you review every decision for seven days)
 
 `Open source` · `Free` · `BYOK`
