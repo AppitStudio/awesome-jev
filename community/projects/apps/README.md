@@ -1078,6 +1078,22 @@ Local Python web app that samples frames from an uploaded clip or public video U
 
 [Full FrameFind guide](framefind.md) · [Source](https://github.com/Lyadalachanchu/framefind)
 
+### Future Forge
+
+`Open source` · `Freemium` · `Commercial` · `BYOK`
+
+Emerging-technology inventing web app where you design local solutions to real-world crises while Jev evaluates whether the required technology is ready today.
+
+**Jev's role:** Evaluates technology readiness and pathway timing decisions (`jev-latest` via TypeSafe System One API); an AI co-inventor (Grok) handles interactive prose and tutoring.
+
+**Platform:** Web browser (hosted at warmersun.com or self-hosted)
+
+**Product:** [warmersun.com/](https://warmersun.com/)
+
+**Pricing / access:** Hosted app at [warmersun.com](https://warmersun.com/) offers a Free tier (sign-in, no card required) and a $20 prepaid pay-as-you-go Premium top-up (optional Premium Content packs planned at $48/month or $480/year); self-hosting is free under GPL-3.0-or-later with your own Grok and TypeSafe API keys. Checked 2026-12-18. Source inspected; live app not run on the review host.
+
+[Full Future Forge guide](future-forge.md) · [Source](https://github.com/warmersun/future-forge)
+
 ### Gala by Frilly (logo-design agent: Gemini draws, Jev makes every pick and check, code owns the steps)
 
 `Source available` · `Free`
