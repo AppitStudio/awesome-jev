@@ -1078,6 +1078,22 @@ Local Python web app that samples frames from an uploaded clip or public video U
 
 [Full FrameFind guide](framefind.md) · [Source](https://github.com/Lyadalachanchu/framefind)
 
+### FreeRouter
+
+`Closed source` · `Free` · `BYOK`
+
+Hosted BYOK AI gateway mediation layer that routes `/v1/systemone` requests for TypeSafe Jev (and other decision/chat models) across multiple providers with automatic failover.
+
+**Jev's role:** Routes `/v1/systemone` requests for TypeSafe Jev across TypeSafe, OpenRouter, Vercel AI Gateway, Requesty, and Ramp Router with priority failover, alongside chat/responses/embeddings routing.
+
+**Platform:** Hosted web dashboard and HTTP API (`https://api.freerouter.com/v1`)
+
+**Product:** [freerouter.com/](https://freerouter.com/)
+
+**Pricing / access:** Free to use during the preview period per [freerouter.com](https://freerouter.com/); BYOK (you pay connected gateways such as TypeSafe, OpenRouter, Vercel, Requesty, or Ramp Router directly). Checked 2026-12-19. Source inspected; live app not run on the review host.
+
+[Full FreeRouter guide](freerouter.md) · [Source](https://freerouter.com/)
+
 ### Future Forge
 
 `Open source` · `Freemium` · `Commercial` · `BYOK`
