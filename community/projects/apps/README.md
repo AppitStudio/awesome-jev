@@ -9558,6 +9558,22 @@ A Portuguese-language, always-on local system that takes any request (its first 
 
 [Full Círculo by cmatosengenharia (a self-evolving "Jev First" agent loop in Portuguese that turns requests into missions, with Jev deciding every step before an LLM runs) guide](circulo-jev-first.md) · [Source](https://github.com/cmatosengenharia/circulo)
 
+### Gavel (jif)
+
+`Open source` · `Free source build` · `BYOK`
+
+Unix pipe filter (`jif`, judge-if) in Rust that works like `grep` by asking Jev a typed yes/no, choice, or score question per record.
+
+**Jev's role:** Evaluates one typed `noul`, `choice`, or `score` question per input record via Jev; Rust code handles framing, byte/record caps, fail-closed gating, receipts, and offline replay.
+
+**Platform:** Cross-platform CLI built with Cargo (Rust)
+
+**Product:** [copyleftdev.github.io/gavel/](https://copyleftdev.github.io/gavel/)
+
+**Pricing / access:** Free source build (dual-licensed Apache-2.0 / MIT); bring your own TypeSafe API key for live filtering. Checked 2026-12-19. Source inspected; live app not run on the review host.
+
+[Full Gavel (jif) guide](gavel-jif.md) · [Source](https://github.com/copyleftdev/gavel)
+
 ### Gmail Classifier
 
 `Open source` · `Free source build` · `BYOK`
