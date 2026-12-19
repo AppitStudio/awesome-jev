@@ -4380,6 +4380,22 @@ A self-hosted dashboard built for the Build with CMC hackathon. It turns CoinMar
 
 [Full Stop-Hunt Desk by CryptoCT01 (a paper-trading crypto dashboard on CoinMarketCap data where Jev picks whether and how to trade each stop-hunt zone) guide](stop-hunt-desk.md) · [Source](https://github.com/CryptoCT01/stop-hunt-desk)
 
+### StrangerLinks
+
+`Closed source` · `Free`
+
+Free, no-account web app for swapping curated websites with strangers, using Jev (via OpenRouter) to screen submissions for phishing and dangerous downloads alongside GPT moderation.
+
+**Jev's role:** Screens submitted URLs, page excerpts, and screenshots (via OpenRouter) with Jev for phishing and dangerous downloads, while GPT checks age suitability and sharing rules.
+
+**Platform:** Web app (desktop and mobile browsers, installable as home-screen shortcut)
+
+**Product:** [strangerlinks.online/](https://strangerlinks.online/)
+
+**Pricing / access:** Free web app with no account required per [strangerlinks.online](https://strangerlinks.online/). Checked 2026-12-19. Source inspected; live app not run on the review host.
+
+[Full StrangerLinks guide](strangerlinks.md) · [Source](https://strangerlinks.online/)
+
 ### stream95 (Windows 95-style live-stream overlay whose chat is moderated by rules and Jev before it shows)
 
 `Open source` · `Free source build`
