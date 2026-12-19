@@ -3066,6 +3066,22 @@ Self-hosted email system on your own Cloudflare account: people use a Gmail-styl
 
 [Full Masroufi guide](masroufi.md) · [Source](https://github.com/wafaa-alhayek/masroufi)
 
+### MCP Playground Online
+
+`Closed source` · `Freemium` · `Commercial`
+
+Commercial browser MCP workspace and eval grader that integrates Jev 1.16 (alongside Nemotron, Gemini Decision 2, and Clef 2) to score MCP agent eval suites.
+
+**Jev's role:** Integrates Jev 1.16 (alongside Nemotron 3.5 Decision, Gemini Decision 2, and Clef 2) as an MCP eval grader returning probability verdicts, paired with an LLM judge to re-grade failures with explanations.
+
+**Platform:** Web app (plus paid macOS/Windows desktop app with 7-day trial for local/stdio MCP servers)
+
+**Product:** [mcpplaygroundonline.com/](https://mcpplaygroundonline.com/)
+
+**Pricing / access:** Commercial freemium SaaS per [pricing](https://mcpplaygroundonline.com/pricing): remote MCP testing is free with no account; AI Agent Studio and MCP evals require an account and spend credits (starter credits included; paid monthly plans and top-ups listed in-app after sign-in). Checked 2026-12-19. Source inspected; live app not run on the review host.
+
+[Full MCP Playground Online guide](mcp-playground-online.md) · [Source](https://mcpplaygroundonline.com/)
+
 ### Metis Suite (self-hosted mail and calendar client with an optional Jev decision model)
 
 `Open source` · `Free source build` · `BYOK`
