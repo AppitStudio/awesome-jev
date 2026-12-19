@@ -9740,6 +9740,22 @@ Crypto screening pipeline: quant signals from CoinGecko stay in code; TypeSafe J
 
 [Full jev-crypto-scout guide](jev-crypto-scout.md) · [Source](https://github.com/yasdelayu/jev-crypto-scout)
 
+### jev-detect-ai
+
+`Open source` · `Free source build` · `BYOK`
+
+Zero-dependency Python CLI and agent skill that pairs `jev-1.16.0` prose/rhetorical screening with deterministic writing-tell checks.
+
+**Jev's role:** Runs two-stage `jev-1.16.0` prose, polish, and rhetorical-contrast screening while Python handles literal pattern rules, budget caps, and `--local` offline checks.
+
+**Platform:** Cross-platform CLI (Python 3.10+ standard library only)
+
+**Product:** [github.com/RickTorresJr/jev-detect-ai](https://github.com/RickTorresJr/jev-detect-ai)
+
+**Pricing / access:** Free source build (MIT); `--local` runs deterministic checks offline, and live Jev screening uses your own `TYPESAFE_API_KEY`. Checked 2026-12-19. Source inspected; live app not run on the review host.
+
+[Full jev-detect-ai guide](jev-detect-ai.md) · [Source](https://github.com/RickTorresJr/jev-detect-ai)
+
 ### jevelry
 
 `Open source` · `Free source build` · `BYOK`
