@@ -3816,6 +3816,22 @@ A mock Slack-like workspace for testing computer-use agents on real interactions
 
 [Full Relay by Kevin Liu (a Slack-like playground for computer-use agents where Jev can pick each action from a menu of the page's real controls) guide](relay-computer-use-playground.md) · [Source](https://github.com/Kevin-Liu-01/Relay)
 
+### Relay Support
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Multilingual customer-support agent and React playground pairing TypeSafe Jev triage with LangGraph, RAG retrieval, Gemini reply drafting, and human escalation.
+
+**Jev's role:** TypeSafe Jev (`Choice`/`Score`/`Noul`) triages multilingual support messages and escalation criteria; Gemini generates draft replies over RAG-retrieved history.
+
+**Platform:** Self-hosted web app (FastAPI backend + React frontend)
+
+**Product:** [github.com/its-bismay/relay-support](https://github.com/its-bismay/relay-support)
+
+**Pricing / access:** No license file in repository (do not treat as OSI open source); self-hosted source build requires your own TypeSafe and Gemini API keys. Checked 2026-12-19. Source inspected; live app not run on the review host.
+
+[Full Relay Support guide](relay-support.md) · [Source](https://github.com/its-bismay/relay-support)
+
 ### Releval (self-hosted search relevance evaluation with AI judges that grade results with Jev)
 
 `Closed source` · `Freemium` · `Commercial` · `BYOK`
