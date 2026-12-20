@@ -2,7 +2,7 @@
 
 [All projects](../README.md) · [Independent model research](README.md#independent-model-research)
 
-Open Jev-API–compatible Choice/Score/Noul models (EN/TR/DE) for CPU (~4 GB RAM); independent of hosted Jev.
+Open Jev-API–compatible Choice/Score/Noul models (EN/TR/DE) for CPU (about 3 GB RAM with the Q4_K_M build); independent of hosted Jev.
 
 | At a glance | Details |
 | --- | --- |
