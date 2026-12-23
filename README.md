@@ -828,6 +828,7 @@ Applications with a user-facing workflow powered in part or entirely by Jev. The
 
 ### Developer projects and integrations
 
+- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local open-source decision engine with typed calibrated Noul/Choice/Score outputs, a cheap-to-strong cascade, and a Jev-compatible `/v1/systemone` HTTP server. [Project guide](community/projects/tools/decision-cascade.md).
 - [decision-context](https://github.com/zerolith-inc/decision-context) - Standalone context assembly, deterministic state packing, confidence-gated routing, 2-stage escalation, and offline threshold replay for System One decision models (Jev, Clef, gateways) in Go, TypeScript, Python, and Rust. [Project guide](community/projects/tools/decision-context.md).
 - [hermes-verdict](https://github.com/andrexibiza/hermes-verdict) - Decision-model plugin for Hermes agents providing typed noul/choice/score judgments for smart approvals, effort routing, pre-tool gates, post-tool review, and cron wake gates. [Project guide](community/projects/tools/hermes-verdict.md).
 - [JDD (Jev Driven Docs)](https://github.com/anteloc/jdd) - Semantic unit-testing tool for documentation that uses TypeSafe Jev noul probabilities to check whether AI-generated docs state what they should. [Project guide](community/projects/tools/jdd.md).
