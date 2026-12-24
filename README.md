@@ -829,6 +829,7 @@ Applications with a user-facing workflow powered in part or entirely by Jev. The
 
 ### Developer projects and integrations
 
+- [Compass (agent-goal-compass)](https://github.com/azdream/agent-goal-compass) - Claude Code plugin that checks whether a new request drifts from the goal you registered at the start, using TypeSafe Jev when a key is configured and Claude otherwise, and warns you when it does. [Project guide](community/projects/tools/agent-goal-compass.md).
 - [decision-cascade](https://github.com/slavabars/decision-cascade) - Local open-source decision engine with typed calibrated Noul/Choice/Score outputs, a cheap-to-strong cascade, and a Jev-compatible `/v1/systemone` HTTP server. [Project guide](community/projects/tools/decision-cascade.md).
 - [decision-context](https://github.com/zerolith-inc/decision-context) - Standalone context assembly, deterministic state packing, confidence-gated routing, 2-stage escalation, and offline threshold replay for System One decision models (Jev, Clef, gateways) in Go, TypeScript, Python, and Rust. [Project guide](community/projects/tools/decision-context.md).
 - [Governed RAG](https://github.com/arijit-ix/governed_rag) - Developer-first cited RAG platform for regulated domains using TypeSafe Jev (or a self-hosted adapter) for System 1 decision routing alongside LangGraph corrective retrieval and deterministic citation checks. [Project guide](community/projects/tools/governed-rag.md).
