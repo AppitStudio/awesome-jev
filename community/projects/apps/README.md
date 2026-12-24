@@ -2702,6 +2702,22 @@ Score note articles for AI-slop writing patterns with TypeSafe Jev (multi-axis S
 
 [Try JevSlop](https://jevslop.pages.dev/) · [Full JevSlop guide](jevslop.md) · [Source](https://github.com/TKY-27/JevSlop)
 
+### jevsume (Pro-sume, ATS-friendly resume review with Jev)
+
+`Source unverified` · `Free`
+
+Hosted resume reviewer that extracts resume text in the browser, asks TypeSafe Jev typed questions in a Cloudflare Worker, and composes a JevScore with findings, either for a general review or against a job description.
+
+**Jev's role:** Jev answers typed questions about wording, structure, ATS parseability and job fit; Worker code composes the JevScore.
+
+**Platform:** Web app on Cloudflare Workers, plus hosted and local MCP servers.
+
+**Product:** [resume.ikr.one](https://resume.ikr.one/)
+
+**Pricing / access:** Hosted studio and MCP need no account or key (10 requests/minute per IP); no pricing page found, checked 2026-12-24. No LICENSE file in the public repository.
+
+[Try jevsume](https://resume.ikr.one/) · [Full jevsume guide](jevsume.md) · [Source](https://github.com/unownone/jevsume)
+
 ### Jevtore by Moes (voice-ordering kiosk demos for a burger bar, a café and a cantina, with Jev reading each order)
 
 `Source available` · `Free source build` · `BYOK`
