@@ -49,4 +49,4 @@ Hosted new-creature generation has a daily limit. Descriptions are sent to TypeS
 
 ## Review and maintenance
 
-Reviewed **2026-12-25** (Europe/Sofia) at [commit 209c586054f20cccc16542af02df15be61f92cba](https://github.com/Amine-LG/jev-creature-forge/tree/209c586054f20cccc16542af02df15be61f92cba0cccc16542af02df15be61f92cba). Inspected the README, LICENSE (MIT), NOTICE, and the TypeSafe client files linked above. The hosted site responded with HTTP 200. Creature generation was not run on the review host. Catalog checks (`npm run check`) ran locally; they verify navigation, not project claims. AI-assisted review.
+Reviewed **2026-12-25** (Europe/Sofia) at [commit 209c586054f20cccc16542af02df15be61f92cba](https://github.com/Amine-LG/jev-creature-forge/tree/209c586054f20cccc16542af02df15be61f92cba). Inspected the README, LICENSE (MIT), NOTICE, and the TypeSafe client files linked above. The hosted site responded with HTTP 200. Creature generation was not run on the review host. Catalog checks (`npm run check`) ran locally; they verify navigation, not project claims. AI-assisted review.
