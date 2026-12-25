@@ -560,6 +560,22 @@ Swarm of user-owned crawlers that watch X accounts, Telegram channels and new So
 
 [Try CrawlHive](https://crawlhive.xyz) · [Full CrawlHive guide](crawl-hive.md) · [Source](https://github.com/h100envy/crawl-hive)
 
+### Creature Forge
+
+`Open source` · `Free` · `BYOK`
+
+Web app that turns a sentence describing a creature, or just an idea, into an animated 3D creature, with a view of every Jev decision that shaped it.
+
+**Jev's role:** Jev answers typed questions about the description; code builds the 3D creature from the chosen answers.
+
+**Platform:** Web app, hosted or self-hosted with Docker or Python.
+
+**Product:** [forge.aminelg.com](https://forge.aminelg.com/)
+
+**Pricing / access:** Hosted ready-made creatures are free; new hosted creatures have a daily limit. Local use with your own Jev key has no daily limit, checked 2026-12-25. MIT license.
+
+[Try Creature Forge](https://forge.aminelg.com/) · [Full Creature Forge guide](creature-forge.md) · [Source](https://github.com/Amine-LG/jev-creature-forge)
+
 ### Croma + TypeSafe AI by Croma Labs (open GovTech Hackathon 2026 template where Jev triages Colombian public records)
 
 `Open source` · `Free source build`
