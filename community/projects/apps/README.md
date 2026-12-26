@@ -6762,6 +6762,20 @@ Native push-to-talk dictation for Portuguese, English and Spanish: hold a shortc
 
 [Full Resenha (free push-to-talk dictation for macOS with local Whisper and optional Jev corrections) guide](resenha.md) · [Source](https://github.com/luisroquette-labs/resenha)
 
+### Shiguang Album (相册拾光)
+
+`Open source` · `Free source build` · `BYOK`
+
+Local Mac web app that organizes an Apple Photos library or image folder: Jev screens each photo for content, purpose and keep value, a vision model reviews in detail, and natural-language search finds photos.
+
+**Jev's role:** Jev does a structured first screening of each photo (content, purpose, keep value); an OpenAI-compatible vision API adds detailed topics and a second review; local EmbeddingGemma 2 handles classification and semantic search.
+
+**Platform:** macOS (Apple Silicon recommended), local web page at `http://127.0.0.1:8766`; Python 3.12.
+
+**Pricing / access:** Free source build (Apache-2.0). Needs your own Jev key and, for detailed review, an OpenAI-compatible vision API key; those calls may cost money. Checked 2026-12-26. License: Apache-2.0.
+
+[Full Shiguang Album (相册拾光) guide](shiguang-album.md) · [Source](https://github.com/clementzhang29/shiguang-album)
+
 ### SiftBar by kaboyo (macOS menu bar feed reader for fellowships, scholarships, jobs and grants, with an optional Jev filter)
 
 `Open source` · `Free` · `BYOK`
