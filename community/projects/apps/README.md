@@ -5792,6 +5792,20 @@ Desktop app for finding a moment in a movie you can only describe: it samples fr
 
 [Full Scene Finder guide](scene-finder.md) · [Source](https://github.com/EmmyMay/scene-finder)
 
+### Sift (Gmail inbox cleaner)
+
+`Open source` · `Free source build` · `BYOK`
+
+Desktop app for clearing a busy Gmail inbox from the keyboard; it groups unread mail by sender and can sort messages into categories with Jev, Claude or local Ollama models.
+
+**Jev's role:** Optional sorting: when Jev is chosen as the engine, it sorts unread messages into categories from your rules. Archiving, labeling and unsubscribing are done by the app after you confirm.
+
+**Platform:** macOS, Windows and Linux (Electron). No release download yet; build from source or use CI builds.
+
+**Pricing / access:** Free source build (MIT). Jev sorting needs your own TypeSafe key and TypeSafe charges per use; Claude and local Ollama engines are alternatives. Checked 2026-12-26. License: MIT.
+
+[Full Sift (Gmail inbox cleaner) guide](sift-gmail.md) · [Source](https://github.com/synmux/sift)
+
 ### SmartRSSReader by Dylan Festa (desktop RSS reader that ranks new journal papers against your criteria with Jev)
 
 `Open source` · `Free` · `BYOK`
