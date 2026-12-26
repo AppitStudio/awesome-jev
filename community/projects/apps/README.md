@@ -5864,6 +5864,20 @@ Voxel sandbox game where you change the world by talking or typing to Pip, a lan
 
 [Full Speech Craft guide](speech-craft.md) · [Source](https://github.com/joeflack4/speech-craft)
 
+### Steer
+
+`Open source` · `Free source build` · `BYOK`
+
+Voice-driven computer-use agent for Linux shown as a small pill near the top of the screen; Jev reads the running transcript, flags requests, and turns speech into typed changes to the task list.
+
+**Jev's role:** Jev flags stretches of speech that may be requests and judges whether each is a detail about an existing task, new work, a command to Steer, or talk; it also links speech to tasks. A Claude-driven worker carries out the tasks.
+
+**Platform:** Linux desktop; built from source with Rust (cargo).
+
+**Pricing / access:** Free source build (MIT). Needs your own Modulate and TypeSafe keys, plus a Claude plan for the worker. Checked 2026-12-26. License: MIT.
+
+[Full Steer guide](steer-linux.md) · [Source](https://github.com/motionharvest/steer)
+
 ### Stillwatch
 
 `Open source` · `Free source build` · `BYOK`
