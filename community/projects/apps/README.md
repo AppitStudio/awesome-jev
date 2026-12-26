@@ -838,6 +838,20 @@ Local tournament app that ranks investment ideas for further research: TypeSafe 
 
 [Full Elo Jev 4 Investment Ideas guide](elo-jev-investment-ideas.md) · [Source](https://github.com/DidierRLopes/elo-jev-4-investment-ideas)
 
+### Email triage (toddward)
+
+`Source available` · `Free source build` · `BYOK`
+
+Self-hosted TypeScript service that checks one Gmail account every 5 minutes, classifies each new message with Jev, and shows promoted and unsure messages on a shared dashboard page.
+
+**Jev's role:** Jev classifies each new message and gives a verdict such as proceed or review; messages Jev is unsure about are marked for review on the dashboard.
+
+**Platform:** Self-hosted with Podman (container); local web page and dashboard on port 8000.
+
+**Pricing / access:** Free source build, but there is no LICENSE file, so reuse terms are unverified. Needs your own TypeSafe key and Google OAuth client credentials. Checked 2026-12-26. License: No license file.
+
+[Full Email triage (toddward) guide](jev-email-triage.md) · [Source](https://github.com/toddward/jev-triage-agent-ts)
+
 ### enigma-jev
 
 `Open source` · `Free` · `BYOK`
