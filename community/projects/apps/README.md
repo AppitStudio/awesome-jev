@@ -5822,6 +5822,20 @@ Local desktop app (Tauri v2) for scientific feeds: pick the RSS feeds of the jou
 
 [Full SmartRSSReader by Dylan Festa (desktop RSS reader that ranks new journal papers against your criteria with Jev) guide](smartrssreader.md) · [Source](https://github.com/dylanfesta/RSS-Sci-Jev-Reader)
 
+### Speech Craft
+
+`Open source` · `Free` · `BYOK`
+
+Voxel sandbox game where you change the world by talking or typing to Pip, a lantern-robot helper; Jev is the first decider that turns what you say into building actions.
+
+**Jev's role:** Pip's helper asks Jev (TypeSafe's decision model) first to decide what a spoken or typed request means; a Hugging Face chat model and rules follow when Jev is unavailable or unsure. Code carries out the chosen action in the world.
+
+**Platform:** Windows installer, or run from source; invite-only browser play at jf4.dev/speech-craft for friends of a host.
+
+**Pricing / access:** Free to play (GPL-3.0). Smarter Pip needs your own TypeSafe key and a Hugging Face token; daily limits cap calls (defaults: 3,000 Jev calls and 500 chat-model calls). Checked 2026-12-26. License: GPL-3.0.
+
+[Full Speech Craft guide](speech-craft.md) · [Source](https://github.com/joeflack4/speech-craft)
+
 ### Stillwatch
 
 `Open source` · `Free source build` · `BYOK`
