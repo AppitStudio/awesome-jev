@@ -4066,6 +4066,20 @@ Her-inspired language tutor built on the Gemini Live API with a Three.js interfa
 
 [Full Samantha AI by Ricky Macharm (voice-first language-learning companion; Jev triages uploaded material before Gemini builds lessons) guide](samantha-ai.md) · [Source](https://github.com/theAfricanQuant/samantha_ai)
 
+### Say What?
+
+`Source available` · `Free source build` · `BYOK`
+
+Voice game for English learners where your sentence comes true exactly as you said it; Jev picks from fixed answer lists about the sentence, and code turns the answers into a picture and a line.
+
+**Jev's role:** Jev answers a few multiple-choice questions about the learner's sentence. Before a sentence is called wrong, it is asked again with the choices reversed, and code picks a pre-written picture, banner and line.
+
+**Platform:** Local web app (browser) run from source; speech recognition uses a local faster-whisper server, or type instead.
+
+**Pricing / access:** Free source build, but there is no LICENSE file, so reuse terms are unverified. Needs your own TypeSafe key for grading. Checked 2026-12-26. License: No license file.
+
+[Full Say What? guide](say-what.md) · [Source](https://github.com/VaarunSinha/say-what)
+
 ### say-hi
 
 `Open source` · `Free source build` · `BYOK`
