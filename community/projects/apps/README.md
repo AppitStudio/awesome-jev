@@ -6118,6 +6118,20 @@ Private Mac voice diary: local Parakeet transcription, TypeSafe Jev sorting into
 
 [Full Capture guide](capture.md) · [Source](https://github.com/sgaabdu4/capture)
 
+### chambr
+
+`Open source` · `Free source build` · `BYOK`
+
+Local Mac app where you ask a question, a decision model picks three minds from a catalog of 391 real people, and three models answer in their voices using your Claude, Codex or Antigravity subscription.
+
+**Jev's role:** Jev gets one yes/no question for each person in the catalog, all in one request; the mode (pragmatic, creative, contrarian, deep, strange) changes the question. Without a Jev key, or if Jev does not answer, a small model reads the whole catalog.
+
+**Platform:** macOS; local web app at `http://localhost:4227` from source, or its own Mac app window via pnpm app.
+
+**Pricing / access:** Free source build (MIT). Uses your existing Claude, Codex or Antigravity subscriptions for answers; a TypeSafe key is optional but needed for Jev picking. Checked 2026-12-27. License: MIT.
+
+[Full chambr guide](chambr.md) · [Source](https://github.com/hiitsmax/chambr-app)
+
 ### ChatJump
 
 `Open source` · `Free source build` · `BYOK`
