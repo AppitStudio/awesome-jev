@@ -3746,6 +3746,20 @@ Fly.io Hacksgiving 2026 project: Cc Plus One on a "when are you free?" email and
 
 [Full Plus One by Maheswar Sahoo (Hacksgiving scheduling agent you Cc on emails; Jev reads the reply, code books the slot) guide](plus-one-scheduling-agent.md) · [Source](https://github.com/Maheswar-Sah00/plus-one)
 
+### Ponlai
+
+`Source available` · `Free source build` · `BYOK`
+
+Physically based browser render pipeline and game world on three.js and WebGPU, whose NPC minds use TypeSafe Jev as the decision model: Jev answers choice and yes/no questions about what an NPC perceives.
+
+**Jev's role:** game/npc/brain/Jev.ts is a small client that sends an NPC's decision request to `https://api.typesafe.ai/v1/systemone` with model jev-1.16.0 pinned, and Brain.ts uses the returned choices and noul probabilities to drive the NPC.
+
+**Platform:** Browser with WebGPU; Node.js for development; NPC brains run where the keys are, in Node, never in the page.
+
+**Pricing / access:** Free source build. The technology is MIT; the game content in game/, including the NPC minds, is under PolyForm Noncommercial 1.0.0. Needs a TypeSafe key for live NPC decisions. Checked 2026-12-27. License: MIT + PolyForm Noncommercial 1.0.0.
+
+[Full Ponlai guide](ponlai.md) · [Source](https://github.com/HuberyLL/ponlai)
+
 ### Portuñol Sin Vergüenza (Tucumán Spanish ⇄ Brazilian Portuguese chat translator whose web app has Jev check each candidate translation and slang sense)
 
 `Source available` · `Free source build` · `BYOK`
