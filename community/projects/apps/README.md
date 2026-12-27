@@ -6196,6 +6196,20 @@ Small, quiet WebKit browser for the Mac built on Search by Office Commun; its `c
 
 [Full Copper (small WebKit browser for macOS with a Jev-first agent command) guide](copper-browser-jev.md) · [Source](https://github.com/copper-browser/Copper)
 
+### Core (jarvis-core-assistant)
+
+`Open source` · `Free source build` · `BYOK`
+
+Mac voice assistant (Hey Core or right Option) that controls apps, volume, media and system settings; TypeSafe Jev makes every command decision in one call, and Fish Audio voices speak replies.
+
+**Jev's role:** One Jev call asks every question at once (category, whether the request is compound, target, app, action, volume level and so on), and code ignores answers that do not apply.
+
+**Platform:** macOS Sequoia and Tahoe only; controls the Mac through AppleScript and the Keychain.
+
+**Pricing / access:** Free source build (MIT). Needs your own TypeSafe key; conversations can use Fish Audio and your Claude or ChatGPT plan or OpenRouter. Provider calls may cost money. Checked 2026-12-27. License: MIT.
+
+[Full Core (jarvis-core-assistant) guide](core-voice-assistant.md) · [Source](https://github.com/henryklunaris/jarvis-core-assistant)
+
 ### Covan (local-first personal agent desktop app with Jev reply decisions)
 
 `Open source` · `Free source build` · `BYOK`
