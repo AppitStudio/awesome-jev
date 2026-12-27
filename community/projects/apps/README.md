@@ -2858,6 +2858,20 @@ Local workplace response drill: write timed replies to scenario prompts and get 
 
 [Full job-drill guide](job-drill.md) · [Source](https://github.com/ceokobec-hue/job-drill)
 
+### Jobbuffet
+
+`Open source` · `Free source build`
+
+Self-hosted job-search portal that ranks roles, tailors resumes and tracks applications; optional TypeSafe Jev makes yes/no and score decisions such as a fit pre-screen over live roles, a typed read of recruiter messages and a second opinion on scam signals.
+
+**Jev's role:** With a TypeSafe key, Jev pre-screens live roles for fit so the generative read (Codex or Claude) skips sure misses, reads recruiter messages into typed fields, and gives a second opinion on scam signals. AI features are optional.
+
+**Platform:** Self-hosted web app via Docker Compose; install scripts for macOS/Linux and Windows.
+
+**Pricing / access:** Free and self-hosted (Apache-2.0). AI features are optional and need your own Codex/Claude access or TypeSafe key. Checked 2026-12-27. License: Apache-2.0.
+
+[Full Jobbuffet guide](jobbuffet.md) · [Source](https://github.com/nitinnat/jobbuffet)
+
 ### Kickbase KI-Cockpit (self-hosted German fantasy-Bundesliga co-pilot where Jev reads news into lineup odds and code decides)
 
 `Open source` · `Free source build` · `BYOK`
