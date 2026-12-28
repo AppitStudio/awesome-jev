@@ -6302,6 +6302,20 @@ Native SwiftUI app for developers running local agents against Jev. It serves th
 
 [Full Falcon by Zheng Li (native macOS Jev HTTP and MCP proxy that records and lets you review every decision for seven days) guide](falcon.md) · [Source](https://github.com/nocoo/falcon)
 
+### Fax
+
+`Open source` · `Free` · `BYOK`
+
+Keyboard-first native Gmail client for macOS, written in Rust on GPUI, with optional TypeSafe Jev sorting of the 50 newest inbox threads into "Action required" and "Everything else" and plain-language smart filters.
+
+**Jev's role:** With a Jev key, src/jev.rs sends the newest message of each of the 50 newest inbox threads to `https://api.typesafe.ai/v1/systemone` (model jev-latest) with a noul question for "needs my action" and a choice question for the category; threads at or above 0.5 go to "Action required". Smart filters described in plain words are matched by Jev as well.
+
+**Platform:** macOS 13 or later on Apple silicon; signed DMG releases on GitHub (latest 0.12.0, 2026-12-26) or a source build with Rust.
+
+**Pricing / access:** Free download and source build (Apache-2.0). Needs your own Google OAuth client to read mail; Jev sorting is optional and needs your own TypeSafe key. Checked 2026-12-28. License: Apache-2.0.
+
+[Full Fax guide](fax.md) · [Source](https://github.com/dlhck/fax)
+
 ### Fenlet (Mac window arranger with a CLI and agent skill that can ask Jev how to lay out panes)
 
 `Open source` · `Free source build` · `BYOK`
