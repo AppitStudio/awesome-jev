@@ -6662,6 +6662,20 @@ Native Rust macOS app with a Liquid Glass interface that cleans a Gmail inbox li
 
 [Full MacSweep by Mohd Faizan Othman (native macOS Gmail cleaner that finds promo senders, unsubscribes and archives with undo; Jev classifies each sender) guide](macsweep.md) · [Source](https://github.com/skyjuice/MacSweep)
 
+### MANIAIC
+
+`Open source` · `Free` · `BYOK`
+
+Free AI video editor for Mac that cuts footage from instructions, drawings or the timeline; with your own TypeSafe Jev key it finds remarks to the crew, tangents and repeated takes, searches by meaning, and helps pick shorts and place B-roll.
+
+**Jev's role:** Optional. Sources/ManiaicCore/Jev.swift asks Jev (model jev-1.16.0) small questions about transcript lines and returns probabilities; MANIAIC uses them to clean up the script, search by meaning, pick shorts and place B-roll. Without a key, or when Jev cannot be reached, its own rules do the job.
+
+**Platform:** macOS 26 or later; native Swift app with downloadable releases and 69 MCP tools.
+
+**Pricing / access:** Free download and source build (MIT). Jev features are optional and need your own TypeSafe key; Claude features are optional. Checked 2026-12-28. License: MIT.
+
+[Full MANIAIC guide](maniaic.md) · [Source](https://github.com/thejasrao262003/maniaic)
+
 ### Meeting copilot by Dzmitry Harupa (Russian-language Google Meet helper where Jev spots questions aimed at you and picks an answer card or hands off to Claude Code)
 
 `Source available` · `Free source build` · `BYOK`
