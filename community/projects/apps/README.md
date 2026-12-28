@@ -9578,6 +9578,20 @@ Chrome extension that folds posts on X in real time: describe what you don't wan
 
 [Full X Semantic Filter (Chrome extension that folds low-value X posts by your plain-language rules, with Jev) guide](x-semantic-filter.md) · [Source](https://github.com/Nixz0824/x-semantic-filter)
 
+### X Vagueness Signal
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Firefox extension that classifies loaded posts and comments on x.com and twitter.com as vague or not vague with TypeSafe Jev (typesafe/jev-1.16) through OpenRouter, and shows the signal at the start of each post.
+
+**Jev's role:** background.js sends each post's text to the OpenRouter Decisions endpoint with model typesafe/jev-1.16 and a typed noul question; the content script shows a question mark for vague, a check mark for not vague, and status icons while pending or failed.
+
+**Platform:** Firefox; loaded temporarily from about:debugging or installed as described in the README.
+
+**Pricing / access:** Free to build from source. No LICENSE file at the reviewed commit, so reuse terms are unverified. Needs your own OpenRouter API key. Checked 2026-12-28. License: No license file.
+
+[Full X Vagueness Signal guide](x-vagueness-signal.md) · [Source](https://github.com/AlJ95/x-vagueness-signal)
+
 ### XClean by YSoung99 (Chrome extension that hides ad, affiliate-spam and promo-account posts on X, with Jev judging what local filters miss)
 
 `Open source` · `Free source build` · `BYOK`
