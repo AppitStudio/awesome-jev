@@ -8244,6 +8244,20 @@ Desktop Chrome extension for YouTube's home feed and watch sidebar: every card s
 
 [Full Feed Filter (Chrome extension that blurs YouTube feed cards until Jev checks each video against goals you write) guide](feed-filter-youtube.md) · [Source](https://github.com/ranawaqas-ai/feed-filter)
 
+### Feed Firewall
+
+`Open source` · `Free` · `BYOK`
+
+Chrome, Brave and Edge extension that has an AI model read the posts in your X feed and hides, labels, stamps, blurs or collapses the ones you describe in plain words; TypeSafe Jev is one of the judge options.
+
+**Jev's role:** Optional judge. extension/background/backends.js includes a Jev backend that sends posts to `https://api.typesafe.ai/v1/systemone` with the user's TypeSafe key (or the same model through Cloudflare Workers AI); other judges are Claude, OpenAI-compatible APIs, a local model, or rules only.
+
+**Platform:** Chrome, Brave or Edge; installed unpacked from the downloaded repository.
+
+**Pricing / access:** Free (MIT), loaded unpacked. AI judging needs your own provider key or plan unless you use rules only. Checked 2026-12-28. License: MIT.
+
+[Full Feed Firewall guide](feed-firewall.md) · [Source](https://github.com/monst3r99/epic_twitter_extension)
+
 ### Feed Sieve by nebanche (Chrome extension that screens X Home posts with a Jev yes/no question before showing them)
 
 `Open source` · `Free source build` · `BYOK`
