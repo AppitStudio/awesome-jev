@@ -5860,6 +5860,20 @@ Open-source desktop app that gives AI agents a job, tools and a conversation eac
 
 [Full Rook (open-source desktop app where named AI agents work as a team in channels and ask your approval first, with an optional Jev approval reviewer) guide](rook.md) · [Source](https://github.com/corvo-technology/rook)
 
+### Sayhop
+
+`Open source` · `Free source build` · `BYOK`
+
+Voice-controlled desktop assistant for Linux and macOS where TypeSafe Jev chooses which on-screen element to click or type into.
+
+**Jev's role:** Central feature. Sayhop's default decision model is typesafe/jev-1.16 through OpenRouter; Jev picks an element or a reason not to act and rates risky buttons. Other models transcribe speech, read screenshots and plan when Jev is unsure.
+
+**Platform:** Linux with niri, sway or Hyprland on Wayland, and macOS 15+ on Apple silicon; early-stage software built from source; English and Spanish.
+
+**Pricing / access:** Free to build from source (MIT). Models run at remote providers by default; provide your own OpenRouter key or another supported provider and pay for usage. Checked 2026-12-29. License: MIT.
+
+[Full Sayhop guide](sayhop.md) · [Source](https://github.com/lothesito/sayhop)
+
 ### Scene Finder
 
 `Free` · `Source available` · `BYOK`
