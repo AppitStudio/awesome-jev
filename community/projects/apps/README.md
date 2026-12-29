@@ -2826,6 +2826,20 @@ Self-hosted command center for recurring expenses: subscriptions, renewals, remi
 
 [Full jizhang (self-hosted subscription and renewal tracker with optional Jev categories) guide](jizhang.md) · [Source](https://github.com/torr9522/jizhang)
 
+### jjmap
+
+`Open source` · `Free source build` · `BYOK`
+
+Local web app, terminal UI and CLI that sorts a JMAP mailbox such as Fastmail into your categories with TypeSafe Jev and flags messages that need action.
+
+**Jev's role:** Core feature. One Jev request per email chooses a category and asks whether the message needs action and whether it is urgent. Synthetic demo mail does not use Jev.
+
+**Platform:** Local web app bound to 127.0.0.1, plus a terminal UI and CLI; run from source with Bun.
+
+**Pricing / access:** [Free to run from source](https://github.com/wyattjoh/jjmap#requirements) (MIT). The synthetic demo needs no account. Live classification, including dry runs, is a paid TypeSafe call with your own key; a JMAP mailbox account is also required. Checked 2026-12-29. License: MIT.
+
+[Full jjmap guide](jjmap.md) · [Source](https://github.com/wyattjoh/jjmap)
+
 ### Job Radar by Valerii Zhyla (self-hosted job-search workspace where Jev screens out unsuitable postings before a larger model reviews the rest)
 
 `Open source` · `Free source build` · `BYOK`
