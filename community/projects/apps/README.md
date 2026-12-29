@@ -3090,6 +3090,20 @@ Self-hosted Cloudflare Email Worker that redacts incoming mail, lets Jev pick a 
 
 [Full mail-watcher guide](mail-watcher.md) · [Source](https://github.com/farhaduneci/mail-watcher)
 
+### MailCraft++
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted web mail client for one Gmail account that uses TypeSafe Jev to file messages into categories described in plain language.
+
+**Jev's role:** Optional. With TYPESAFE_API_KEY set, Jev scores each message against every user-defined category and can assign a junk score; GPT-6 Luna separately handles summaries, writing help and an optional second look at borderline junk.
+
+**Platform:** Web browser on a Linux host running Docker; optional separately built Android companion. Early-stage, based on a fork of MailCraft.
+
+**Pricing / access:** Free to self-host (MIT; upstream code is dual-licensed MIT or Apache-2.0). Needs a Gmail account for real mail. AI features are optional and use your own provider keys, which may incur charges; hosting is separate. Checked 2026-12-29. License: MIT.
+
+[Full MailCraft++ guide](mailcraft-plus-plus.md) · [Source](https://github.com/monstercameron/mailcraft-plus-plus)
+
 ### Mailroom
 
 `Open source` · `Free source build` · `BYOK`
