@@ -3170,6 +3170,20 @@ Commercial browser MCP workspace and eval grader that integrates Jev 1.16 (along
 
 [Full MCP Playground Online guide](mcp-playground-online.md) · [Source](https://mcpplaygroundonline.com/)
 
+### Medical Bill Checker
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Educational web app that flags possible duplicate charges and discrepancies in medical bills, with optional TypeSafe Jev judgments alongside deterministic arithmetic checks.
+
+**Jev's role:** Opt-in. When the user enables AI and acknowledges data sharing, Jev answers separate questions about duplicates, bundled services, quantities, description and code mismatches, and severity. OpenAI can extract fields; without AI, the app uses labeled local heuristics.
+
+**Platform:** Web app; run locally or in Docker, or configure the included Vercel deployment. Curated experimental snapshot.
+
+**Pricing / access:** Free to build from source; no license file, so reuse terms are unverified. Basic checks need no key. Optional AI needs your own TypeSafe or OpenAI key and may incur charges. Checked 2026-12-29. License: No license file.
+
+[Full Medical Bill Checker guide](medical-bill-check.md) · [Source](https://github.com/buddhacoder/medical-bill-check)
+
 ### Metis Suite (self-hosted mail and calendar client with an optional Jev decision model)
 
 `Open source` · `Free source build` · `BYOK`
