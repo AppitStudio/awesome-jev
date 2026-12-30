@@ -9100,6 +9100,20 @@ Open-source Chrome side-panel agent that reads the page and clicks, types, navig
 
 [Full OpenSidekick (MIT Chrome side-panel browser agent with optional beta Jev smart checks as a second opinion on risky actions) guide](opensidekick.md) · [Source](https://github.com/esterhuizen/opensidekick)
 
+### Osso
+
+`Open source` · `Free` · `BYOK`
+
+Chrome extension that asks Jev which sentences of a web page are relevant and visibly strikes through the rest.
+
+**Jev's role:** Asks jev-latest whether each sentence, with neighboring context, carries what the reader came for; a local slider controls which sentences are struck through.
+
+**Platform:** Chrome; other Chromium browsers should work according to the author. Available from the Chrome Web Store and as a downloadable prebuilt release.
+
+**Pricing / access:** Free extension, as stated in the [project README](https://github.com/Fars29/osso); requires your own TypeSafe API key, and Jev requests may incur [provider charges](https://typesafe.ai/pricing). Checked 2026-12-30. License: GPL-3.0.
+
+[Full Osso guide](osso.md) · [Source](https://github.com/Fars29/osso)
+
 ### OwnYourTimeline (Chrome and Edge extension that filters your X Home feed with a plain-language rule, classified by Jev)
 
 `Open source` · `Free source build`
