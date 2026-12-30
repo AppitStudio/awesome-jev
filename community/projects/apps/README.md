@@ -3832,6 +3832,20 @@ Translator for real WhatsApp-style chat between Argentine (Tucumán) Spanish wit
 
 [Full Portuñol Sin Vergüenza (Tucumán Spanish ⇄ Brazilian Portuguese chat translator whose web app has Jev check each candidate translation and slang sense) guide](portunol-sin-verguenza.md) · [Source](https://github.com/straviosbr/portunol-sin-verguenza)
 
+### Pre-arrival house rules quiz
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Proof-of-concept web app that quizzes lodging guests on house rules before arrival, using Jev to check generated questions against the rules.
+
+**Jev's role:** Jev (typesafe-ai/jev-1.16.0, via Vercel AI Gateway) checks the questions and answers that Claude writes against the house-rules text.
+
+**Platform:** Web browser; hosted guest demo or local Node.js build from source. Proof of concept with made-up guests.
+
+**Pricing / access:** No app purchase fee is documented for building from source; no license file, so reuse terms are unverified. The [hosted demo](https://pre-arrival-quiz.vercel.app) lets visitors try the guest flow; staff access to the hosted demo is restricted, and the author says the demo's AI access lasts until 28 January 2027. Hosted pricing is not otherwise stated. Local live generation needs Claude and AI Gateway credentials, which may incur charges. Checked 2026-12-30. License: No license file.
+
+[Full Pre-arrival house rules quiz guide](pre-arrival-quiz.md) · [Source](https://github.com/Kayhusk/pre-arrival-quiz)
+
 ### Preguntale a Jev
 
 `Source unverified` · `Free` · `BYOK`
