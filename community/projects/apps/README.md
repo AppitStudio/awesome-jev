@@ -10368,6 +10368,20 @@ A standard-library Python script you run on a schedule. It reads IMAP folders ov
 
 [Full SystemOne Mailsift by Naraku J (an IMAP mail sorter that asks a decision model, Jev via OpenRouter or a local model, for each message's category) guide](s1-mailsift.md) · [Source](https://github.com/Narakuku/s1-mailsift)
 
+### Tape
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Command-line pipeline that uses Jev to score SEC 8-K filings for materiality and routes notable filings to briefs and digests.
+
+**Jev's role:** Asks Jev (jev-latest by default) about each filing's materiality, event type, direction, surprise and boilerplate; code routes filings to immediate briefs, a digest or a log.
+
+**Platform:** Command line; run from source with Python. Early-stage (version 0.1.0).
+
+**Pricing / access:** No app purchase fee is documented for running from source; no license file, so reuse terms are unverified. Requires your own TypeSafe API key, and [TypeSafe](https://typesafe.ai/pricing) may charge for requests. Briefing through Agent37 is a separate service. Checked 2026-12-30. License: No license file.
+
+[Full Tape guide](tape.md) · [Source](https://github.com/Nameahs/tape)
+
 ### Tidyward (private file housekeeper for macOS where Jev answers what each file is)
 
 `Open source` · `Free source build` · `BYOK`
