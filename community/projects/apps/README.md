@@ -3772,6 +3772,20 @@ One text box that turns what you type into the right UI card (event, reminder, i
 
 [Full Plasis guide](plasis.md) · [Source](https://github.com/shreyaspangal/plasis)
 
+### PlexTags
+
+`Open source` · `Free source build`
+
+Local web app for editing genres and collections in a Plex library, with optional Jev classification that proposes genres for review.
+
+**Jev's role:** Optional. Classify genres asks jev-latest one yes/no question per genre for each title; code keeps up to three genres and queues them for review.
+
+**Platform:** Web browser on macOS or Linux, run from source alongside a Plex Media Server.
+
+**Pricing / access:** Free to build from source. Manual editing needs no AI key. Optional classification uses your own TypeSafe key, and Jev is a paid classifier; see [TypeSafe](https://typesafe.ai/pricing). Checked 2026-12-30. License: MIT.
+
+[Full PlexTags guide](plextags.md) · [Source](https://github.com/jaimerodas/plextags)
+
 ### Plus One by Maheswar Sahoo (Hacksgiving scheduling agent you Cc on emails; Jev reads the reply, code books the slot)
 
 `Source available` · `Free source build` · `BYOK`
