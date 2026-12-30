@@ -4538,6 +4538,20 @@ A self-hosted dashboard built for the Build with CMC hackathon. It turns CoinMar
 
 [Full Stop-Hunt Desk by CryptoCT01 (a paper-trading crypto dashboard on CoinMarketCap data where Jev picks whether and how to trade each stop-hunt zone) guide](stop-hunt-desk.md) · [Source](https://github.com/CryptoCT01/stop-hunt-desk)
 
+### Storm Test
+
+`Open source` · `Free source build` · `BYOK`
+
+Local legal brief review app that uses Jev to find case facts a brief leaves out and to check replies to opposing arguments.
+
+**Jev's role:** Jev (jev-latest) compares passages of the case record with the brief, links gaps to weakened arguments and checks whether a reply gives a reason or conflicts with the record.
+
+**Platform:** Web browser, run locally from source; includes a replay using saved answers. Hackathon project.
+
+**Pricing / access:** Free to build from [source](https://github.com/Sudarsh3301/storm-test). The replay needs no key. Live use requires a TypeSafe key and Claude Code or another configured model, which may incur separate charges. Checked 2026-12-30. License: MIT.
+
+[Full Storm Test guide](storm-test.md) · [Source](https://github.com/Sudarsh3301/storm-test)
+
 ### StrangerLinks
 
 `Closed source` · `Free`
