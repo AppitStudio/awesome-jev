@@ -3450,6 +3450,20 @@ Simulator by Moddest Lab: retrieve similar past cases and their real comment mix
 
 [Full Netizen (simulate how Indonesian netizens react to a post before it goes live, judged by Jev) guide](netizen.md) · [Source](https://github.com/Seheta/netizen)
 
+### News Digest
+
+`Source unverified` · `Pricing unverified`
+
+Personalized mobile-first news reader whose Appwrite pipeline classifies stories with Jev before summarizing them with Gemini.
+
+**Jev's role:** Jev 1.16, called through OpenRouter's Decisions API, classifies each story into the site's topic taxonomy; low-confidence or invalid choices fall back to the source's default subtopic.
+
+**Platform:** Web browser on mobile or desktop; hosted site or self-hosted build from source. Early-stage.
+
+**Pricing / access:** No app purchase fee is documented; no license file, so reuse terms are unverified. The [hosted site](https://newsdigest-6b336856.appwrite.network) uses accounts for personalized feeds; its hosted pricing was not verified. Self-hosting requires Appwrite and an OpenRouter key, which may incur hosting and [inference charges](https://openrouter.ai/pricing). Checked 2026-12-30. License: No license file.
+
+[Full News Digest guide](newsdigest-subhamayd2.md) · [Source](https://github.com/subhamayd2/newsdigest)
+
 ### Nimble Rubric Evaluator (local web app that scores written responses against your rubric, with a TypeSafe Jev cloud option)
 
 `Source available` · `Free source build` · `BYOK`
