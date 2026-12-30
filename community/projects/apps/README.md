@@ -6854,6 +6854,20 @@ Native SwiftUI meeting recorder for macOS 14+ that transcribes and detects speak
 
 [Full Parrot (native macOS meeting recorder with a live AI assistant that can use Jev for instant answers from your own documents) guide](parrot-meeting-assistant.md) · [Source](https://github.com/turantekin/Parrot)
 
+### partway
+
+`Open source` · `Free` · `BYOK`
+
+Voice control app for macOS that asks Jev about partial speech transcripts to open apps, search sites and type text.
+
+**Jev's role:** For each partial transcript, Jev (jev-latest) chooses the action, the app and the spoken text span to use; local code decides when to act.
+
+**Platform:** Apple Silicon Mac, macOS 14 or later; downloadable prebuilt release, not notarized.
+
+**Pricing / access:** Available to download and build from [source](https://github.com/tostechbr/partway) under MIT; requires your own TypeSafe API key, and Jev calls may incur [provider charges](https://typesafe.ai/pricing). Checked 2026-12-30. License: MIT.
+
+[Full partway guide](partway.md) · [Source](https://github.com/tostechbr/partway)
+
 ### PetPaw
 
 `Source available` · `Free` · `BYOK`
