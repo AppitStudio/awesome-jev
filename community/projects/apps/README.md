@@ -8342,6 +8342,20 @@ Scans the bookmarks you already have on X, suggests one of your existing bookmar
 
 [Full BookmarX by Peter Rauscher (Chrome extension that sorts your X bookmarks into folders with Jev) guide](bookmarx.md) · [Source](https://github.com/peterrauscher/BookmarX)
 
+### BOOTH AISLOP Filter
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Japanese-language Chrome extension that hides apparently mass-produced 3D model listings on BOOTH, using local heuristics and Jev by default.
+
+**Jev's role:** In the default hybrid mode, Jev judges listings that local heuristics could not decide.
+
+**Platform:** Chrome, version 0.2.2 loaded manually as an unpacked extension.
+
+**Pricing / access:** No app purchase fee is documented; the repository explicitly grants no software license. Jev is the default model and uses the user's own key, which may incur [provider charges](https://typesafe.ai/pricing); heuristic-only and local-model modes are also available. Checked 2026-12-31. License: No license file.
+
+[Full BOOTH AISLOP Filter guide](booth-aislop-filter.md) · [Source](https://github.com/ok69/booth-aislop-filter-public)
+
 ### Busted! (browser extension that blurs GTA VI spoilers on YouTube, X and Reddit, judged by Cloudflare Clef or Jev)
 
 `Open source` · `Free` · `BYOK`
