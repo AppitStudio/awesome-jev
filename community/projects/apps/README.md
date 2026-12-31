@@ -542,6 +542,20 @@ Community response hub built at the 4th MAIC Hacksgiving hackathon (Milwaukee Sc
 
 [Full ComForce MKE Community Hub by Blaze (MAIC Hacksgiving community-aid app; Jev is a second-opinion forum moderator and matches donated items) guide](comforce-mke.md) · [Source](https://github.com/BlazeXYZ/2026-MAIC-Hacksgiving)
 
+### Crammed
+
+`Closed source` · `Freemium` · `Commercial`
+
+Hosted flashcard service that uses Jev to offer subject-specific symbol keys and to rank plausible wrong answers during study.
+
+**Jev's role:** For signed-in users, Jev classifies a flashcard set to choose useful on-screen symbols, and ranks possible wrong answers in Learn and Test. The vendor says these requests go through OpenRouter.
+
+**Platform:** Hosted web app; the privacy policy also refers to mobile apps.
+
+**Pricing / access:** All study modes are free; a free account is required for the Jev features. An optional paid Early Founder plan adds extras; see [Crammed pricing](https://crammed.study/pricing). Commercial service with an optional paid plan; this is not an endorsement. Checked 2026-12-31. Closed source; implementation not inspected.
+
+[Full Crammed guide](crammed.md) · [Source](https://crammed.study/)
+
 ### CrawlHive
 
 `Open source` · `Pricing unverified`
