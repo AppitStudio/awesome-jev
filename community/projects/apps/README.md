@@ -7152,6 +7152,20 @@ Native macOS menu-bar assistant: summon it with a hotkey to ask your own model (
 
 [Full SpotAsk guide](spotask.md) · [Source](https://github.com/shiquda/SpotAsk)
 
+### Suddenly
+
+`Open source` · `Free source build` · `Commercial`
+
+Comic maker for the Mac that turns photos or drawings and a text script into lettered pages, with optional Jev assistance for dialogue delivery and picture matching.
+
+**Jev's role:** Optional. With the user's TypeSafe key, jev-latest chooses how each script line is delivered, matches pictures to panels and locates named characters in pictures.
+
+**Platform:** macOS 14 or later; build from source with Xcode 16 or later.
+
+**Pricing / access:** Free to build from source under MIT. Manual comic making needs no AI. Optional Jev features use your own TypeSafe key, and OpenRouter keys are used for script writing and drawing; both may incur [provider charges](https://typesafe.ai/pricing). A separate hosted plan pays for writing and drawing on Suddenly's server after a few free uses; see the [plan definitions](https://github.com/tiagoantunespt/suddenly/blob/0136a002a103ec5644f698cb6e9a1a62039edc69/server/plans.toml). Commercial service; this is not an endorsement. Checked 2026-12-31. License: MIT.
+
+[Full Suddenly guide](suddenly.md) · [Source](https://github.com/tiagoantunespt/suddenly)
+
 ### Switchyard
 
 `Open source` · `Free source build` · `BYOK`
