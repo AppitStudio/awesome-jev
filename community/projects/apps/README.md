@@ -1682,6 +1682,20 @@ Race UI that labels 1,000 withheld-star app reviews: TypeSafe Jev typed question
 
 [Try Jev Column Race](https://jev-column-race.vercel.app) · [Full Jev Column Race guide](jev-column-race.md) · [Source](https://github.com/goodrahstar/jev-column-race)
 
+### Jev CSV
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Local web app that asks Jev the same yes/no, category or scoring questions about every CSV row and writes resumable results to a new file.
+
+**Jev's role:** Jev answers the user's questions for each nonempty row using only the selected columns.
+
+**Platform:** Local web browser; runs from source with Node.js 20 or later.
+
+**Pricing / access:** No app purchase fee is documented; no license file, so reuse terms are unverified. The local app needs no project packages. Each live run, including the three-row test, sends requests to TypeSafe and may incur [charges](https://typesafe.ai/pricing). Checked 2026-12-31. License: No license file.
+
+[Full Jev CSV guide](jev-csv.md) · [Source](https://github.com/Tanishqgoyal409/jev-csv)
+
 ### Jev Dashboards by Sukriti Sehgal (turns a messy CSV or Google Sheet into a live dashboard; Jev decides what each column means, code does the maths)
 
 `Source available` · `Free source build` · `BYOK`
