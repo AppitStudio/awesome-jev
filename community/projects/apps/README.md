@@ -1236,6 +1236,20 @@ A Gmail filter you paste into Google Apps Script. It sends each new email with h
 
 [Full gmail-decision-filter by Jason He (a Google Apps Script Gmail filter where a decision model such as Jev routes cold pitches, promos, applicants and newsletters) guide](gmail-decision-filter.md) · [Source](https://github.com/jasonjche/gmail-decision-filter)
 
+### GO BULLET
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Japanese browser simulation of five-against-five shooting matches in which Jev translates a spectator's written orders into tactics for one team.
+
+**Jev's role:** Optional. When the player writes an order for the red team, jev-latest scores the order across five tactical dimensions: spacing, holding the center, pushing, flanking and retreating.
+
+**Platform:** Web browser; [hosted game](https://go-bullet.tari3.cc/) or run from source.
+
+**Pricing / access:** Building from source has no documented app purchase fee; no license file, so reuse terms are unverified. The game runs without a key; giving orders locally needs your own TypeSafe key, and those calls may incur [provider charges](https://typesafe.ai/pricing). The hosted version's operator supplies the proxy; its pricing was not separately verified. Checked 2026-12-31. License: No license file.
+
+[Full GO BULLET guide](go-bullet.md) · [Source](https://github.com/shumizu418128/go-bullet)
+
 ### Goatside
 
 `Open source` · `Free source build` · `BYOK`
