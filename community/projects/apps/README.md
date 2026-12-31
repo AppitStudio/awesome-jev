@@ -6244,6 +6244,20 @@ Native macOS companion for an installed BrowserOS Neo: Claude Desktop, Codex or 
 
 [Full BrowserHelm (macOS MCP gateway for BrowserOS Neo that compacts browser context and can delegate bounded navigation to Jev) guide](browserhelm.md) · [Source](https://github.com/RaDeleon/BrowserHelm)
 
+### Buckets HQ
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Local-first Mac studio for planning NBA coverage and drafting Instagram posts, using Jev to filter news, check citations and grade drafts before human approval.
+
+**Jev's role:** When an OpenRouter key is configured, Jev 1.16 sorts NBA headlines, assesses speakers and tone, checks citations and grades drafts against editorial rubrics.
+
+**Platform:** macOS 15 or later, built from source; also available as a local browser dashboard.
+
+**Pricing / access:** No app purchase fee is documented; no license file, so reuse terms are unverified. The news wire works without a key. Jev features need OPENROUTER_API_KEY and may incur [provider charges](https://openrouter.ai/pricing); writing drafts uses Claude or Codex. Checked 2026-12-31. License: No license file.
+
+[Full Buckets HQ guide](buckets-hq.md) · [Source](https://github.com/nicolas-found42/buckets-hq)
+
 ### Call Coach by Darlison (live interview checklist on macOS, ticked by Jev)
 
 `Open source` · `Free source build`
