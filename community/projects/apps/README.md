@@ -1354,6 +1354,20 @@ Scheduler that shifts EV charging, water heating, laundry and pumps into low-car
 
 [Full Heliotrope (carbon-aware load scheduler with Jev load intake) guide](heliotrope.md) · [Source](https://github.com/StellarieX/Heliotrope)
 
+### Housebooks
+
+`Open source` · `Free source build`
+
+Self-hosted household finance app for bank statements, spending and net worth, with optional Jev classification of merchants and purchase emails.
+
+**Jev's role:** Optional. jev-latest sorts merchants into categories and identifies purchase emails from Gmail senders and subjects.
+
+**Platform:** Self-hosted web app on macOS or Linux with Docker; browser interface.
+
+**Pricing / access:** Free to build and self-host under MIT. Core statement import works without AI. Optional Jev and other AI connections use the administrator's own provider access and may incur [provider charges](https://typesafe.ai/pricing). Checked 2026-12-31. License: MIT.
+
+[Full Housebooks guide](housebooks.md) · [Source](https://github.com/constantinchik/housebooks)
+
 ### How Jev works by Ritchie King (interactive explainer of Jev's question types and batching, with puzzles answered by real requests)
 
 `Source available` · `Free`
