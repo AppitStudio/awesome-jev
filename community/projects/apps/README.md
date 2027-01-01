@@ -1958,6 +1958,20 @@ Local inbox action queue: TypeSafe Jev answers seven typed questions per email t
 
 [Full Jev Inbox Queue guide](jev-inbox-queue.md) · [Source](https://github.com/tusharck/jev-inbox-queue)
 
+### Jev Judge
+
+`Open source` · `Free source build` · `BYOK`
+
+Japanese prototype web app that uses Jev to grade written answers against rubric points and award partial credit.
+
+**Jev's role:** Jev helps build rubric points from sample answers and judges how fully each written answer covers each point; code calculates the score.
+
+**Platform:** Web; local source build (React and FastAPI), with optional Vercel deployment.
+
+**Pricing / access:** Free to build from source; live grading uses your TypeSafe API key and may incur inference charges, plus hosting costs on Vercel. Checked 2027-01-01. License: MIT.
+
+[Full Jev Judge guide](juna-jev-judge.md) · [Source](https://github.com/Juna1013/jev-judge)
+
 ### Jev Kitchen
 
 `Closed source` · `Free`
