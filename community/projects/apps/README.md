@@ -3678,6 +3678,20 @@ Daily arXiv paper radar: TypeSafe Jev judges every new paper against plain-Engli
 
 [Full Paper Radar guide](paper-radar.md) · [Source](https://github.com/Eliot5566/paper-radar)
 
+### PaperFocus
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Local PDF reader that uses Jev to score passages against a question and highlights the strongest evidence on the original research paper.
+
+**Jev's role:** Jev screens paragraphs for relevance to the question and then scores individual sentences, figures via captions, and other evidence; local code ranks and renders the highlights.
+
+**Platform:** Browser interface served locally at 127.0.0.1:8765; Windows launcher included.
+
+**Pricing / access:** Readable source with no license file; live analysis requires your own TypeSafe API key and may incur inference charges. Checked 2027-01-01. License: No license file.
+
+[Full PaperFocus guide](paperfocus.md) · [Source](https://github.com/YiLight0/paperfocus)
+
 ### PaperRadar
 
 `Open source` · `Free source build` · `BYOK`
