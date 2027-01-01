@@ -2426,6 +2426,20 @@ Browser WebGL face that reacts while you type: TypeSafe Jev judges which emotion
 
 [Full jev-face (Imjungjuna) guide](imjungjuna-jev-face.md) · [Source](https://github.com/Imjungjuna/jev-face)
 
+### jev-fill-pdf
+
+`Open source` · `Free source build` · `BYOK`
+
+Browser tool for filling Japanese PDF forms, using Jev to match field labels to profile items while keeping the user's values in the browser.
+
+**Jev's role:** Jev chooses, for each PDF field, which profile item its nearby label refers to or answers none; the browser fills fields according to probability thresholds.
+
+**Platform:** Web browser; runs from source with a relay, and the author also offers a hosted page.
+
+**Pricing / access:** Free to build from source; a self-hosted relay needs Vercel AI Gateway access and may incur inference and hosting charges. Checked 2027-01-01. License: MIT.
+
+[Full jev-fill-pdf guide](jev-fill-pdf.md) · [Source](https://github.com/takumi-golf/jev-fill-pdf)
+
 ### jev-gmail-filter
 
 `Open source` · `Free source build` · `BYOK`
