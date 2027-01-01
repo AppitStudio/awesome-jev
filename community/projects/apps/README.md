@@ -66,6 +66,20 @@ A LangGraph web app that turns a question, with an optional NASDAQ ticker, into 
 
 [Full Agent Warren by AmishKakka (a multi-agent stock research app where Jev decides which research agents and data calls each question needs before Gemini writes the note) guide](agent-warren.md) · [Source](https://github.com/AmishKakka/finance-agent)
 
+### AI Incident Atlas
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Portuguese and English map and timeline that uses Jev to classify public news about AI security incidents and group reports of the same event.
+
+**Jev's role:** Jev classifies each news item by incident type, severity, confirmation, company, country and timing, and decides whether pairs of reports concern the same incident.
+
+**Platform:** Static website; build from source with Python, or publish the site directory to Vercel.
+
+**Pricing / access:** Readable source with no license file; live classification requires your own TypeSafe API key and may incur inference and hosting charges. Checked 2027-01-01. License: No license file.
+
+[Full AI Incident Atlas guide](ai-incident-atlas.md) · [Source](https://github.com/prof-fabiosantos/ai-incident-atlas)
+
 ### AI;DR
 
 `Source available` · `Free`
