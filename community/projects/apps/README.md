@@ -238,6 +238,20 @@ Web app built for the Devpost Build With AI: Basics hackathon: upload a rigged 3
 
 [Full Atmosphere (animate a rigged 3D character from a plain-language action, with Jev judging each pose) guide](atmosphere-3d-animation.md) · [Source](https://github.com/JackMerma/atmosphere)
 
+### Auro UI
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted chat application where Jev selects whether each answer appears as text, a table, a chart or an interactive interface.
+
+**Jev's role:** Jev (jev-latest) chooses the presentation and renderer for every user turn; an OpenAI model writes the answer and generates interactive content.
+
+**Platform:** Web; self-hosted from source.
+
+**Pricing / access:** [Source repository](https://github.com/aurotrone/auro-ui); self-hosting has no app purchase fee, while OpenAI and TypeSafe usage is billed to your provider accounts. Checked 2027-01-02. License: MIT.
+
+[Full Auro UI guide](auro-ui.md) · [Source](https://github.com/aurotrone/auro-ui)
+
 ### Beat Jev
 
 `Open source` · `Free source build` · `BYOK`
