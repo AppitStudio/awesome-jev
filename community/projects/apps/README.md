@@ -10418,6 +10418,20 @@ Annotate videos with Jev judgments about sentence-level rhetoric, then render ov
 
 [Full Jevmeter guide](jevmeter.md) · [Source](https://github.com/ChetasLua/jevmeter)
 
+### jevsort
+
+`Open source` · `Free source build` · `BYOK`
+
+macOS command-line tool that uses Jev to organize Google Photos into albums and propose duplicate or unwanted photos for review.
+
+**Jev's role:** Jev chooses an album and estimates whether each photo should be proposed for deletion, based on text descriptions produced locally.
+
+**Platform:** macOS with Google Chrome; hackathon prototype installed from source.
+
+**Pricing / access:** [Source repository](https://github.com/Oyang278/jevathon); requires a Google account and a TypeSafe API key, with inference charges separate. Checked 2027-01-02. License: MIT.
+
+[Full jevsort guide](jevsort.md) · [Source](https://github.com/Oyang278/jevathon)
+
 ### Kaseifu by routeflags (macOS file organizer CLI where Jev picks which existing folder a file belongs in)
 
 `Open source` · `Free source build` · `BYOK`
