@@ -8482,6 +8482,20 @@ Japanese-language Chrome extension that hides apparently mass-produced 3D model 
 
 [Full BOOTH AISLOP Filter guide](booth-aislop-filter.md) · [Source](https://github.com/ok69/booth-aislop-filter-public)
 
+### Brailly
+
+`Source unverified` · `Free source build` · `BYOK`
+
+Accessibility reader and Chrome extension that uses Jev to prioritize webpage content for a task and present it on a simulated Braille display.
+
+**Jev's role:** Jev rates webpage blocks by relevance, labels their content type and decides whether page changes should interrupt the reader.
+
+**Platform:** Web and Chrome; hackathon prototype with a hosted demo and an unpacked extension, not listed in the Chrome Web Store.
+
+**Pricing / access:** [Source setup instructions](https://github.com/CiegosNoven/Brailly#run-locally); local use requires your own TypeSafe key, and visual or voice features add provider costs. Hosted demo pricing was not documented. Checked 2027-01-02. License: No license file.
+
+[Full Brailly guide](brailly.md) · [Source](https://github.com/CiegosNoven/Brailly)
+
 ### Busted! (browser extension that blurs GTA VI spoilers on YouTube, X and Reddit, judged by Cloudflare Clef or Jev)
 
 `Open source` · `Free` · `BYOK`
