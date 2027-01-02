@@ -4486,6 +4486,20 @@ Describe a feature; get a verdict—plain code, TypeSafe Jev, LLM, Jev+LLM, clas
 
 [Full Should I Jev? guide](should-i-jev.md) · [Source](https://github.com/yakubmurcek/should-i-jev) · [Try app](https://shouldijev.vercel.app)
 
+### Sift by DarshGupta16
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted reader that scores X posts against a personal taste profile with Jev and publishes a curated daily brief.
+
+**Jev's role:** Jev scores post relevance, substance, threads, breaking news and watchlist rules; a separate OpenAI-compatible language model writes daily briefs.
+
+**Platform:** Docker Compose; experimental single-user web application, self-hosted from source.
+
+**Pricing / access:** [Source repository](https://github.com/DarshGupta16/sift); self-hosting requires your own TypeSafe and language-model API access, plus an X account. Checked 2027-01-02. License: AGPL-3.0.
+
+[Full Sift by DarshGupta16 guide](sift.md) · [Source](https://github.com/DarshGupta16/sift)
+
 ### Sift by Nihir Dhamecha (blind resume shortlisting with Jev; names stay in the recruiter's browser)
 
 `Source available` · `Free source build` · `BYOK`
