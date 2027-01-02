@@ -5074,6 +5074,20 @@ A Next.js app that audits a subscription trial funnel from the ad copy, a paywal
 
 [Full TrialProof by opaielsheikh (audits subscription-trial paywalls: Jev finds the disclosures and pixel maths measures them) guide](trialproof.md) · [Source](https://github.com/opaielsheikh/trialproof)
 
+### TripMap
+
+`Open source` · `Free source build` · `BYOK`
+
+Self-hosted collaborative travel planner for mainland China that optionally uses Jev to classify expenses, disambiguate places and flag schedule risks.
+
+**Jev's role:** Optional Jev features enable billing classification, duplicate matching, place disambiguation and schedule-risk checks; a separate language model powers the travel assistant.
+
+**Platform:** Web; self-hosted, invite-only multi-user application.
+
+**Pricing / access:** [Source repository](https://github.com/chaofanx/TripMap); self-hosting requires a server and PostgreSQL, and optional AI and travel data providers may charge separately. Checked 2027-01-02. License: AGPL-3.0.
+
+[Full TripMap guide](tripmap.md) · [Source](https://github.com/chaofanx/TripMap)
+
 ### Typecheckers by jevplay.games (American checkers against Jev, where every Jev move is a typed choice you can inspect, replay and verify)
 
 `Open source` · `Free source build` · `BYOK`
